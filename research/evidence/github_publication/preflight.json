@@ -1,0 +1,27 @@
+{
+  "access_history": [
+    "restricted-network gh auth status reported invalid; this was not a reliable credential check",
+    "GitHub integration metadata reported push permission but create_file returned403; no mutation",
+    "network-enabled gh auth status verified existing Axinion keyring session",
+    "single-call payload output truncated; chunked local reconstruction verified reviewed tree; no API payload submitted"
+  ],
+  "branch": "main",
+  "created_utc": "2026-12-28T09:44:25.222600+00:00",
+  "credential_scan": "no findings in reviewed files",
+  "format": "passed",
+  "git_transport": "native git HTTPS; use existing credential helper",
+  "lint": "passed",
+  "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+  "phase05_authorized": false,
+  "publication_scope": "source/protocols/synthetic fixtures/compact evidence; data/artifacts/secrets/large preservation inventories excluded",
+  "repository": "https://github.com/Axinion/redshiftLab",
+  "source_checkpoint_commit": "d1d96d8519892608c43130f9991b3fe4f13ba900",
+  "source_only_export_tests": {
+    "data_artifact_archives_present": false,
+    "elapsed_seconds": 56.77,
+    "environment": "existing locked Python environment; source/tests from isolated export",
+    "passed": 120
+  },
+  "source_tree_sha256": "5ac0d09ffc3a7028ac235698515e404550fa19bab009963e0ec5e4a06a59ca1e",
+  "staged_bytes_match_working_files": true
+}

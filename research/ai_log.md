@@ -119,3 +119,8 @@ Codex implemented B0–B3 adapters, bounded validation tuning, non-executable nu
 ## GitHub source snapshot after Phase04
 
 At the researcher’s explicit request, Codex inspected the empty Axinion/redshiftLab repository and the shared local Git root, checked candidate files for credentials and raw measurement payloads, and prepared a project-only source snapshot. The connected GitHub integration is used for authenticated repository writes because local gh authentication was stale. Large preservation-before inventories stay local with the raw/model artifacts; code, master/protocol and compact evidence summaries are included. No scientific source, dataset, split or experiment is changed. Acceptance manifests retain their original pre-Git metadata.
+
+
+### GitHub publication access correction
+
+The initial integration write returned403 Resource not accessible by integration. No remote file/commit was created by it. Contrary to the earlier restricted-network result, network-enabled gh auth status verified the existing Axinion keyring session. The earlier stale-login inference was incorrect. Use native Git push with the authorized existing session; no credentials are read into outputs/files. Source-only export tests passed120/120 in56.77s; code and raw scientific archives remain unchanged. A single-call upload-payload read was truncated by the tool and failed JSON parsing before any remote mutation; bounded chunk reads reconstructed the reviewed payload. Native Git is now the publishing transport, so no API payload is submitted.

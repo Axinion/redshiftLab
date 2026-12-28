@@ -245,3 +245,8 @@ The frozen profile passed; its engineering projection was conservative (902.57s 
 ## GitHub source-control authorization after Phase04
 
 The researcher explicitly requested committing and pushing to https://github.com/Axinion/redshiftLab.git. The remote was verified empty and the connected integration has write access. This authorizes a dedicated local Git history for the project and supersedes the earlier no-Git-initialization/commit boundary for this operation only. The shared parent repository and sibling projects stay untouched. Source/config/protocol/synthetic fixtures and bounded evidence summaries are included; local raw/processed data, model/artifact archives, environments, secrets and large preservation-before inventories remain ignored and unchanged. Scientific acceptance metadata remains historical; no Phase05 or data redistribution is authorized. See docs/version_control.md.
+
+
+### GitHub publication access correction
+
+The initial integration write returned403 Resource not accessible by integration. No remote file/commit was created by it. Contrary to the earlier restricted-network result, network-enabled gh auth status verified the existing Axinion keyring session. The earlier stale-login inference was incorrect. Use native Git push with the authorized existing session; no credentials are read into outputs/files. Source-only export tests passed120/120 in56.77s; code and raw scientific archives remain unchanged. A single-call upload-payload read was truncated by the tool and failed JSON parsing before any remote mutation; bounded chunk reads reconstructed the reviewed payload. Native Git is now the publishing transport, so no API payload is submitted.
