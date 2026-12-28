@@ -1,0 +1,368 @@
+{
+  "fields": [
+    {
+      "dtype": "int64",
+      "name": "target_id",
+      "nullable": false,
+      "required": true,
+      "role": "identity",
+      "source": "targetid",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "float64",
+      "name": "z_spec",
+      "nullable": false,
+      "required": true,
+      "role": "label",
+      "source": "z",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "int64",
+      "name": "zwarn",
+      "nullable": false,
+      "required": true,
+      "role": "quality",
+      "source": "zwarn",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "float64",
+      "name": "deltachi2",
+      "nullable": true,
+      "required": true,
+      "role": "quality",
+      "source": "deltachi2",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "string",
+      "name": "spectype",
+      "nullable": false,
+      "required": true,
+      "role": "quality",
+      "source": "spectype",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "string",
+      "name": "survey",
+      "nullable": false,
+      "required": true,
+      "role": "selection",
+      "source": "survey",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "string",
+      "name": "program",
+      "nullable": false,
+      "required": true,
+      "role": "selection",
+      "source": "program",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "boolean",
+      "name": "zcat_primary",
+      "nullable": false,
+      "required": true,
+      "role": "quality",
+      "source": "zcat_primary",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "boolean",
+      "name": "main_primary",
+      "nullable": false,
+      "required": false,
+      "role": "quality",
+      "source": "main_primary",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "int64",
+      "name": "desi_target",
+      "nullable": false,
+      "required": false,
+      "role": "selection",
+      "source": "desi_target",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "int64",
+      "name": "bgs_target",
+      "nullable": false,
+      "required": false,
+      "role": "selection",
+      "source": "bgs_target",
+      "table": "zpix",
+      "unit": null
+    },
+    {
+      "dtype": "int64",
+      "name": "release",
+      "nullable": false,
+      "required": true,
+      "role": "identity",
+      "source": "release",
+      "table": "photometry",
+      "unit": null
+    },
+    {
+      "dtype": "int64",
+      "name": "ls_id",
+      "nullable": false,
+      "required": true,
+      "role": "identity",
+      "source": "ls_id",
+      "table": "photometry",
+      "unit": null
+    },
+    {
+      "dtype": "float64",
+      "name": "ra_deg",
+      "nullable": false,
+      "required": true,
+      "role": "position",
+      "source": "ra",
+      "table": "photometry",
+      "unit": "deg"
+    },
+    {
+      "dtype": "float64",
+      "name": "dec_deg",
+      "nullable": false,
+      "required": true,
+      "role": "position",
+      "source": "dec",
+      "table": "photometry",
+      "unit": "deg"
+    },
+    {
+      "dtype": "float64",
+      "name": "flux_g",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_g",
+      "table": "photometry",
+      "unit": "nanomaggy_AB"
+    },
+    {
+      "dtype": "float64",
+      "name": "ivar_g",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_ivar_g",
+      "table": "photometry",
+      "unit": "nanomaggy^-2"
+    },
+    {
+      "dtype": "float64",
+      "name": "mw_transmission_g",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "mw_transmission_g",
+      "table": "photometry",
+      "unit": "dimensionless"
+    },
+    {
+      "dtype": "float64",
+      "name": "flux_r",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_r",
+      "table": "photometry",
+      "unit": "nanomaggy_AB"
+    },
+    {
+      "dtype": "float64",
+      "name": "ivar_r",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_ivar_r",
+      "table": "photometry",
+      "unit": "nanomaggy^-2"
+    },
+    {
+      "dtype": "float64",
+      "name": "mw_transmission_r",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "mw_transmission_r",
+      "table": "photometry",
+      "unit": "dimensionless"
+    },
+    {
+      "dtype": "float64",
+      "name": "flux_z",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_z",
+      "table": "photometry",
+      "unit": "nanomaggy_AB"
+    },
+    {
+      "dtype": "float64",
+      "name": "ivar_z",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_ivar_z",
+      "table": "photometry",
+      "unit": "nanomaggy^-2"
+    },
+    {
+      "dtype": "float64",
+      "name": "mw_transmission_z",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "mw_transmission_z",
+      "table": "photometry",
+      "unit": "dimensionless"
+    },
+    {
+      "dtype": "float64",
+      "name": "flux_w1",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_w1",
+      "table": "photometry",
+      "unit": "nanomaggy_AB"
+    },
+    {
+      "dtype": "float64",
+      "name": "ivar_w1",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_ivar_w1",
+      "table": "photometry",
+      "unit": "nanomaggy^-2"
+    },
+    {
+      "dtype": "float64",
+      "name": "mw_transmission_w1",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "mw_transmission_w1",
+      "table": "photometry",
+      "unit": "dimensionless"
+    },
+    {
+      "dtype": "float64",
+      "name": "flux_w2",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_w2",
+      "table": "photometry",
+      "unit": "nanomaggy_AB"
+    },
+    {
+      "dtype": "float64",
+      "name": "ivar_w2",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "flux_ivar_w2",
+      "table": "photometry",
+      "unit": "nanomaggy^-2"
+    },
+    {
+      "dtype": "float64",
+      "name": "mw_transmission_w2",
+      "nullable": true,
+      "required": true,
+      "role": "photometry",
+      "source": "mw_transmission_w2",
+      "table": "photometry",
+      "unit": "dimensionless"
+    },
+    {
+      "dtype": "int64",
+      "name": "maskbits",
+      "nullable": false,
+      "required": false,
+      "role": "imaging",
+      "source": "maskbits",
+      "table": "photometry",
+      "unit": null
+    },
+    {
+      "dtype": "string",
+      "name": "morphology",
+      "nullable": false,
+      "required": false,
+      "role": "imaging",
+      "source": "morphtype",
+      "table": "photometry",
+      "unit": null
+    },
+    {
+      "dtype": "int64",
+      "name": "nobs_g",
+      "nullable": false,
+      "required": false,
+      "role": "imaging",
+      "source": "nobs_g",
+      "table": "photometry",
+      "unit": null
+    },
+    {
+      "dtype": "int64",
+      "name": "nobs_r",
+      "nullable": false,
+      "required": false,
+      "role": "imaging",
+      "source": "nobs_r",
+      "table": "photometry",
+      "unit": null
+    },
+    {
+      "dtype": "int64",
+      "name": "nobs_z",
+      "nullable": false,
+      "required": false,
+      "role": "imaging",
+      "source": "nobs_z",
+      "table": "photometry",
+      "unit": null
+    },
+    {
+      "dtype": "string",
+      "name": "photsys",
+      "nullable": false,
+      "required": false,
+      "role": "diagnostic",
+      "source": "photsys",
+      "table": "photometry",
+      "unit": null
+    }
+  ],
+  "photsys_note": "Optional direct photometry field only; no target-table join is assumed",
+  "schema_version": 1,
+  "status": "canonical_contract_not_live_schema",
+  "units_status": "documented_expected_units_not_inferred_from_values"
+}

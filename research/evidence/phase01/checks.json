@@ -1,0 +1,19 @@
+{
+  "tests": 51,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "pytest_seconds": 2.158,
+  "resource_measurements": {
+    "returncode": 0,
+    "elapsed_seconds": 2.6116755419643596,
+    "peak_child_rss_bytes": 211484672,
+    "measurement_scope": "offline pytest process and children; not model training"
+  },
+  "lint": "passed",
+  "format": "passed",
+  "scope": "Phase01 scaffold; synthetic fixtures; no scientific experiments",
+  "master_integrity": "passed",
+  "local_markdown_links": "passed",
+  "ignore_boundaries": "passed"
+}

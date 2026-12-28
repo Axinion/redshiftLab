@@ -1,0 +1,99 @@
+{
+  "authorization": "User authorized a bounded Phase03 campaign to verify official DR9 supplement live schema,joins,extraction path, preserve pilot exclusions/failures and stop at the Phase03 gate.",
+  "campaign_id": "phase03-supplement04",
+  "candidate_filename": "tractorphot-nside4-hp100-iron.fits",
+  "candidate_release": "DESI DR1 Iron photometry VAC v1.1 observed-targets/tractorphot",
+  "fresh_source_rows": 0,
+  "full_row_policy": "Only the5 prespecified exposed pilot IDs, after exact-ID match and schema verification; adjacent duplicate checks read identity bytes only.",
+  "max_consecutive_failures_per_route": 3,
+  "max_direct_http_attempts": 256,
+  "max_exposed_full_rows": 5,
+  "max_identity_navigation_requests": 160,
+  "max_identity_navigation_values": 2048,
+  "max_research_operations": 16,
+  "max_response_bytes": 2097152,
+  "max_total_response_bytes": 16777216,
+  "max_unsuccessful_http_attempts": 12,
+  "max_wall_seconds": 2700,
+  "navigation_policy": "Only exact TARGETID bytes and row-number metadata from a verified schema. Do not read or display unknown photometry or redshift values. Freeze file identities and verify ordering before binary search.",
+  "new_dependencies": false,
+  "paid_resources": false,
+  "parent_outcomes": [
+    {
+      "bundle": "phase03-frame-v1-outcome",
+      "manifest_sha256": "a909a819bac88dd9be9755fffe96691f0fe27ffdef81a2825d7a51cd5c72bb76"
+    },
+    {
+      "bundle": "phase03-campaign02-outcome",
+      "manifest_sha256": "7edd4ec55de07d102928014d52b997f8a4b304e1c302a19e557b89012ef1beca"
+    },
+    {
+      "bundle": "phase03-routes03-outcome",
+      "manifest_sha256": "22af41cb983dd93d879e654563623d865c211d31818f8e29bb17cf02ebefa4d4"
+    }
+  ],
+  "phase04_authorized": false,
+  "preserve_scientific_plan": "Original196-cell order,source-before-join limits,37 pilot cells/all exact keys,QA,spatial roles and selection rules unchanged.",
+  "probe_objects": [
+    {
+      "brick_objid": 977,
+      "brickid": 278103,
+      "ls_id": 9906617992020945,
+      "nside4": 100,
+      "nside8": 401,
+      "pilot_bundle": "phase02-pilot-v1-b002",
+      "pilot_manifest_sha256": "91072eec55d433b63a877eb95d898ddc7d30ca6752e6aa77c435a73dcc8e785c",
+      "release": 9010,
+      "target_id": 2780731843543046
+    },
+    {
+      "brick_objid": 3209,
+      "brickid": 280946,
+      "ls_id": 9906618178342025,
+      "nside4": 100,
+      "nside8": 401,
+      "pilot_bundle": "phase02-pilot-v1-b002",
+      "pilot_manifest_sha256": "91072eec55d433b63a877eb95d898ddc7d30ca6752e6aa77c435a73dcc8e785c",
+      "release": 9010,
+      "target_id": 2780743767949327
+    },
+    {
+      "brick_objid": 3304,
+      "brickid": 280946,
+      "ls_id": 9906618178342120,
+      "nside4": 100,
+      "nside8": 401,
+      "pilot_bundle": "phase02-pilot-v1-b002",
+      "pilot_manifest_sha256": "91072eec55d433b63a877eb95d898ddc7d30ca6752e6aa77c435a73dcc8e785c",
+      "release": 9010,
+      "target_id": 2780743767949330
+    },
+    {
+      "brick_objid": 3460,
+      "brickid": 292383,
+      "ls_id": 9906618927877508,
+      "nside4": 100,
+      "nside8": 401,
+      "pilot_bundle": "phase02-pilot-v1-b002",
+      "pilot_manifest_sha256": "91072eec55d433b63a877eb95d898ddc7d30ca6752e6aa77c435a73dcc8e785c",
+      "release": 9010,
+      "target_id": 2780791738204172
+    },
+    {
+      "brick_objid": 5567,
+      "brickid": 276665,
+      "ls_id": 9906617897784767,
+      "nside4": 100,
+      "nside8": 401,
+      "pilot_bundle": "phase02-pilot-v1-b002",
+      "pilot_manifest_sha256": "91072eec55d433b63a877eb95d898ddc7d30ca6752e6aa77c435a73dcc8e785c",
+      "release": 9010,
+      "target_id": 39627559482168767
+    }
+  ],
+  "retries": 0,
+  "timeout_seconds": 20,
+  "version": 1,
+  "workers": 1,
+  "working_data_artifacts_cap_bytes": 5000000000
+}

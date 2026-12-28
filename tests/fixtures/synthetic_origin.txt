@@ -1,0 +1,1 @@
+Synthetic fixture generated for Phase 01 engineering tests. No survey query was executed.

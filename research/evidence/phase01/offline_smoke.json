@@ -1,0 +1,23 @@
+{
+  "evidence_kind": "synthetic_fixture",
+  "manual_import": {
+    "bundle": "/Users/mihirpandya/Documents/ChatGPT/Projects/RedshiftLab/data/raw/phase01-synthetic-offline-20261225",
+    "evidence_kind": "synthetic_fixture",
+    "kind": "manual_import",
+    "row_count": 2,
+    "status": "success"
+  },
+  "offline_revalidation": {
+    "evidence_kind": "synthetic_fixture",
+    "kind": "manual_import",
+    "scope": "Phase01 integrity/schema revalidation, not scientific reproduction",
+    "status": "verified"
+  },
+  "live_schema_integrity_revalidation": {
+    "evidence_kind": "live_probe",
+    "kind": "schema_probe",
+    "scope": "Phase01 integrity/schema revalidation, not scientific reproduction",
+    "status": "verified"
+  },
+  "scientific_findings": null
+}

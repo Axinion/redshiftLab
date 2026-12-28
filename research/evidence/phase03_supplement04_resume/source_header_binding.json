@@ -1,0 +1,57 @@
+{
+  "column_layout": {
+    "healpix": {
+      "bytes": 4,
+      "code": "J",
+      "count": 1,
+      "format": "J",
+      "null": null,
+      "offset": 21,
+      "scale": 1,
+      "unit": null,
+      "zero": 0
+    },
+    "program": {
+      "bytes": 6,
+      "code": "A",
+      "count": 6,
+      "format": "6A",
+      "null": null,
+      "offset": 15,
+      "scale": 1,
+      "unit": null,
+      "zero": 0
+    },
+    "survey": {
+      "bytes": 7,
+      "code": "A",
+      "count": 7,
+      "format": "7A",
+      "null": null,
+      "offset": 8,
+      "scale": 1,
+      "unit": null,
+      "zero": 0
+    },
+    "targetid": {
+      "bytes": 8,
+      "code": "K",
+      "count": 1,
+      "format": "K",
+      "null": null,
+      "offset": 0,
+      "scale": 1,
+      "unit": null,
+      "zero": 0
+    }
+  },
+  "created_utc": "2026-12-26T19:56:47.653051+00:00",
+  "data_start": 37440,
+  "etag": "\"08cecdca45dae8744fcbc76639be7d38-427\"",
+  "live_primary_and_first_extension_block_match_prior": true,
+  "object_bytes": 22371272640,
+  "prior_header_sha256": "fd189b9c93e5e92e7cb9cfff64c73230600cb46f3be4cd290025b14077aba0b0",
+  "row_bytes": 787,
+  "row_count_metadata": 28425963,
+  "url": "https://desidata.s3.amazonaws.com/dr1/spectro/redux/iron/zcatalog/v1/zall-pix-iron.fits"
+}

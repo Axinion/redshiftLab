@@ -1,0 +1,17 @@
+{
+  "command": [
+    ".venv/bin/redshiftlab",
+    "prepare",
+    "--input",
+    "data/raw/phase02-pilot-v2",
+    "--run-id",
+    "phase02-physics-v2",
+    "--execute"
+  ],
+  "exit_code": 2,
+  "elapsed_seconds": 0.9947969579952769,
+  "peak_child_rss_bytes": 124207104,
+  "measurement": "Fresh runner; Darwin child ru_maxrss in bytes. Includes imports, Parquet and EDA; warmed font cache.",
+  "stdout": "",
+  "stderr": "{\n  \"error_type\": \"FileNotFoundError\",\n  \"message\": \"[Errno 2] No such file or directory: 'data/raw/phase02-pilot-v2-b000/mapping.json'\",\n  \"status\": \"error\"\n}\n"
+}

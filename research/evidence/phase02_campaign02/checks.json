@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "check",
+        "src",
+        "tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.05732074996922165,
+      "output": "All checks passed!\n",
+      "cumulative_peak_child_rss_bytes": 17055744
+    },
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "format",
+        "--check",
+        "src",
+        "tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.01306420803302899,
+      "output": "29 files already formatted\n",
+      "cumulative_peak_child_rss_bytes": 17416192
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "--junitxml=artifacts/phase02_campaign02/pytest.xml"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 17.218495375011116,
+      "output": "........................................................................ [ 80%]\n..................                                                       [100%]\n90 passed in 16.83s\n",
+      "cumulative_peak_child_rss_bytes": 241532928
+    },
+    {
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--offline"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.08107991697033867,
+      "output": "Resolved 32 packages in 13ms\nChecked 31 packages in 6ms\n",
+      "cumulative_peak_child_rss_bytes": 241532928
+    },
+    {
+      "command": [
+        "uv",
+        "build",
+        "--offline",
+        "--out-dir",
+        "artifacts/phase02_campaign02/dist"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.729485374991782,
+      "output": "Building source distribution...\nBuilding wheel from source distribution...\nSuccessfully built artifacts/phase02_campaign02/dist/redshiftlab-0.1.0.tar.gz\nSuccessfully built artifacts/phase02_campaign02/dist/redshiftlab-0.1.0-py3-none-any.whl\n",
+      "cumulative_peak_child_rss_bytes": 241532928
+    }
+  ],
+  "all_passed": true,
+  "measurement_note": "Darwin cumulative maximum child ru_maxrss in bytes; not isolated per-command RSS"
+}

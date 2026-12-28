@@ -1,0 +1,727 @@
+{
+  "additional_initial_failed_source_invocations": 1,
+  "async_diagnostic": {
+    "evidence": "Tool result, not an immutable response bundle; no further async request made.",
+    "job_token_received": false,
+    "sample_rows_received": 0,
+    "status": "submission_failed_HTTP502"
+  },
+  "bundles": [
+    {
+      "bundle": "phase02-access-check-20261225",
+      "created_utc": "2026-12-25T09:12:04.578534+00:00",
+      "error": null,
+      "kind": "catalog_probe",
+      "manifest_sha256": "0d7cc9438025f96d20ce5226020a3317a02dc25d19622df8ed49460c64770119",
+      "pixel": null,
+      "program": null,
+      "response": null,
+      "retrieved_utc": "2026-12-25T09:12:04.501509+00:00",
+      "row_count": 5,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-grammar-check-20261225",
+      "created_utc": "2026-12-25T09:23:14.100002+00:00",
+      "error": null,
+      "kind": "pilot_grammar_check",
+      "manifest_sha256": "c07c8363cece33673f2e13ee5719623e6e8d55e093a67d615dc17263a4a7d695",
+      "pixel": 144,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": "2026-12-25T09:23:14.096713+00:00",
+      "row_count": 5,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1",
+      "created_utc": "2026-12-25T09:40:24.090270+00:00",
+      "error": null,
+      "kind": "pilot_index",
+      "manifest_sha256": "0587d8f333529c0438149916a9db019da9279659198e92336814f8e9415fc50b",
+      "pixel": null,
+      "program": null,
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": 2750,
+      "status": "partial"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b000",
+      "created_utc": "2026-12-25T09:26:17.808705+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "93e07abf9218e9b7e88e29c318d14448c8c586062bd989bfebe6104610ad0387",
+      "pixel": 230,
+      "program": "bright",
+      "response": {
+        "attempts": 2,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 31.385937583982013
+      },
+      "retrieved_utc": "2026-12-25T09:26:17.803402+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b001",
+      "created_utc": "2026-12-25T09:26:28.187424+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "846eb75f898d8800973ce619d69eaf48844e08f7fccd60cb009d48169deb1e3f",
+      "pixel": 230,
+      "program": "dark",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 10.366351916978601
+      },
+      "retrieved_utc": "2026-12-25T09:26:28.185141+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b002",
+      "created_utc": "2026-12-25T09:26:46.272967+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "91072eec55d433b63a877eb95d898ddc7d30ca6752e6aa77c435a73dcc8e785c",
+      "pixel": 401,
+      "program": "bright",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 18.059552082966547
+      },
+      "retrieved_utc": "2026-12-25T09:26:46.254666+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b003",
+      "created_utc": "2026-12-25T09:26:58.771486+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "5c85db6a41beef33cddf16209ea443e4407a8edcaa0a1cc59244ff649d6afeb8",
+      "pixel": 401,
+      "program": "dark",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 12.457212375011295
+      },
+      "retrieved_utc": "2026-12-25T09:26:58.748225+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b004",
+      "created_utc": "2026-12-25T09:28:21.916138+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "362922873ac9ec4f7666fb3257ed15454752832065bb48dc43109ae78afbd774",
+      "pixel": 354,
+      "program": "bright",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 13.28523470798973
+      },
+      "retrieved_utc": "2026-12-25T09:28:21.899537+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b005",
+      "created_utc": "2026-12-25T09:28:33.387863+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "15818d8e961fbdf6ab13269366e90d260202897fc8e1c79bd0c8ed7654dbe6a1",
+      "pixel": 354,
+      "program": "dark",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 11.44758387497859
+      },
+      "retrieved_utc": "2026-12-25T09:28:33.371472+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b006",
+      "created_utc": "2026-12-25T09:28:50.380021+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "fab4b61eeeb438da015d8ccfb101a0f6dead32a663d1a0b47fd8a94d82d74b9f",
+      "pixel": 102,
+      "program": "bright",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 16.96822445798898
+      },
+      "retrieved_utc": "2026-12-25T09:28:50.363999+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b007",
+      "created_utc": "2026-12-25T09:33:32.525221+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "4326d097dabd4870a1e570af75f205a7b7c0b6ad15f546b8458d2f957c8093be",
+      "pixel": 102,
+      "program": "dark",
+      "response": {
+        "attempts": 2,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 10.548849917016923
+      },
+      "retrieved_utc": "2026-12-25T09:33:32.504411+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b008",
+      "created_utc": "2026-12-25T09:33:47.248492+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "23bb2bd5477914a8bda57011abd42727a9108ab227029c4b3037b8926e610bd8",
+      "pixel": 4,
+      "program": "bright",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 8.205425207968801
+      },
+      "retrieved_utc": "2026-12-25T09:33:47.245406+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b009",
+      "created_utc": "2026-12-25T09:34:00.165019+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "3ad508b03b7870caf360ed19417acc026390236736344c5ddbe6817b241843c1",
+      "pixel": 4,
+      "program": "dark",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 12.90483299997868
+      },
+      "retrieved_utc": "2026-12-25T09:34:00.160518+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b010",
+      "created_utc": "2026-12-25T09:35:59.125022+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "885db7406b3b4784997628a40434030b4de3162947d2250e5f51c912d08d747e",
+      "pixel": 307,
+      "program": "bright",
+      "response": {
+        "attempts": 2,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 14.497449290996883
+      },
+      "retrieved_utc": "2026-12-25T09:35:59.117717+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b011",
+      "created_utc": "2026-12-25T09:36:09.258675+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "ab60cbdd5fb06119d600eadccf59be3fabcc7790d6d452623ea42623fa82382e",
+      "pixel": 307,
+      "program": "dark",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 10.117248583992478
+      },
+      "retrieved_utc": "2026-12-25T09:36:09.250945+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b012",
+      "created_utc": "2026-12-25T09:36:19.722435+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "77143f06f32c288f2077ae691a54c5361a365e8f322624813bed8f8bcad0cdc8",
+      "pixel": 57,
+      "program": "bright",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 3.975739000015892
+      },
+      "retrieved_utc": "2026-12-25T09:36:19.719790+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b013",
+      "created_utc": "2026-12-25T09:36:24.744799+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "b5d8d9cd8f69a2d4e3ea8c247a4c4f53991ae89c06a9b45ccc5e0fa31223a34b",
+      "pixel": 57,
+      "program": "dark",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 5.012503167032264
+      },
+      "retrieved_utc": "2026-12-25T09:36:24.742913+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b014",
+      "created_utc": "2026-12-25T09:36:33.512385+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "37f0d3e21692542fc240d7fb7f99d79b22d5c0de45b32d2c7986fd36c688e0e4",
+      "pixel": 38,
+      "program": "bright",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 8.75695170898689
+      },
+      "retrieved_utc": "2026-12-25T09:36:33.509790+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b015",
+      "created_utc": "2026-12-25T09:36:41.698419+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "5069f2ab1b3bfcde017f23f605528a9b5d0a43a1c776d53378e8d304678ee03f",
+      "pixel": 38,
+      "program": "dark",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 8.175104000023566
+      },
+      "retrieved_utc": "2026-12-25T09:36:41.696496+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b016",
+      "created_utc": "2026-12-25T09:37:18.815353+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "9acbcd451f85f2cd25dd259a8072fa6ab9fdd20279bc415cc434637b5059ca5a",
+      "pixel": 118,
+      "program": "bright",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 9.776695667009335
+      },
+      "retrieved_utc": "2026-12-25T09:37:18.793524+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b017",
+      "created_utc": "2026-12-25T09:38:07.839664+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "47db3c6b614d9bc6d2b894246c4fdcdf4662ac726af26f65a63189506e3caa8e",
+      "pixel": 118,
+      "program": "dark",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 15.961031750019174
+      },
+      "retrieved_utc": "2026-12-25T09:38:07.818022+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b018",
+      "created_utc": "2026-12-25T09:38:33.037493+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "04fd5d272a17128798958a2e54f4399fb6082225eba3ac556bca8db1c2df0bfd",
+      "pixel": 337,
+      "program": "bright",
+      "response": {
+        "attempts": 2,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 12.1672163750045
+      },
+      "retrieved_utc": "2026-12-25T09:38:33.032801+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b019",
+      "created_utc": "2026-12-25T09:38:50.772047+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "bd6995a7b6cc8c35206dafaa61ec631c20d9b83886a4356f5efb87d3ff831315",
+      "pixel": 337,
+      "program": "dark",
+      "response": {
+        "attempts": 1,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 17.72281850001309
+      },
+      "retrieved_utc": "2026-12-25T09:38:50.768226+00:00",
+      "row_count": 0,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-b020",
+      "created_utc": "2026-12-25T09:39:48.147496+00:00",
+      "error": null,
+      "kind": "pilot_batch",
+      "manifest_sha256": "f1629e55e21b6fb4dea94f0dfc2f0566cc4d626721907a8e64c42a895567e640",
+      "pixel": 132,
+      "program": "bright",
+      "response": {
+        "attempts": 2,
+        "content_type": "text/html; charset=utf-8",
+        "elapsed_seconds": 17.82204883400118
+      },
+      "retrieved_utc": "2026-12-25T09:39:48.127827+00:00",
+      "row_count": 250,
+      "status": "success"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e000",
+      "created_utc": "2026-12-25T09:29:11.625755+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "66439e02b52af27ea93f84a7177b094a87640d09c99b25fc5e74791ea9bd554f",
+      "pixel": 102,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e001",
+      "created_utc": "2026-12-25T09:30:45.851568+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "c7036b49c4847b6c93bbbe5c5499915d35143934b24ccc340d4fade1fa52f607",
+      "pixel": 102,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e002",
+      "created_utc": "2026-12-25T09:30:52.444189+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "3d83aa12aa278c1ca15b3ed901c087684e91d6d5f3d119a7515c482b896d5306",
+      "pixel": 102,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e003",
+      "created_utc": "2026-12-25T09:31:18.891851+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "06d4f0082f7b18017fd1d0f90e43d9e93b55e73172d9ac2331d6904a022a9673",
+      "pixel": 102,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e004",
+      "created_utc": "2026-12-25T09:31:25.403024+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "0890ed08d1fb8df5e10e4e2124b3257e8113d4ad9cd7628a97461eacae68072e",
+      "pixel": 102,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e005",
+      "created_utc": "2026-12-25T09:33:16.805782+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "d389ed6033d4dcdcc11a32442b00788eb7b2cf5b8e7ee252e4aef42c816e8ad3",
+      "pixel": 102,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e006",
+      "created_utc": "2026-12-25T09:33:33.847942+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "0c8e2b754daf33bd0632d671496e2a33e75958756c1264f97fc5b80737b2c07c",
+      "pixel": 4,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e007",
+      "created_utc": "2026-12-25T09:34:01.466390+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "d217a52e88224fc35821c31fe1cd6329527700bef65b777a6ad498157cf25778",
+      "pixel": 307,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e008",
+      "created_utc": "2026-12-25T09:35:32.961808+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "412dc3f3f1e92b1e1ec21757977d7f0c6f54fec3b9a1c59dcc8ed4483fac3522",
+      "pixel": 307,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e009",
+      "created_utc": "2026-12-25T09:35:39.439473+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "500480045738f2b93a0f53f9e54a196bedab5e4455edfbc782a45c6f9f195531",
+      "pixel": 307,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e010",
+      "created_utc": "2026-12-25T09:36:10.548567+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "55575e218f88de377e57605685263380eb9aa4f6cccb1b1dc67ef2c9adc62e46",
+      "pixel": 57,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e011",
+      "created_utc": "2026-12-25T09:37:02.949758+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "13c4b0ed1196b626c1ebc5a336bea04c5915689b2835774e99be599bb481c1d2",
+      "pixel": 118,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e012",
+      "created_utc": "2026-12-25T09:37:40.092839+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "15ca1b125abd2edd328b4141e333ed8dfa0e5a28c9114b7e467595b7ac961256",
+      "pixel": 118,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e013",
+      "created_utc": "2026-12-25T09:37:46.660212+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "4d4ac48c3e295b24c757c86ce9f8370cddf00804fa63c80fa80f5dfec489dc80",
+      "pixel": 118,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e014",
+      "created_utc": "2026-12-25T09:38:09.137344+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "6cf33fbde2d945251c8aa074ab1df5115a7857bf47ae56c5b9042858285d9d34",
+      "pixel": 337,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e015",
+      "created_utc": "2026-12-25T09:38:15.660369+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "57bf0ac230ca4d99ef65a6b2f43e10ad92e3ae0777c31f0c0e270c76e54391f2",
+      "pixel": 337,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e016",
+      "created_utc": "2026-12-25T09:38:52.073588+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "748b285855d403e8601490519ca5d926d1f6744c1180511fa8fae1effa2d2424",
+      "pixel": 132,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e017",
+      "created_utc": "2026-12-25T09:39:18.578421+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "a044cc175a804f640358b32a9266269e631e9d2507c8dc34d2caee2c598f7338",
+      "pixel": 132,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e018",
+      "created_utc": "2026-12-25T09:39:25.086683+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "36a0d239b69e36db67f0e879426604c641a294efb1bac74136ba303ceef5963c",
+      "pixel": 132,
+      "program": "bright",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-pilot-v1-e019",
+      "created_utc": "2026-12-25T09:39:49.476048+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "kind": "pilot_request_failure",
+      "manifest_sha256": "5493aa63354a9b41d5f437ba1658b65e9c6158644bd8795cdde96ade270defca",
+      "pixel": 132,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": null,
+      "row_count": null,
+      "status": "failed"
+    },
+    {
+      "bundle": "phase02-queryplan-check-20261225",
+      "created_utc": "2026-12-25T09:32:12.314830+00:00",
+      "error": null,
+      "kind": "pilot_grammar_check",
+      "manifest_sha256": "aced820c232ae87aa402bff362eed9269d365583e18cc284755fa8f7f2303ba7",
+      "pixel": 102,
+      "program": "dark",
+      "response": null,
+      "retrieved_utc": "2026-12-25T09:32:12.310791+00:00",
+      "row_count": 5,
+      "status": "success"
+    }
+  ],
+  "campaign_elapsed_scope": "Wall span from first bounded source request to last persisted failure, including resumptions, diagnostics, concurrent implementation work and client gaps; not CPU time or model runtime.",
+  "campaign_elapsed_span_seconds": 843.058584,
+  "data_artifact_bytes": 3650417,
+  "failed_source_invocations_total": 21,
+  "failed_transport_attempts_note": "Each failed invocation used configured retry=1 for retryable HTTP502/timeouts; initial invocation predates failure-bundle persistence and is retained as a log. No complete failed response body beyond diagnostic excerpts is claimed.",
+  "free_disk_bytes": 112640000000,
+  "initial_failure_evidence": {
+    "bytes": 694,
+    "path": "artifacts/phase02/acquisition/phase02-pilot-acquisition.log",
+    "sha256": "466efb985269837323c57248ca2a065545d0811c9761ceb0ec1de56225654dca"
+  },
+  "known_successful_batch_transport_attempts": 26,
+  "logs": [
+    {
+      "bytes": 694,
+      "path": "artifacts/phase02/acquisition/phase02-pilot-acquisition.log",
+      "sha256": "466efb985269837323c57248ca2a065545d0811c9761ceb0ec1de56225654dca"
+    },
+    {
+      "bytes": 817,
+      "path": "artifacts/phase02/acquisition/phase02-pilot-resume.log",
+      "sha256": "8540fa00649c6ea32e6aa3a94e717fecca5d7f038988d6226828888b3bbb1aea"
+    },
+    {
+      "bytes": 3722,
+      "path": "artifacts/phase02/acquisition/phase02-pilot-resumptions.log",
+      "sha256": "2fe20c98f23a7323a289fef117bc8d62f33286d980781661eae92a762ee4884e"
+    },
+    {
+      "bytes": 3432,
+      "path": "artifacts/phase02/acquisition/phase02-pilot-optimized.log",
+      "sha256": "ad9c760fbb809f64a16ab4f79033b66215e6823ed11ae9a829aaa5cc3d30c6e9"
+    },
+    {
+      "bytes": 23274,
+      "path": "artifacts/phase02/acquisition/phase02-pilot-final-resume.log",
+      "sha256": "9578c63896e13c5629e75ec15c7a2813a50801566b6ff966181768dffdd71b6a"
+    }
+  ],
+  "nonempty_batches": 11,
+  "persisted_failed_source_invocations": 20,
+  "recorded_utc": "2026-12-25T09:42:36.810662+00:00",
+  "requested_source_rows": 10000,
+  "status": "partial_not_gate_pass",
+  "successful_batch_response_elapsed_seconds_sum": 269.6140120019554,
+  "successful_logical_batches": 21,
+  "verified_source_rows": 2750
+}

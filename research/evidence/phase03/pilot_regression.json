@@ -1,0 +1,27 @@
+{
+  "changed_files": [],
+  "elapsed_seconds": 1.0914815419819206,
+  "phase02_reproduction": {
+    "kind": "physics_pilot",
+    "reference_rows": 5327,
+    "row_count": 10000,
+    "scope": "Offline raw/query/join/physics/QA/feature reproduction",
+    "status": "verified"
+  },
+  "preserved_files": 459,
+  "recorded_utc": "2026-12-26T15:09:57.031778+00:00",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 203636736,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "580f77cc0c818d21ae6c109f01dddad51b6a89cd33b2f82498bf8ca727a7e233"
+  },
+  "scope": "Exposed pilot regression only; no fresh/test outcomes inspected"
+}

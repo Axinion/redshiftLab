@@ -1,0 +1,562 @@
+[
+  {
+    "bundle": "phase03-supp04-http-000",
+    "category": "header",
+    "manifest_sha256": "769fc223fd0408e7278a81da68ba513f352f83480b4b9c87901984f639ce6043",
+    "reservation_bundle": "phase03-supp04-http-000-start",
+    "reservation_manifest_sha256": "c536a76537914060c1fd832a860ba505556003770c56e77b64ff886f4fb4eb2e"
+  },
+  {
+    "bundle": "phase03-supp04-http-001",
+    "category": "header",
+    "manifest_sha256": "91ac5bf6dd81a54a751c6dc673c623a796df7606b7a2713929c5576e07c7e551",
+    "reservation_bundle": "phase03-supp04-http-001-start",
+    "reservation_manifest_sha256": "8c543b804719cb06aa689f05d95278bdb7ee7140d59dc6f3e5be0832abd27786"
+  },
+  {
+    "bundle": "phase03-supp04-http-002",
+    "category": "header",
+    "manifest_sha256": "85676dd2d1c3517754260e8b5a86db884f397e4b05140135ccf65b710367d0a0",
+    "reservation_bundle": "phase03-supp04-http-002-start",
+    "reservation_manifest_sha256": "0f42fc1eacbd44afc0e2f6393891e73ab369d7e0ae980387afeb5bc9e12876c1"
+  },
+  {
+    "bundle": "phase03-supp04-http-003",
+    "category": "header",
+    "manifest_sha256": "cce8c27ba1146544fbed18cbcaf08e8c3d9fcdfc70d1a2bd42d1b01911190ed2",
+    "reservation_bundle": "phase03-supp04-http-003-start",
+    "reservation_manifest_sha256": "d135cb4fa7bf16618d05c831a2bbe0186286b93bc9eec8705a6c803d86697065"
+  },
+  {
+    "bundle": "phase03-supp04-http-004",
+    "category": "header",
+    "manifest_sha256": "843fb5f8b7d86d50bead52e77c9db099d49f7d182853b43df296e8aaaadb1347",
+    "reservation_bundle": "phase03-supp04-http-004-start",
+    "reservation_manifest_sha256": "63377e7be4c26c72465432e6eebe84e2bbc60083c5ea3e65f271f98df9d3526e"
+  },
+  {
+    "bundle": "phase03-supp04-http-005",
+    "category": "header",
+    "manifest_sha256": "3114477c07b8d8c253ce7b5bcb1b995171da8c9249dcf270f630b4a71427ad1d",
+    "reservation_bundle": "phase03-supp04-http-005-start",
+    "reservation_manifest_sha256": "189330997fc41805ab036c67e1f26f951c3e0e597be1d405fe9cec9823df3ede"
+  },
+  {
+    "bundle": "phase03-supp04-http-006",
+    "category": "header",
+    "manifest_sha256": "163f5df764ed190432cf6cf3ae4c655cdfe4f2aa7f24b25bb75df8c4c0e47de6",
+    "reservation_bundle": "phase03-supp04-http-006-start",
+    "reservation_manifest_sha256": "b53bd512716690ec5c1450e3e2ec050de301baf766f06082a40bef5854c81ec8"
+  },
+  {
+    "bundle": "phase03-supp04-http-007",
+    "category": "header",
+    "manifest_sha256": "47797db0c7c43b930f01d9cf0a67fcabd78ec0ed75e1a8646830ffe0997be0cc",
+    "reservation_bundle": "phase03-supp04-http-007-start",
+    "reservation_manifest_sha256": "087ea24ab23ebba6736b5e19f24ae6329a4aae88d2ab76115dbe3b4fb93885bd"
+  },
+  {
+    "bundle": "phase03-supp04-http-008",
+    "category": "header",
+    "manifest_sha256": "0c9ecc321caab893ec6a0f6b565cd7440845f5adf42584929133e4d237205e15",
+    "reservation_bundle": "phase03-supp04-http-008-start",
+    "reservation_manifest_sha256": "ca4801cf8f6cfba95118e3a673e18612d75a2420e5d5d0e90a68f590c990c8fa"
+  },
+  {
+    "bundle": "phase03-supp04-http-009",
+    "category": "header",
+    "manifest_sha256": "1cde8dbf514a544eaa0c039059cac5d211d121b3f89f4c5775886bf72ef31213",
+    "reservation_bundle": "phase03-supp04-http-009-start",
+    "reservation_manifest_sha256": "c0e396df9a75bf4e3bbf38fcceb63ddacd0f3f8da4c6336399f5b8a9d20985d2"
+  },
+  {
+    "bundle": "phase03-supp04-http-010",
+    "category": "header",
+    "manifest_sha256": "d92d55023a50fceb06987578b0ea09deca3bc2a08552225b2b5d2bb5517d51f1",
+    "reservation_bundle": "phase03-supp04-http-010-start",
+    "reservation_manifest_sha256": "1746f82de1170b57d2a4991cb76816658d009f5540639b0df3ba818214986e1b"
+  },
+  {
+    "bundle": "phase03-supp04-http-011",
+    "category": "header",
+    "manifest_sha256": "786b64419428b8f8b7aca63a0f4f6ab10c54b5b93bfb59ea1e39c40bb2da2ea1",
+    "reservation_bundle": "phase03-supp04-http-011-start",
+    "reservation_manifest_sha256": "55bfe5404a974762c1c8a7751eebe073983bc010965968ca06b9c4fc1844d746"
+  },
+  {
+    "bundle": "phase03-supp04-http-012",
+    "category": "header",
+    "manifest_sha256": "f85321675db5c3fcc8e872606ad5a90c74267a5458ddd93c47d46c65d8ca1251",
+    "reservation_bundle": "phase03-supp04-http-012-start",
+    "reservation_manifest_sha256": "d18937eab81847e527755fbf3d34d76736f9165306ca4124f0acf007ee2b09bd"
+  },
+  {
+    "bundle": "phase03-supp04-http-013",
+    "category": "header",
+    "manifest_sha256": "9037a46cd48a5e81a58eb71ea589bd87c0003258cdb7903f8d39c0974e21afb1",
+    "reservation_bundle": "phase03-supp04-http-013-start",
+    "reservation_manifest_sha256": "ad5ac55a039e9381959957ede46f55aeda77da145d0421564364869aeb4aee83"
+  },
+  {
+    "bundle": "phase03-supp04-http-014",
+    "category": "identity",
+    "manifest_sha256": "25c30de3761e5828aeab7ba7cd41fe38a5cf59ec3737df36e2958703bf8e4f01",
+    "reservation_bundle": "phase03-supp04-http-014-start",
+    "reservation_manifest_sha256": "be4104b32405108b8392e47c40be0c4704b572e4a78658296f95a12422675299"
+  },
+  {
+    "bundle": "phase03-supp04-http-015",
+    "category": "identity",
+    "manifest_sha256": "cacddec4054cc1937f51aa64a2b60424edf1d0d6ca9a2fc737825c0435b54c39",
+    "reservation_bundle": "phase03-supp04-http-015-start",
+    "reservation_manifest_sha256": "71491aebbdb88cdb704ef4c5bfd60ca35d92c91285302598b3139f0a5a2043c2"
+  },
+  {
+    "bundle": "phase03-supp04-http-016",
+    "category": "identity",
+    "manifest_sha256": "0e4594d3d0f9f1cf6ebca9ceab4a635dba6a9bb211483c08e82b7189293b780c",
+    "reservation_bundle": "phase03-supp04-http-016-start",
+    "reservation_manifest_sha256": "863ba65de339a462699fa034c392ccf3552cb08368ebde9062683bf11bdcdf85"
+  },
+  {
+    "bundle": "phase03-supp04-http-017",
+    "category": "identity",
+    "manifest_sha256": "7eec9952859a5a4b318ff9c07cf2c03d3ddc90408974be3bcd650fb8443ca7da",
+    "reservation_bundle": "phase03-supp04-http-017-start",
+    "reservation_manifest_sha256": "3fb39e00ea0319d68494111a4052d0d989e48411bb21a7529bfa18cfb4e7ebe8"
+  },
+  {
+    "bundle": "phase03-supp04-http-018",
+    "category": "identity",
+    "manifest_sha256": "83d89bcdda94dfb494ad38a0b6c1f23fe809b0ada5f4c1fd093d9bdd0725aad1",
+    "reservation_bundle": "phase03-supp04-http-018-start",
+    "reservation_manifest_sha256": "6c09a9be1ffb9b119a548da1c2540ba112a48c04c728e22a63ae1320d13436fc"
+  },
+  {
+    "bundle": "phase03-supp04-http-019",
+    "category": "identity",
+    "manifest_sha256": "c1aaf4c28d5e274e6fdb752c3a4939911dc8f43b064663ddeb352030026a835d",
+    "reservation_bundle": "phase03-supp04-http-019-start",
+    "reservation_manifest_sha256": "0aa768cd159c6cfde6e63dcdcaa589c0cfbaa7162fda035521d7386122b53578"
+  },
+  {
+    "bundle": "phase03-supp04-http-020",
+    "category": "identity",
+    "manifest_sha256": "5660ba495784b3fa59bc9216e190578409f41d5f74582a029484f2b7db1d150b",
+    "reservation_bundle": "phase03-supp04-http-020-start",
+    "reservation_manifest_sha256": "99e265919ca6cde8df4969ad162f0e555202f27bdf3d6e503d3fc24d5e262bda"
+  },
+  {
+    "bundle": "phase03-supp04-http-021",
+    "category": "identity",
+    "manifest_sha256": "58de004c71c45f2ec8508187b6836ed80549e6f9ff5b4a66b1ccc8d51a6dc5de",
+    "reservation_bundle": "phase03-supp04-http-021-start",
+    "reservation_manifest_sha256": "f7bfa3541ecaf2282577c83f42da8fd91ac370ff474bc8d46ad383e2f4cb47b9"
+  },
+  {
+    "bundle": "phase03-supp04-http-022",
+    "category": "identity",
+    "manifest_sha256": "043b74ffaf94857f8313b25d0087b93c60d28c4ad29ec52c0aebc642f8795803",
+    "reservation_bundle": "phase03-supp04-http-022-start",
+    "reservation_manifest_sha256": "976c884d7c5e0c3376c143443c98e8a8e7dceb9cc1dca2d9fe8c671862ce2b75"
+  },
+  {
+    "bundle": "phase03-supp04-http-023",
+    "category": "identity",
+    "manifest_sha256": "f823d2ae773922961e118e732ebd492c39b0c49ec4c64c5d2472b076b86a4d40",
+    "reservation_bundle": "phase03-supp04-http-023-start",
+    "reservation_manifest_sha256": "ae22fc0d709fc621464824b2ba625545114cbb6dd095900110e37d5918c1062e"
+  },
+  {
+    "bundle": "phase03-supp04-http-024",
+    "category": "identity",
+    "manifest_sha256": "dd29999f3f3880a7d78b711e2e2d0555a3b67c809251e36dabbace2879759ef3",
+    "reservation_bundle": "phase03-supp04-http-024-start",
+    "reservation_manifest_sha256": "3a582b5eae839dc746c9e87887940d45a4f53dfc74ebc2cdc5a3c7b23f952846"
+  },
+  {
+    "bundle": "phase03-supp04-http-025",
+    "category": "identity",
+    "manifest_sha256": "aad3d7d8f797bd6f8df9c1142ae99fb503f12d767681c0856ae8d02946d2fdce",
+    "reservation_bundle": "phase03-supp04-http-025-start",
+    "reservation_manifest_sha256": "dd6fb9408f807b1072723a646ac059c2cb6b3ad7fd9007a959b5c6e29b954da0"
+  },
+  {
+    "bundle": "phase03-supp04-http-026",
+    "category": "identity",
+    "manifest_sha256": "4751a27cfd171739ab694557c7bb5262a1bb051eb36034e1a5691b94fec1f4a5",
+    "reservation_bundle": "phase03-supp04-http-026-start",
+    "reservation_manifest_sha256": "4f843f35224523b8f54976f09d8aa3b50f122d93853247c2738ea653b44e775f"
+  },
+  {
+    "bundle": "phase03-supp04-http-027",
+    "category": "identity",
+    "manifest_sha256": "a5f63433a1c4fc3dfa841ba39d27220eae74001497d1f061c36941e039741ce5",
+    "reservation_bundle": "phase03-supp04-http-027-start",
+    "reservation_manifest_sha256": "80766dde25cffc30942ec72c826182bf534825ecc7a256fd0bb080e9d5680e34"
+  },
+  {
+    "bundle": "phase03-supp04-http-028",
+    "category": "identity",
+    "manifest_sha256": "e1fd0b821c0a7af6887737ae87003dc714e8c99eefcc95c26eb2ebd8971b9237",
+    "reservation_bundle": "phase03-supp04-http-028-start",
+    "reservation_manifest_sha256": "655c36f7420d007325b222dc12064107933bcfd4eabd9d96a831d7cc31e8fc16"
+  },
+  {
+    "bundle": "phase03-supp04-http-029",
+    "category": "identity",
+    "manifest_sha256": "344c1860ebb43f3deca5776b7394d95681c30afc014959d56e1d42ac709c6b8f",
+    "reservation_bundle": "phase03-supp04-http-029-start",
+    "reservation_manifest_sha256": "cc290fde87ac5aa1afd99794dea0e4856c1c9ab397bc9751b87dcd4be21f6fae"
+  },
+  {
+    "bundle": "phase03-supp04-http-030",
+    "category": "identity",
+    "manifest_sha256": "f692d2f134f863d8ece2bd9ae61f759a6a2d97099157618de72786713fd6a417",
+    "reservation_bundle": "phase03-supp04-http-030-start",
+    "reservation_manifest_sha256": "00ce8de09a83e9f1dc1eb4f38682d6da6a760f0f58db2be3dbeef8cc7b1855a3"
+  },
+  {
+    "bundle": "phase03-supp04-http-031",
+    "category": "identity",
+    "manifest_sha256": "70faa66fa7ab3787d86ae665b868facfe246137c3d40b0177259f14cbe9b8f04",
+    "reservation_bundle": "phase03-supp04-http-031-start",
+    "reservation_manifest_sha256": "b2e666a292e859c0e521060a2a0f765aba4a923696cc1c82f2e6effcc1b2fe00"
+  },
+  {
+    "bundle": "phase03-supp04-http-032",
+    "category": "identity",
+    "manifest_sha256": "42cf1693e8decb1d66c15919f0c524234533e725db1ecc2dc0f465b470960e17",
+    "reservation_bundle": "phase03-supp04-http-032-start",
+    "reservation_manifest_sha256": "c25f80e75abb31da175e5d6999aa652d0efc1ca284fc711cc6ab0e1da9df7cb1"
+  },
+  {
+    "bundle": "phase03-supp04-http-033",
+    "category": "identity",
+    "manifest_sha256": "f89f23f7e136bcf2f93b811a83f107b5c57fad0bb26461c9df9f54e490f90ef7",
+    "reservation_bundle": "phase03-supp04-http-033-start",
+    "reservation_manifest_sha256": "9def9428594475304afaec2cd2b93cc0d8dc5bfe3cdc2afd342f77cd2c0524ee"
+  },
+  {
+    "bundle": "phase03-supp04-http-034",
+    "category": "identity",
+    "manifest_sha256": "37d49540258766350ecaf6f6d83e4c99d7fc03fd978f7c3dccb0fd763663c2ce",
+    "reservation_bundle": "phase03-supp04-http-034-start",
+    "reservation_manifest_sha256": "7d105e3432725537a5d46a2aaa69f32e82c57dcb45eae76d7c01cd18d287ce36"
+  },
+  {
+    "bundle": "phase03-supp04-http-035",
+    "category": "identity",
+    "manifest_sha256": "3c815b74e55e7bf72512f39424014573e821b62658fcbf0c8eb5e212986afa40",
+    "reservation_bundle": "phase03-supp04-http-035-start",
+    "reservation_manifest_sha256": "1111fe1804552e75b70c7e6af4c1a192019b03fadeaaecd3b2e966bb42bf7840"
+  },
+  {
+    "bundle": "phase03-supp04-http-036",
+    "category": "identity",
+    "manifest_sha256": "1d2941e605cb53f2dbda4920cecfe0c2efa20d724fefbf67b0389fec8de2ffb0",
+    "reservation_bundle": "phase03-supp04-http-036-start",
+    "reservation_manifest_sha256": "6b1337474d86db60007536458db4f9241ff15eca7065dd5fa1908c0066ea55c3"
+  },
+  {
+    "bundle": "phase03-supp04-http-037",
+    "category": "identity",
+    "manifest_sha256": "dba1cb716a88928b93fff15eba229069155816b56843a883d7dc522a7a5ca522",
+    "reservation_bundle": "phase03-supp04-http-037-start",
+    "reservation_manifest_sha256": "83ca7b4e0656b301c2e7bccaf73af3a2923c891721ec7090084a37be036a4500"
+  },
+  {
+    "bundle": "phase03-supp04-http-038",
+    "category": "identity",
+    "manifest_sha256": "af95035358169a2bec1cdc65dea67fc0eb51272a18b42245e7a4d418f3b50b05",
+    "reservation_bundle": "phase03-supp04-http-038-start",
+    "reservation_manifest_sha256": "2f5ecd4280601937105a2c9a2efbd8bdc200044d1a3d41836583b4ea4656d69d"
+  },
+  {
+    "bundle": "phase03-supp04-http-039",
+    "category": "identity",
+    "manifest_sha256": "097fb6cadc1e92872ef5d209b15b0d391c54c77b0a982e4d9d6b38487d1a700a",
+    "reservation_bundle": "phase03-supp04-http-039-start",
+    "reservation_manifest_sha256": "5c7bd8d240f3a5b4598eb4ff311b78e51c7bc999535bc70f471ff95f71918642"
+  },
+  {
+    "bundle": "phase03-supp04-http-040",
+    "category": "identity",
+    "manifest_sha256": "4c7eefb13ecbb0f570afa8078b1f0ac3e9955376f021995b5f37926f23bb48b9",
+    "reservation_bundle": "phase03-supp04-http-040-start",
+    "reservation_manifest_sha256": "27590969a14ce93a30bdad828f8ca45d4cdaa92ce57f3cd07b28f78585521aec"
+  },
+  {
+    "bundle": "phase03-supp04-http-041",
+    "category": "identity",
+    "manifest_sha256": "c38d7ab862dee53e3a4084db4ad0d01bacca72bddde7738eedf4cebd10ba65e5",
+    "reservation_bundle": "phase03-supp04-http-041-start",
+    "reservation_manifest_sha256": "e8481eed0a3ec41d4b43acb7ae926c4dbf2b5ac0f7d994b7acb417589b880987"
+  },
+  {
+    "bundle": "phase03-supp04-http-042",
+    "category": "identity",
+    "manifest_sha256": "43b4457eaf409657a5923970b1ecc7cd8e3a22b90eb9e16362b19b4ee6ecb17f",
+    "reservation_bundle": "phase03-supp04-http-042-start",
+    "reservation_manifest_sha256": "1a3a74e6850a587d0790ff6d6034193641d1c3ff616f28bd98a511a1a31f5196"
+  },
+  {
+    "bundle": "phase03-supp04-http-043",
+    "category": "identity",
+    "manifest_sha256": "837311ff0f40faba1a177bd5d8e3bd54a93377ce58f87ae3d4919626af3b9797",
+    "reservation_bundle": "phase03-supp04-http-043-start",
+    "reservation_manifest_sha256": "1f38ab94c4482c1e30f2f9e888c66cf0058762b72e1a53cdbfe23acb910f4177"
+  },
+  {
+    "bundle": "phase03-supp04-http-044",
+    "category": "identity",
+    "manifest_sha256": "e20383f94993e999d7d88d0a9f4c89aed17ef8cd8ca5e60bb96802228fd8501f",
+    "reservation_bundle": "phase03-supp04-http-044-start",
+    "reservation_manifest_sha256": "b24cfeb4439bf8550c3a075b6151333fc591409af97ba7c2c6e48917ab2fbbf9"
+  },
+  {
+    "bundle": "phase03-supp04-http-045",
+    "category": "identity",
+    "manifest_sha256": "9492ef436ce014c06a0eb08cb97dd610955b6824f3346d2a3b627ab7dbb3cbec",
+    "reservation_bundle": "phase03-supp04-http-045-start",
+    "reservation_manifest_sha256": "ef800e39e1533781c2c369de548f1b1def62283c460124a1023d98a79f84e08c"
+  },
+  {
+    "bundle": "phase03-supp04-http-046",
+    "category": "identity",
+    "manifest_sha256": "8a25d5a60fa9948b5e6f6fbacc7e3800f4005444c199e7bc83ee794d8840eaaf",
+    "reservation_bundle": "phase03-supp04-http-046-start",
+    "reservation_manifest_sha256": "c657f476e41126dd46b38adf1d3544d6ba1c60a53c552cd175510640acb9a817"
+  },
+  {
+    "bundle": "phase03-supp04-http-047",
+    "category": "identity",
+    "manifest_sha256": "adcd4c6c04b2e5b67ffe69a2aaae74b6c17b3809a071108730af358e11b8a485",
+    "reservation_bundle": "phase03-supp04-http-047-start",
+    "reservation_manifest_sha256": "ac62442fa2d86ff8e7fe9fc9f43bf01099bdbbfec3494e389e05c1a30985f17c"
+  },
+  {
+    "bundle": "phase03-supp04-http-048",
+    "category": "identity",
+    "manifest_sha256": "77e376664f6e5371dac2f4bb68af2f3259ae6a890b0f005fb614e2d6d4dd1203",
+    "reservation_bundle": "phase03-supp04-http-048-start",
+    "reservation_manifest_sha256": "26c395cd471cfa9ec3dea348da3646654fac1d4a44ada26de627dac43c20ec00"
+  },
+  {
+    "bundle": "phase03-supp04-http-049",
+    "category": "identity",
+    "manifest_sha256": "d6d2974efc5a78bdd78a2bb144268cc17dadaebc5d6fe310faea46dd8b853627",
+    "reservation_bundle": "phase03-supp04-http-049-start",
+    "reservation_manifest_sha256": "485d132e8856f725c864d157f09825ce8555a8db03efdec39b779bbdddf5f1d7"
+  },
+  {
+    "bundle": "phase03-supp04-http-050",
+    "category": "identity",
+    "manifest_sha256": "4262730d1bb74f53d8810e13df28c687ed68c753c8c060f31a3887de0b3b6690",
+    "reservation_bundle": "phase03-supp04-http-050-start",
+    "reservation_manifest_sha256": "c4c5cc2f234b1e19f5ac04e746a651951c48981dfad9bc7700ba98e669e3f77c"
+  },
+  {
+    "bundle": "phase03-supp04-http-051",
+    "category": "identity",
+    "manifest_sha256": "06ed1ceeac92d82ecd5457dcc78e9a5988f49442d13d5e6364c84ce15e32a80a",
+    "reservation_bundle": "phase03-supp04-http-051-start",
+    "reservation_manifest_sha256": "e0af0e97a55989c053755c96eafea90dd167167d7f2024d1493cffdd70e199f8"
+  },
+  {
+    "bundle": "phase03-supp04-http-052",
+    "category": "identity",
+    "manifest_sha256": "8fddd42ba79fdd5e47c928098d548afcfec6fe458cb72c8b69e0b95522efc117",
+    "reservation_bundle": "phase03-supp04-http-052-start",
+    "reservation_manifest_sha256": "534ef5f8b13fd51004b9629c017c476f4b75fd1b36e5a4f1eca656aa3e5e7a48"
+  },
+  {
+    "bundle": "phase03-supp04-http-053",
+    "category": "identity",
+    "manifest_sha256": "3d57ff836bffc48a1cd10945eecbe791953d3a338a82891ddbbd370183bf4fb5",
+    "reservation_bundle": "phase03-supp04-http-053-start",
+    "reservation_manifest_sha256": "68f96ccaf15834869c938e0fc859d50435074642e077f35ead69fda1830a8257"
+  },
+  {
+    "bundle": "phase03-supp04-http-054",
+    "category": "identity",
+    "manifest_sha256": "00cb2bb07c042d019915dc0c6ab0403e0d0cb0fe92ef336855073ab1b8d027b1",
+    "reservation_bundle": "phase03-supp04-http-054-start",
+    "reservation_manifest_sha256": "cdce71b2efed2321b7f5b0535259b677df2896081850fe3362535054014c3434"
+  },
+  {
+    "bundle": "phase03-supp04-http-055",
+    "category": "identity",
+    "manifest_sha256": "73f85cdf9134027ec46edf82b0090b593854a791895a6f2108b53aec06511a9b",
+    "reservation_bundle": "phase03-supp04-http-055-start",
+    "reservation_manifest_sha256": "852bd8563dc831de0b8697cbaa80b51907bc1301934147c595a70732e586e149"
+  },
+  {
+    "bundle": "phase03-supp04-http-056",
+    "category": "identity",
+    "manifest_sha256": "7686f3feec9abfffe1a3753687f3c441da91e78e6e39d10ca2715fcbd18ddadd",
+    "reservation_bundle": "phase03-supp04-http-056-start",
+    "reservation_manifest_sha256": "29d8e641541bad3980efd302cd348a12c1b67133c8247566a47c313725f81b76"
+  },
+  {
+    "bundle": "phase03-supp04-http-057",
+    "category": "identity",
+    "manifest_sha256": "d6643e30abde11ad41eccb5288568dbff34dba5906d333d744ef3af2b13e4420",
+    "reservation_bundle": "phase03-supp04-http-057-start",
+    "reservation_manifest_sha256": "4e45738c9d83fd7482435d8008146a5814b3938a5ee32eb80af869414f28ffb1"
+  },
+  {
+    "bundle": "phase03-supp04-http-058",
+    "category": "identity",
+    "manifest_sha256": "e06b340d76ffd83d6398e4657e60ecbe7dd85a87dd672aed1c528c50aa05f148",
+    "reservation_bundle": "phase03-supp04-http-058-start",
+    "reservation_manifest_sha256": "4cf7c8aa26c82842a5b19c749924d8fa82d6c4aea84bdc0bfc398fa60436742a"
+  },
+  {
+    "bundle": "phase03-supp04-http-059",
+    "category": "identity",
+    "manifest_sha256": "b8c4ef93cd398f1ab7fb06cd935d1b2f6d753b20ed8d6eb0fc8850fddfd67344",
+    "reservation_bundle": "phase03-supp04-http-059-start",
+    "reservation_manifest_sha256": "2d64e5d68d9501e299fea5bac67bcc507c605404c9cd48777ee0f7f05ba4f51d"
+  },
+  {
+    "bundle": "phase03-supp04-http-060",
+    "category": "identity",
+    "manifest_sha256": "26e87a6115fd9e2bdc1216fce6351d3868dfd824bc5cb72d51996f9660931ec2",
+    "reservation_bundle": "phase03-supp04-http-060-start",
+    "reservation_manifest_sha256": "239c0fcb032a9f57c45ea8d3978361038765a16704a2c184f9ea99ce4bf44e84"
+  },
+  {
+    "bundle": "phase03-supp04-http-061",
+    "category": "identity",
+    "manifest_sha256": "9dce0ae2c86281fba336039f61c32883fae7fde75d0249cdcddf5211b80588dd",
+    "reservation_bundle": "phase03-supp04-http-061-start",
+    "reservation_manifest_sha256": "75883559e22c32a424667fc280c1871a6f24e7d9bf76686e14b4d61eabfb5042"
+  },
+  {
+    "bundle": "phase03-supp04-http-062",
+    "category": "identity",
+    "manifest_sha256": "cbe5aede6d2b0ad93b21bff2e972478980c399b513a58066f3680c4ed0da72c5",
+    "reservation_bundle": "phase03-supp04-http-062-start",
+    "reservation_manifest_sha256": "89d7f4a729a70ad1243f114bb910e511b09317896554a18748500373641a3e8b"
+  },
+  {
+    "bundle": "phase03-supp04-http-063",
+    "category": "identity",
+    "manifest_sha256": "c6d452b7923451651acdd89e79db96f6d701715b557e9773c10d04b44b79b394",
+    "reservation_bundle": "phase03-supp04-http-063-start",
+    "reservation_manifest_sha256": "a6736440cf2ee7fdc77777317a3a0b71029393410291fc6df30f367ae432236e"
+  },
+  {
+    "bundle": "phase03-supp04-http-064",
+    "category": "identity",
+    "manifest_sha256": "5348302dd651fe98938a2205523645713591a98773eabcc739d037ba9961f6c8",
+    "reservation_bundle": "phase03-supp04-http-064-start",
+    "reservation_manifest_sha256": "85d48df9beddf0483bf1a5edcd9dae8933722c4bd18c855b55fee39662ddeadc"
+  },
+  {
+    "bundle": "phase03-supp04-http-065",
+    "category": "identity",
+    "manifest_sha256": "16334a27da1105eb00bfdd0ef520d7b45a5aecf305970802c5aac9f743981700",
+    "reservation_bundle": "phase03-supp04-http-065-start",
+    "reservation_manifest_sha256": "8329a99d74b9f2d7701bb2115e5e01a0ac1838c68b21079f616941c92db255fb"
+  },
+  {
+    "bundle": "phase03-supp04-http-066",
+    "category": "identity",
+    "manifest_sha256": "5a17b30686209379e85161983a18db20ba167250e96c558085c9a8f02870628d",
+    "reservation_bundle": "phase03-supp04-http-066-start",
+    "reservation_manifest_sha256": "bee94ce2db88cef772aaf5b0cd80595d0f0b192d0d58c62ef1ce0eac137a09ce"
+  },
+  {
+    "bundle": "phase03-supp04-http-067",
+    "category": "identity",
+    "manifest_sha256": "10cb0a647e7e9e11080ffafa6ce8a664d8d97a04d4ad9a020dd761c4d0bcf8c0",
+    "reservation_bundle": "phase03-supp04-http-067-start",
+    "reservation_manifest_sha256": "e9c2522e8dc54b063fbb8fc45f188a909372961a8e5ba2ad0bc919d61dcd1c9e"
+  },
+  {
+    "bundle": "phase03-supp04-http-068",
+    "category": "identity",
+    "manifest_sha256": "fa94179d6c6a1fdef54b437185fe68faf070af3a37864e2d5534c12462f661b6",
+    "reservation_bundle": "phase03-supp04-http-068-start",
+    "reservation_manifest_sha256": "07ea56641986fa9208c5a18cf108b05e7c233a8584ba6cff43b917288bae816c"
+  },
+  {
+    "bundle": "phase03-supp04-http-069",
+    "category": "identity",
+    "manifest_sha256": "15dd2fe2a52942c3520a225cb9999612a6ea22ec097d86e4f65971b8e3296fc9",
+    "reservation_bundle": "phase03-supp04-http-069-start",
+    "reservation_manifest_sha256": "60fce64c391cef6c503749ea20b0145367a0850384e034984d86257278d74e97"
+  },
+  {
+    "bundle": "phase03-supp04-http-070",
+    "category": "identity",
+    "manifest_sha256": "1502b7bf5420fea208540f15803980c1b96e00acd742de693a0a02b89bfdf65c",
+    "reservation_bundle": "phase03-supp04-http-070-start",
+    "reservation_manifest_sha256": "a60dc35c0a372a23e2dea2c323689c321d7b70c06ec11b9b1dc81a0993ebaa56"
+  },
+  {
+    "bundle": "phase03-supp04-http-071",
+    "category": "identity",
+    "manifest_sha256": "5531015f2af3079fb38cf5bef37e3fd03424e143fe99c6996013beffaadd44cd",
+    "reservation_bundle": "phase03-supp04-http-071-start",
+    "reservation_manifest_sha256": "c4503e737b71544e9c3144515f44e3a8578de7a4dfd54efbf76aea5a01c3beda"
+  },
+  {
+    "bundle": "phase03-supp04-http-072",
+    "category": "identity",
+    "manifest_sha256": "787798d27fe403d29fba9c543b445b2f0fb0cc6476135fa45a7d0aedafcdc759",
+    "reservation_bundle": "phase03-supp04-http-072-start",
+    "reservation_manifest_sha256": "c13c8bacbf0e54419cd7d39bf6c589274d89591f56405685d60db3c6ecb01936"
+  },
+  {
+    "bundle": "phase03-supp04-http-073",
+    "category": "identity",
+    "manifest_sha256": "f476837e84d87d58390e8182d37848d0b165398d5a3e9f1f6f10aae6ff98254e",
+    "reservation_bundle": "phase03-supp04-http-073-start",
+    "reservation_manifest_sha256": "e8ede10ad38cf7f0ce2d874b5095f15757277aef877c40d78c31660427c6c97e"
+  },
+  {
+    "bundle": "phase03-supp04-http-074",
+    "category": "identity",
+    "manifest_sha256": "5224023481c3ef709d6ca600c7d845dc997ea1834a8a18855d29a8cc08d86f47",
+    "reservation_bundle": "phase03-supp04-http-074-start",
+    "reservation_manifest_sha256": "609695c5c1e2d849b0701b93ac38fdc98c7b6d48f9cca9e988bb4690348304b4"
+  },
+  {
+    "bundle": "phase03-supp04-http-075",
+    "category": "pilot_row",
+    "manifest_sha256": "6b061481a743003c9449b76ee5c1a75664ac94866b546ea31c5a4a7493b060c8",
+    "reservation_bundle": "phase03-supp04-http-075-start",
+    "reservation_manifest_sha256": "b011aaa6b7da03288dd0d80d603ce393c634a0ab118f546a7efca8f36902fb0b"
+  },
+  {
+    "bundle": "phase03-supp04-http-076",
+    "category": "pilot_row",
+    "manifest_sha256": "af79f071d67c46010ec11ca799baf8eea3e03cdb6c0fbe533681de9f47ee2544",
+    "reservation_bundle": "phase03-supp04-http-076-start",
+    "reservation_manifest_sha256": "61162420c21ddc0eda9d5f2ef417bc888a54d4960b448ab5881570f090c74186"
+  },
+  {
+    "bundle": "phase03-supp04-http-077",
+    "category": "pilot_row",
+    "manifest_sha256": "5ec3cae50f653a962dceb0e04303a7279fd5a9e906b0aa4e28f2379f362a513a",
+    "reservation_bundle": "phase03-supp04-http-077-start",
+    "reservation_manifest_sha256": "f184108bb34f862b78f3d5cb66af91f75a75566f023384b90c5215f2c26ace4a"
+  },
+  {
+    "bundle": "phase03-supp04-http-078",
+    "category": "pilot_row",
+    "manifest_sha256": "e020f9050f80d9a766457dd5534ad228528a70eb9fd66fb2222c61de63b5ab5d",
+    "reservation_bundle": "phase03-supp04-http-078-start",
+    "reservation_manifest_sha256": "c109bc5fa1cee03793ef99e4624e474b63153114fe2043caea154095d4144c4e"
+  },
+  {
+    "bundle": "phase03-supp04-http-079",
+    "category": "pilot_row",
+    "manifest_sha256": "d554e2a538fe2dd732c4f910fd180a29d528273db448b631c992425b4b71c245",
+    "reservation_bundle": "phase03-supp04-http-079-start",
+    "reservation_manifest_sha256": "c3a0049cd8381bcaf74eab5ab34d54eeae8f2de72e50d645f449a0a03c03a70d"
+  }
+]

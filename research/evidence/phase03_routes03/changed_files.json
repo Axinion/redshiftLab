@@ -1,0 +1,166 @@
+{
+  "created_utc": "2026-12-26T16:46:13.619855+00:00",
+  "historical_handoff_changes": false,
+  "local_ignored_artifacts": [
+    "artifacts/phase03_routes03/complete_header.py",
+    "artifacts/phase03_routes03/finalize_evidence.py",
+    "artifacts/phase03_routes03/format.log",
+    "artifacts/phase03_routes03/lint.log",
+    "artifacts/phase03_routes03/metadata_validation.log",
+    "artifacts/phase03_routes03/phase03-routes03-http-00.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-00.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-01.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-01.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-02.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-02.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-03.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-03.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-04.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-04.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-05.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-05.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-06.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-06.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-07.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-07.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-08.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-08.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-09.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-09.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-10.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-10.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-11.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-11.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-12.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-12.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-13.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-13.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-14.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-14.headers",
+    "artifacts/phase03_routes03/phase03-routes03-http-15.body",
+    "artifacts/phase03_routes03/phase03-routes03-http-15.headers",
+    "artifacts/phase03_routes03/pilot-reproduction.log",
+    "artifacts/phase03_routes03/pytest.log",
+    "artifacts/phase03_routes03/record_findings.py",
+    "artifacts/phase03_routes03/request_metadata.py",
+    "artifacts/phase03_routes03/seal_findings.py",
+    "artifacts/phase03_routes03/update_context.py",
+    "artifacts/phase03_routes03/zall_primary.hdr",
+    "artifacts/phase03_routes03/zall_zcatalog.hdr"
+  ],
+  "local_raw_bundles": [
+    "phase03-routes03-start",
+    "phase03-routes03-http-00",
+    "phase03-routes03-http-01",
+    "phase03-routes03-http-02",
+    "phase03-routes03-http-03",
+    "phase03-routes03-http-04",
+    "phase03-routes03-http-05",
+    "phase03-routes03-http-06",
+    "phase03-routes03-http-07",
+    "phase03-routes03-http-08",
+    "phase03-routes03-http-09",
+    "phase03-routes03-http-10",
+    "phase03-routes03-http-11",
+    "phase03-routes03-http-12",
+    "phase03-routes03-http-13",
+    "phase03-routes03-http-14",
+    "phase03-routes03-http-15",
+    "phase03-routes03-outcome"
+  ],
+  "lock_changes": false,
+  "master_changes": false,
+  "persistent_files": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "ddff5585e0d6057deb6dad768334d2b661d5626235860ade4fbfd4fa7b21829a"
+    },
+    {
+      "path": "README.md",
+      "sha256": "7763e6ad6bf604acbf508abe46ebebb7d4559bd6f250f35c69f46904756ff0ec"
+    },
+    {
+      "path": "configs/phase03_routes03.json",
+      "sha256": "2413dd4d47319c424850137c422999da97d14fc6362e8b1f327cd3c75881e0a0"
+    },
+    {
+      "path": "docs/phase03_routes03.md",
+      "sha256": "645cc2a60a4be680da6cddbd2127860b1137e8a9f60f6c80faa02233c25d84a8"
+    },
+    {
+      "path": "docs/architecture.md",
+      "sha256": "e765fc26c703152230a6b977557bbcfbdcab91225352605b38d99f012c8c01c3"
+    },
+    {
+      "path": "research/decisions.md",
+      "sha256": "10756946db47f1b8d2bbfcb6566ae168621f2f66f38f56de07a7725ef863ec7a"
+    },
+    {
+      "path": "research/phase_tracker.md",
+      "sha256": "e0f17f362d1dcbc04366ae4b6cb5edadb92758ce1358df7500e085e6fb0bd7c3"
+    },
+    {
+      "path": "research/limitations.md",
+      "sha256": "dfc1a24f9ff6a2ecbff18b91ee3b19f09fadc68cd195d2f3d628e6e61ef0186e"
+    },
+    {
+      "path": "research/ai_log.md",
+      "sha256": "f16ae355a627a5b7f6a3b42b7f32dcc1e3d62e85079dea13a3442d8fd21ece4b"
+    },
+    {
+      "path": "research/source_register.md",
+      "sha256": "1a83f60641c722fe1ca183a620fc7132fa179d826b4224d764eec5117fee2d2c"
+    },
+    {
+      "path": "research/phase03_protocol.md",
+      "sha256": "f1dde4ab71d1fd84a323970bda2ecc4bbff311053a6601e6c3c1f1147f30312e"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/acquisition.json",
+      "sha256": "7d3c914275431262b48b860d99fb1a0478c2bbd698800da010c60f958cf413ab"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/aws_header_schema.json",
+      "sha256": "602aa1ef2c3d53b659d3a0724814975d366070f03d4885223663896f7924d348"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/checks.json",
+      "sha256": "db3f8c76a2b0b7d7efccbc7b3d2ca7bb97269850e9d34eb435ad08f5d67e65d0"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/documentation_check.json",
+      "sha256": "87300bcfc749c5a08c57f133159bc2000fc27c32217b38327d3b85997d4eac8c"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/preservation_after.json",
+      "sha256": "9ab941d2842e86d5648e32fee1a679a9d39ed09b2e0c0ee4df8d9eabae9505c4"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/preservation_before.json",
+      "sha256": "3ea2aeaaaab0192708c51869c585f6ac9279d00449bbdb029ef42f92d8047366"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/resources_final.json",
+      "sha256": "2b639404f943578d944445049659d3132deddd3e90f80f3513c2a999f2fc1405"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/route_findings.json",
+      "sha256": "0da73af9b771c6521b57da464f0955b8b494f8357be6e25850095f39d960f4b8"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/validation.json",
+      "sha256": "2906bb69d46f3071f69479696383c62b91fa998b8641e8dae82ecd7646b32f0b"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/validation_recipe.py.txt",
+      "sha256": "d3173fa727b165c5c4b506ec51ee951e7d6a1ca3c1a8ae3b63b290c2dddb717b"
+    },
+    {
+      "path": "research/evidence/phase03_routes03/web_operations.json",
+      "sha256": "e5e7e7221f5e8639621d613f5ec1c3461e2537d4af3d79ac0d82c3cd83a0c339"
+    }
+  ],
+  "production_source_changes": [],
+  "test_changes": [],
+  "this_inventory": "research/evidence/phase03_routes03/changed_files.json"
+}

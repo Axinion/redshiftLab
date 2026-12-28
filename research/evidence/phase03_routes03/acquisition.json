@@ -1,0 +1,107 @@
+{
+  "actual_probe_rows": 0,
+  "actual_role_counts": null,
+  "bounded_subset_selector_verified": false,
+  "created_utc": "2026-12-26T16:44:27.942461+00:00",
+  "direct_curl_exit0": 15,
+  "direct_curl_exit63_head_size_check": 1,
+  "direct_http_attempts": 16,
+  "direct_http_status_200": 2,
+  "direct_http_status_206": 14,
+  "final_test_manifest": null,
+  "fresh_source_rows": 0,
+  "full_current_contract_verified": false,
+  "historical_files_preserved": 726,
+  "investigation_span_start_to_seal_seconds": 646.251377,
+  "kind": "official_alternative_route_investigation_outcome",
+  "logical_research_operations": 32,
+  "normalized_fits_metadata_body_bytes": 40320,
+  "operator_notes": [
+    "First AWS HEAD returned HTTP200 and curl63 because --max-filesize checked the advertised22371272640-byte object; no catalog body was transferred. Its455-byte response.bin is captured HEAD output, mislabeled response_body_bytes in that immutable report. Normalize HEAD body bytes to0 in this outcome; retain the original record. Later script HEAD handling distinguishes output/header bytes.",
+    "European HEAD advertised0-byte HTML while RANGE206 returned a FITS header with total22371272640. Header equality covers only2880 bytes; whole-file equality/checksums unverified.",
+    "The actual complete136-column AWS header is verified metadata; it does not validate astronomical rows or the combined DR9 photometry contract.",
+    "Both earlier campaigns/failure histories/exclusions remain intact. Count caps are exhausted for this separate investigation; no new request, fresh-frame extraction or Phase04 work follows."
+  ],
+  "parent_outcomes": [
+    {
+      "bundle": "phase03-frame-v1-outcome",
+      "manifest_sha256": "a909a819bac88dd9be9755fffe96691f0fe27ffdef81a2825d7a51cd5c72bb76"
+    },
+    {
+      "bundle": "phase03-campaign02-outcome",
+      "manifest_sha256": "7edd4ec55de07d102928014d52b997f8a4b304e1c302a19e557b89012ef1beca"
+    }
+  ],
+  "phase03_gate": "blocked_not_accepted",
+  "phase04_started": false,
+  "real_selection_counts": null,
+  "real_train_thresholds": null,
+  "requests": [
+    {
+      "bundle": "phase03-routes03-http-00",
+      "manifest_sha256": "4bf554b4a33245dd7e4ab620cb8a50469763546a45d5d8776fd86d332c8d7cca"
+    },
+    {
+      "bundle": "phase03-routes03-http-01",
+      "manifest_sha256": "ace5c171159ca0ee6597b6033c1e72718a4f2022b46659efb56154ca84faf761"
+    },
+    {
+      "bundle": "phase03-routes03-http-02",
+      "manifest_sha256": "45e1901ea8231bfc8913cd4aff491e99492629b06686ddc60af7145cd3e128b5"
+    },
+    {
+      "bundle": "phase03-routes03-http-03",
+      "manifest_sha256": "9955f4f19acde0a8c14a52843be8b04d2ef17713268e5f00e4628de1d2ac2b87"
+    },
+    {
+      "bundle": "phase03-routes03-http-04",
+      "manifest_sha256": "15e0570e30506db24d6d7ee99ed2048842bd23d01a3bd1f28d40fc5231b827b5"
+    },
+    {
+      "bundle": "phase03-routes03-http-05",
+      "manifest_sha256": "3aaa2a02ee00561850e30ff2f3e2ce10225726d40a44e1c595720054f48b7c5a"
+    },
+    {
+      "bundle": "phase03-routes03-http-06",
+      "manifest_sha256": "1dae539581b25bcd37efd723081c0bf6c4a6cd9a43727ebcfa2f2c6d13db6616"
+    },
+    {
+      "bundle": "phase03-routes03-http-07",
+      "manifest_sha256": "810e06e525baa871831f5d3971a33bd8b38982c99104f2b08d33b811f6b552bf"
+    },
+    {
+      "bundle": "phase03-routes03-http-08",
+      "manifest_sha256": "53a285ad99301f550d18af95fb4a53277a8809580d4680cb47a3036aba6990c2"
+    },
+    {
+      "bundle": "phase03-routes03-http-09",
+      "manifest_sha256": "348cdc511619c9b90a51cd4e2cff31ec92a44ff0cf1a0fc03300ba25e5d7702c"
+    },
+    {
+      "bundle": "phase03-routes03-http-10",
+      "manifest_sha256": "994e705a42f6d0f92713e0dfa9f06c7a3962a71346ed8706ac11c22e15657294"
+    },
+    {
+      "bundle": "phase03-routes03-http-11",
+      "manifest_sha256": "955e4e7d42095dee4d69b12ca7f85619b9d12304ce9a90b02f2e4f365386644f"
+    },
+    {
+      "bundle": "phase03-routes03-http-12",
+      "manifest_sha256": "7159a8b8ab6b9ab9c9e31bcf75ea3454929a02fff5502a93642cc3f572ec2a12"
+    },
+    {
+      "bundle": "phase03-routes03-http-13",
+      "manifest_sha256": "8e4648a3e7e62a43e845335ba3ab6f488b9463ae4c5f14f22807f2736b21e95c"
+    },
+    {
+      "bundle": "phase03-routes03-http-14",
+      "manifest_sha256": "9ca73e059344344339a72ff04fc30544ed9a894ef17ace1a0bfc1e69ab84c6cb"
+    },
+    {
+      "bundle": "phase03-routes03-http-15",
+      "manifest_sha256": "3b365de40b2deb71073644cc1a9fbbb62beb46ef60ad9c9e7f901844bbacd76c"
+    }
+  ],
+  "start_manifest_sha256": "0d76ca338a44e526d81ddea25fbad8fb3f766bb9a3422b58a7a1de3fc7c64439",
+  "status": "metadata_access_resolved_full_acquisition_contract_pending"
+}

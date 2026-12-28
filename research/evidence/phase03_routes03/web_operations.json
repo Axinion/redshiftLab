@@ -1,0 +1,223 @@
+{
+  "campaign_id": "phase03-routes03",
+  "logical_research_operations": 32,
+  "budget": 32,
+  "note": "Search queries/open/click/find items counted individually; the one GitHub documentation read is conservatively included. These are requested operations, not an estimate of the browsing service's internal HTTP requests.",
+  "calls": [
+    {
+      "index": 0,
+      "connector": "web",
+      "request": {
+        "search_query": [
+          {
+            "q": "site.data.desi.lbl.gov dr1 access database public catalogs download healpix zcatalog"
+          },
+          {
+            "q": "site:data.desi.lbl.gov doc access database DESI DR1 SPARCL sciserver"
+          },
+          {
+            "q": "site:desidatamodel.readthedocs.io zpix SURVEY PROGRAM FLUX_IVAR MW_TRANSMISSION"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "index": 1,
+      "connector": "web",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://data.desi.lbl.gov/doc/access/"
+          },
+          {
+            "ref_id": "https://data.desi.lbl.gov/doc/access/database/"
+          },
+          {
+            "ref_id": "https://data.desi.lbl.gov/doc/organization/"
+          },
+          {
+            "ref_id": "https://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_REDUX/SPECPROD/zcatalog/v1/zpix-SURVEY-PROGRAM.html"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "index": 2,
+      "connector": "web",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://data.desi.lbl.gov/doc/access/",
+            "lineno": 112
+          },
+          {
+            "ref_id": "https://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_REDUX/SPECPROD/zcatalog/v1/zpix-SURVEY-PROGRAM.html",
+            "lineno": 129
+          }
+        ],
+        "click": [
+          {
+            "ref_id": "turn29view0",
+            "id": 27
+          },
+          {
+            "ref_id": "turn29view0",
+            "id": 31
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "index": 3,
+      "connector": "web",
+      "request": {
+        "search_query": [
+          {
+            "q": "site:registry.opendata.aws desi desidata parquet"
+          },
+          {
+            "q": "site:cosmohub.pic.es DESI DR1 catalog columns registration"
+          },
+          {
+            "q": "site:data.desi.lbl.gov photometry fits DR1 MW_TRANSMISSION NOBS"
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://www.legacysurvey.org/dr9/files/"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "index": 4,
+      "connector": "web",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://cosmohub.pic.es/"
+          },
+          {
+            "ref_id": "https://desidata.s3.amazonaws.com/index.html"
+          }
+        ],
+        "click": [
+          {
+            "ref_id": "turn29view0",
+            "id": 28
+          },
+          {
+            "ref_id": "turn29view3",
+            "id": 2
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "index": 5,
+      "connector": "web",
+      "request": {
+        "click": [
+          {
+            "ref_id": "turn32view0",
+            "id": 6
+          },
+          {
+            "ref_id": "turn32view0",
+            "id": 10
+          }
+        ],
+        "open": [
+          {
+            "ref_id": "https://www.legacysurvey.org/dr9/catalogs/"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "index": 6,
+      "connector": "web",
+      "request": {
+        "search_query": [
+          {
+            "q": "site:data.desi.lbl.gov/doc/releases/dr1/vac fastphot photometry metadata"
+          },
+          {
+            "q": "site:desidatamodel.readthedocs.io redrock ZCAT_PRIMARY healpix"
+          }
+        ],
+        "find": [
+          {
+            "ref_id": "turn33view2",
+            "pattern": "register"
+          },
+          {
+            "ref_id": "turn29view1",
+            "pattern": "photometry"
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "index": 7,
+      "connector": "web",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://data.desi.lbl.gov/doc/releases/dr1/vac/lsdr9-photometry/"
+          },
+          {
+            "ref_id": "https://cosmohub.pic.es/faqs",
+            "lineno": 50
+          }
+        ],
+        "response_length": "long"
+      }
+    },
+    {
+      "index": 8,
+      "connector": "web",
+      "request": {
+        "click": [
+          {
+            "ref_id": "turn35view0",
+            "id": 25
+          }
+        ],
+        "response_length": "short"
+      }
+    },
+    {
+      "index": 9,
+      "connector": "GitHub",
+      "request": {
+        "repository_full_name": "moustakas/desi-photometry",
+        "path": "README.md",
+        "start_line": 180,
+        "end_line": 371
+      }
+    },
+    {
+      "index": 10,
+      "connector": "web",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://data.desi.lbl.gov/public/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/"
+          },
+          {
+            "ref_id": "https://desidata.s3.amazonaws.com/?list-type=2&prefix=dr1%2Fvac%2Fdr1%2Flsdr9-photometry%2Firon%2Fv1.1%2Fobserved-targets%2Ftractorphot%2F&max-keys=3"
+          }
+        ],
+        "response_length": "long"
+      }
+    }
+  ]
+}

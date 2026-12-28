@@ -1,0 +1,33 @@
+{
+  "actual_role_counts": null,
+  "created_utc": "2026-12-26T19:59:53.245531+00:00",
+  "cumulative_http_attempts": 170,
+  "cumulative_navigation_requests": 149,
+  "cumulative_navigation_values_budgeted": 413,
+  "cumulative_response_bytes": 59328,
+  "failed_followup_requests": 1,
+  "final_test_manifest": null,
+  "followup_http_attempts": 90,
+  "followup_response_bytes": 7935,
+  "fresh_rows": 0,
+  "historical_files_preserved": 1619,
+  "known_pilot_keys_matched": 5,
+  "new_full_rows": 0,
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 25935872,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "580f77cc0c818d21ae6c109f01dddad51b6a89cd33b2f82498bf8ca727a7e233"
+  },
+  "source_metadata_rows": 87,
+  "source_outcomes_read": 0,
+  "status": "verified_source_identity_and_partition_metadata_replay",
+  "successful_followup_requests": 89
+}

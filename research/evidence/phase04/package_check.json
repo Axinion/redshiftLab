@@ -1,0 +1,19 @@
+{
+  "distributions": {
+    ".gitignore": {
+      "bytes": 1,
+      "sha256": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1"
+    },
+    "redshiftlab-0.1.0-py3-none-any.whl": {
+      "bytes": 84720,
+      "sha256": "dd720b390343d535e333ad2fca2b1e3bbc72fb479a2617ab2e458d3958b411e4"
+    },
+    "redshiftlab-0.1.0.tar.gz": {
+      "bytes": 3650736,
+      "sha256": "c140b2d6d7ccf02476819f92f365e4ac6799e39fff4ce5f167a5a8eef54ea440"
+    }
+  },
+  "sdist_source_bytes_match": true,
+  "survey_data_excluded": true,
+  "wheel_source_bytes_match": true
+}

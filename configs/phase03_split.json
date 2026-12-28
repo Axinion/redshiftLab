@@ -1,0 +1,40 @@
+{
+  "fractions": [
+    0.55,
+    0.15,
+    0.1,
+    0.15,
+    0.05
+  ],
+  "min_calibration_group": 200,
+  "moderate_floor": 0.25,
+  "moderate_slope": 2.0,
+  "natural_shift": "south_source_to_north_target",
+  "nside": 8,
+  "order": "nested",
+  "pilot_exposure_manifest_sha256": "0bbd590817eead02afd3f8377092af0425f5d5553d98e81782a0f75592b58923",
+  "primary_feature_set": "F1",
+  "roles": [
+    "train",
+    "validation",
+    "calibration",
+    "test",
+    "adaptation"
+  ],
+  "run_id": "phase03-benchmark-v1",
+  "seed": 20261225,
+  "selection_seeds": [
+    17,
+    43,
+    101
+  ],
+  "selection_variable": "extinction_corrected_r_AB_magnitude",
+  "severe_floor": 0.05,
+  "severe_slope": 4.0,
+  "source_support": [
+    0.001,
+    1.5
+  ],
+  "split_version": 1,
+  "support_gap_quantile": 0.75
+}

@@ -1,0 +1,84 @@
+{
+  "acceptance": {
+    "elapsed_seconds": 114.32472095900448,
+    "runtime": {
+      "backend": "cpu",
+      "code_commit": null,
+      "code_dirty": true,
+      "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+      "machine": "arm64",
+      "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "process_peak_rss_bytes": 462356480,
+      "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+      "python": "3.12.9",
+      "source_tree_sha256": "c9b5ff74fa15ee66da50be4e2d6ca7ac7d7d0ff064eec7f96c4ad21628123348"
+    }
+  },
+  "acquisition": {
+    "archive_cap_bytes": 3221225472,
+    "archived_response_bytes": 2885402028,
+    "attempt_cap": 24000,
+    "canonical_cap_bytes": 134217728,
+    "canonical_csv_bytes": 55762951,
+    "completed_utc": "2026-12-28T04:05:50.148642+00:00",
+    "failure_scope": "One operator interruption plus two recovered RemoteDisconnected events before headers; local contract/preflight failures retained separately",
+    "http_attempts": 11088,
+    "no_remote_table_read_in_full": true,
+    "original_start_utc": "2026-12-28T02:33:09.431664+00:00",
+    "peak_rss_bytes": 188841984,
+    "physical_body_bytes_recorded": 4957241268,
+    "physical_body_upper_bound_bytes": 4958289844,
+    "physical_cap_bytes": 8589934592,
+    "remote_objects_accessed": 42,
+    "request_elapsed_max_seconds": 8.032392875000369,
+    "unknown_interrupted_transfer_allowance_bytes": 1048576,
+    "unsuccessful_invocations": 3,
+    "validated_206": 11085,
+    "wall_cap_seconds": 7200,
+    "wall_seconds_from_original_start": 5560.716978
+  },
+  "benchmark": {
+    "elapsed_seconds": 76.96486391697545,
+    "free_disk_bytes": 112230400000,
+    "runtime": {
+      "backend": "cpu",
+      "code_commit": null,
+      "code_dirty": true,
+      "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+      "machine": "arm64",
+      "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "process_peak_rss_bytes": 546684928,
+      "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+      "python": "3.12.9",
+      "source_tree_sha256": "c9b5ff74fa15ee66da50be4e2d6ca7ac7d7d0ff064eec7f96c4ad21628123348"
+    },
+    "workers": 1
+  },
+  "measured_utc": "2026-12-28T08:59:42.256097+00:00",
+  "model_training_runs": 0,
+  "paid_resources_new_dependencies_new_hardware": false,
+  "phase04_started": false,
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 21741568,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "c9b5ff74fa15ee66da50be4e2d6ca7ac7d7d0ff064eec7f96c4ad21628123348"
+  },
+  "scope": "Post-build and execution-log seal; before the small final acceptance-bundle copy. A separate post-seal guard records the final footprint.",
+  "storage": {
+    "allocated_file_bytes": 3244032000,
+    "data_artifact_file_count": 69709,
+    "free_disk_bytes": 113459200000,
+    "logical_file_bytes": 3005758659,
+    "working_budget_bytes": 5000000000
+  }
+}

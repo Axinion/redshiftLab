@@ -1,0 +1,345 @@
+{
+  "benchmark_manifest_sha256": "f3aacc36f8f5dae5341fa60cfd2dc7961cfd67034c78383fa0a3844240d316af",
+  "calibration_adaptation_test_labels": "closed",
+  "candidate_records": 42,
+  "closed_label_read_scope": "target_id only for integrity; no redshift values",
+  "created_utc": "2026-12-28T09:20:16.311951+00:00",
+  "historical_files_checked": 69726,
+  "historical_mismatches": [],
+  "master_unchanged": true,
+  "phase": "04",
+  "phase05_started": false,
+  "replay": {
+    "final_test_state": "closed",
+    "kind": "baseline_validation_run",
+    "profile_only": false,
+    "scope": "Model/preprocessing/prediction/metric replay; refit via train with new run-id",
+    "selected_models": 24,
+    "status": "verified"
+  },
+  "run_manifest_sha256": "042e83cc13504bdb414d6f434e42aeae8a33a10a38479298eb6ab99db1ebaf20",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 265355264,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "5ac0d09ffc3a7028ac235698515e404550fa19bab009963e0ec5e4a06a59ca1e"
+  },
+  "scientific_limit": "Development only; no confirmed hypothesis or final-test result",
+  "selected_models": 24,
+  "source_equals_prospective_freeze": true,
+  "status": "passed",
+  "storage": {
+    "allocated_file_bytes": 3265400832,
+    "logical_bytes": 3026235332
+  },
+  "test_covariates": "closed except alignment IDs",
+  "validation_blocks": 8,
+  "validation_rows": 9017,
+  "validation_summary": [
+    {
+      "chosen_settings": [
+        {},
+        {},
+        {}
+      ],
+      "feature_set": "F1",
+      "mean_normalized_rmse": 0.159615713570865,
+      "method": "B0",
+      "nmad_per_seed": [
+        0.15577407915250888,
+        0.15573325569377394,
+        0.15575197094141777
+      ],
+      "normalized_rmse_per_seed": [
+        0.1596113737191706,
+        0.15961985282036859,
+        0.15961591417305582
+      ]
+    },
+    {
+      "chosen_settings": [
+        {
+          "k": 64
+        },
+        {
+          "k": 64
+        },
+        {
+          "k": 64
+        }
+      ],
+      "feature_set": "F1",
+      "mean_normalized_rmse": 0.05796789663288182,
+      "method": "B1",
+      "nmad_per_seed": [
+        0.044366950503557795,
+        0.04422088929403884,
+        0.04417640880669623
+      ],
+      "normalized_rmse_per_seed": [
+        0.05795381614322499,
+        0.057870608012979316,
+        0.05807926574244115
+      ]
+    },
+    {
+      "chosen_settings": [
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20
+        },
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20
+        },
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20
+        }
+      ],
+      "feature_set": "F1",
+      "mean_normalized_rmse": 0.04980815759572177,
+      "method": "B2",
+      "nmad_per_seed": [
+        0.037853818001736886,
+        0.03781067812759953,
+        0.03754085341561515
+      ],
+      "normalized_rmse_per_seed": [
+        0.049647833098184185,
+        0.04979600866533698,
+        0.049980631023644154
+      ]
+    },
+    {
+      "chosen_settings": [
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20,
+          "quantiles": [
+            0.025,
+            0.05,
+            0.16,
+            0.5,
+            0.84,
+            0.95,
+            0.975
+          ]
+        },
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20,
+          "quantiles": [
+            0.025,
+            0.05,
+            0.16,
+            0.5,
+            0.84,
+            0.95,
+            0.975
+          ]
+        },
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20,
+          "quantiles": [
+            0.025,
+            0.05,
+            0.16,
+            0.5,
+            0.84,
+            0.95,
+            0.975
+          ]
+        }
+      ],
+      "feature_set": "F1",
+      "mean_normalized_rmse": 0.051786079394038564,
+      "method": "B3",
+      "nmad_per_seed": [
+        0.03585904193854084,
+        0.03581716074648565,
+        0.0355375188341398
+      ],
+      "normalized_rmse_per_seed": [
+        0.052079570677496766,
+        0.051629096276300815,
+        0.05164957122831811
+      ]
+    },
+    {
+      "chosen_settings": [
+        {},
+        {},
+        {}
+      ],
+      "feature_set": "F0",
+      "mean_normalized_rmse": 0.159615713570865,
+      "method": "B0",
+      "nmad_per_seed": [
+        0.15577407915250888,
+        0.15573325569377394,
+        0.15575197094141777
+      ],
+      "normalized_rmse_per_seed": [
+        0.1596113737191706,
+        0.15961985282036859,
+        0.15961591417305582
+      ]
+    },
+    {
+      "chosen_settings": [
+        {
+          "k": 64
+        },
+        {
+          "k": 64
+        },
+        {
+          "k": 64
+        }
+      ],
+      "feature_set": "F0",
+      "mean_normalized_rmse": 0.061242878346084474,
+      "method": "B1",
+      "nmad_per_seed": [
+        0.0516722710888332,
+        0.051787604889259486,
+        0.05161730950566123
+      ],
+      "normalized_rmse_per_seed": [
+        0.061193379592626496,
+        0.06124142147941934,
+        0.06129383396620758
+      ]
+    },
+    {
+      "chosen_settings": [
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20
+        },
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20
+        },
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20
+        }
+      ],
+      "feature_set": "F0",
+      "mean_normalized_rmse": 0.05436356787947073,
+      "method": "B2",
+      "nmad_per_seed": [
+        0.04428461475468828,
+        0.04396577152025464,
+        0.04407497097751724
+      ],
+      "normalized_rmse_per_seed": [
+        0.0542842985420168,
+        0.054458525010442335,
+        0.05434788008595306
+      ]
+    },
+    {
+      "chosen_settings": [
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20,
+          "quantiles": [
+            0.025,
+            0.05,
+            0.16,
+            0.5,
+            0.84,
+            0.95,
+            0.975
+          ]
+        },
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20,
+          "quantiles": [
+            0.025,
+            0.05,
+            0.16,
+            0.5,
+            0.84,
+            0.95,
+            0.975
+          ]
+        },
+        {
+          "l2_regularization": 1.0,
+          "learning_rate": 0.08,
+          "max_iter": 80,
+          "max_leaf_nodes": 31,
+          "min_samples_leaf": 20,
+          "quantiles": [
+            0.025,
+            0.05,
+            0.16,
+            0.5,
+            0.84,
+            0.95,
+            0.975
+          ]
+        }
+      ],
+      "feature_set": "F0",
+      "mean_normalized_rmse": 0.05528474322984945,
+      "method": "B3",
+      "nmad_per_seed": [
+        0.04289713798321558,
+        0.04331393528878991,
+        0.04306130224937738
+      ],
+      "normalized_rmse_per_seed": [
+        0.0554983813293911,
+        0.05514809469539607,
+        0.05520775366476118
+      ]
+    }
+  ]
+}

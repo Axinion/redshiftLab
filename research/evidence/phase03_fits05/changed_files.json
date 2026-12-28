@@ -1,0 +1,164 @@
+{
+  "benchmark_manifest_sha256": "f3aacc36f8f5dae5341fa60cfd2dc7961cfd67034c78383fa0a3844240d316af",
+  "commits_publication_deployment": false,
+  "created_utc": "2026-12-28T08:59:38.568968+00:00",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 9414,
+      "sha256": "fbd8ddf887d23b64e795fc5e5b36ca7e0e7f0f9142b1b23f7f2450e53ae93a88"
+    },
+    "README.md": {
+      "bytes": 5738,
+      "sha256": "5471138fb7db00d5e82c3ed6e0f00b92bbe588613164e4dd365b1d1bad261c44"
+    },
+    "configs/phase03_fits05.json": {
+      "bytes": 5872,
+      "sha256": "38e8f9ee41e591171fd2115a590ebcbfb7dc0de1875b6050064cfedbf2ce6b73"
+    },
+    "configs/phase03_fits05_compressed.json": {
+      "bytes": 7147,
+      "sha256": "ac3f1a358d9aa646f1c9090e60dd9cc90721d7b4d82c5d6510ae957b49f44e50"
+    },
+    "configs/phase03_fits05_science.json": {
+      "bytes": 6390,
+      "sha256": "2ff61ed5f93d4f71b316c6a25f83e839d33691fc1ae8a6d646d1f61a7ba208d5"
+    },
+    "docs/architecture.md": {
+      "bytes": 15512,
+      "sha256": "f8f743d9bd010224bc2fece946b5be6faeb055709bf8979253d6263368552be4"
+    },
+    "docs/phase03_fits05.md": {
+      "bytes": 20098,
+      "sha256": "c636b2d991ce9c5d9160894c91c4b1ea4fb9f93a2d75b9fe97eb2512d1574c94"
+    },
+    "research/ai_log.md": {
+      "bytes": 21756,
+      "sha256": "e4b22e8c7d5ac635ee95c9704c148ee7f7f0e322c3faa1e8e3b857bddb65e3ff"
+    },
+    "research/decisions.md": {
+      "bytes": 46271,
+      "sha256": "8c30603f9983a561385dacfb3666e1da2ae9ca5753b0af3fd649214f01292278"
+    },
+    "research/evidence/phase03_fits05/checks.json": {
+      "bytes": 2491,
+      "sha256": "d8881142e2cbd867b8d0b6bcf9295fc109fc1f4c094fb9b76cd94a0135528b6e"
+    },
+    "research/evidence/phase03_fits05/checks_final.json": {
+      "bytes": 3599,
+      "sha256": "3a70fba1bb73bb25efae09b342738ba4a74b3370d9673756bc6db87312fbb00c"
+    },
+    "research/evidence/phase03_fits05/complete.py": {
+      "bytes": 1993,
+      "sha256": "5f963c993e8ba9475d95d2956cc7c399d615f70033cf5b3e921bd3f134c4c8fe"
+    },
+    "research/evidence/phase03_fits05/decoder_preflight.json": {
+      "bytes": 515,
+      "sha256": "a452601b47ea8bb2dafb8c65f34707f3b2df5a2b53d18148854518e4e3ce1bd5"
+    },
+    "research/evidence/phase03_fits05/decoder_preflight.py": {
+      "bytes": 2188,
+      "sha256": "d4bff77b2abae5a315a5b7a397896d501510914d9b6cf3abe0ffd718d98dc2b7"
+    },
+    "research/evidence/phase03_fits05/fresh_quality_audit.json": {
+      "bytes": 3408,
+      "sha256": "5c370465d97a1efdf76ef771c1b72a7499143e9c62ffa980a4963fd81eb93233"
+    },
+    "research/evidence/phase03_fits05/identity_diagnosis.json": {
+      "bytes": 451,
+      "sha256": "3ee954a39fc8188fe42937774e60f5c4cfdff0873c56fe01ae6dceb4a2fa48fd"
+    },
+    "research/evidence/phase03_fits05/object_type_diagnosis.json": {
+      "bytes": 743,
+      "sha256": "b29ccdd8d154f31b7a1e77f7e7c99b7112282bab52487657eac0a19ce427a543"
+    },
+    "research/evidence/phase03_fits05/preservation_after.json": {
+      "bytes": 76,
+      "sha256": "dd291c1f6ef9a4d04659b1432563f070c92bbe6e2de8b21461bb8489868fab7e"
+    },
+    "research/evidence/phase03_fits05/preservation_before.json": {
+      "bytes": 307499,
+      "sha256": "0c85cbfa3ec6fa1f5804d70ab0546df7f04a4425078c6fbf5c02d767758ff94a"
+    },
+    "research/evidence/phase03_fits05/resources_midrun.json": {
+      "bytes": 285,
+      "sha256": "e8cbc08bdfda2556b7e1ac384cdfb1f3eeee3c1f66e4648da185c5fd6168d949"
+    },
+    "research/evidence/phase03_fits05/validate.py": {
+      "bytes": 15401,
+      "sha256": "217e3d501cd075b32706873cef82a39bba44df1e1aee2f36f99cb190818931c6"
+    },
+    "research/evidence/phase03_fits05/validation.json": {
+      "bytes": 22518,
+      "sha256": "c244b43efd6a4d1e6de899024c9c88f7721f15e61d9902a1dc5ae3debf3a08e1"
+    },
+    "research/limitations.md": {
+      "bytes": 17811,
+      "sha256": "18dec8c123885f1f11ff97123fb1d6965eeef6ab7181c43b86ad2a92ada5c17a"
+    },
+    "research/phase03_protocol.md": {
+      "bytes": 13061,
+      "sha256": "a3d54ec4079d190932785e5e0a7af6794cfd3700f28889989f49e0d81c00fd43"
+    },
+    "research/phase03_source_subset_protocol.md": {
+      "bytes": 3465,
+      "sha256": "91a6206443ae3bcdcb070ef92e71659d1431e0db8fc819ee98e77a59a4c90bed"
+    },
+    "research/phase_tracker.md": {
+      "bytes": 26163,
+      "sha256": "ba1e2acd3933e216031a0c4b0ae3ca608015f3c469a8ff07719f845738389f6c"
+    },
+    "research/protocol.md": {
+      "bytes": 30698,
+      "sha256": "ea959a9f04f2aa44f03ee78f3778f848f5ca4068effd7f77caa3b345d7783bd1"
+    },
+    "research/source_register.md": {
+      "bytes": 17945,
+      "sha256": "4fa78af813f65cec27bcb1dffdea107b7afa97451ff464ff86cf5ffeb3fbb365"
+    },
+    "src/redshiftlab/cli.py": {
+      "bytes": 17030,
+      "sha256": "0aeaef8b5707bd65ab33b6e10f8d398fb419281e4d66ecf5bf6ee591a416f521"
+    },
+    "src/redshiftlab/data/fits_frame.py": {
+      "bytes": 29090,
+      "sha256": "382f104c22ef1c762ae9d493ec1881ea7a52e6934078a60826c702db219a3c2b"
+    },
+    "src/redshiftlab/data/fits_io.py": {
+      "bytes": 18742,
+      "sha256": "d70199dc83c2ae604a623443d0dc7996552d982ff5aefa1f02fb2709aae01189"
+    },
+    "src/redshiftlab/data/frame.py": {
+      "bytes": 17982,
+      "sha256": "c356d5f63da00e00e47d43407f6244461cdf8a568c541556c8773d4bf4674345"
+    },
+    "src/redshiftlab/splits/bundle.py": {
+      "bytes": 27144,
+      "sha256": "ea9f00d593d51e0cae0d4d62e57779eccfd9bbcd6892349d5219b3cca58fab3a"
+    },
+    "tests/integration/test_official_fits.py": {
+      "bytes": 15443,
+      "sha256": "23e2bece5f00715b9c853db493ffa84812ca7cb3e3c6aa02d009484ebed7b9dc"
+    }
+  },
+  "master_and_lock_unchanged": true,
+  "new_benchmark": "data/benchmarks/phase03-benchmark-v1",
+  "new_source_frame": "data/raw/phase03-fits-frame-v3",
+  "outside_project_changes": false,
+  "raw_bundle_counts_by_kind": {
+    "execution_source_snapshot": 1,
+    "frame_index": 1,
+    "local_validation_failure": 1,
+    "official_fits_batch": 132,
+    "official_fits_range": 11088,
+    "official_fits_start": 3,
+    "official_frame_blinded_profile": 2,
+    "official_frame_checkpoint": 1,
+    "official_frame_halt": 2,
+    "official_range_reservation": 11088,
+    "phase_execution_logs": 1,
+    "prospective_science_target_contract_correction": 1,
+    "prospective_transport_amendment": 1
+  },
+  "scope": "Phase03 campaign05 implementation/context/evidence inventory; high-volume ranges are referenced by final source ranges.json and their reservation hashes. Not a Git diff: project is untracked in the parent workspace.",
+  "source_frame_manifest_sha256": "776b37f6288ec5c74f03c580a6f0833ddc67574b22d00fec2a743659cdf66e78"
+}

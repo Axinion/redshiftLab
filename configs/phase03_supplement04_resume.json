@@ -1,0 +1,23 @@
+{
+  "additional_full_rows_allowed": 0,
+  "approval_path": "All network execution remains require_escalated; no alternate route to bypass automatic review.",
+  "authorization": "User instructed continue after the execution-review failure. This separately documented source-only continuation preserves the sealed expired campaign and shares its original cumulative request/byte/identity caps.",
+  "campaign_id": "phase03-supplement04-resume",
+  "cumulative_full_row_cap": 5,
+  "cumulative_http_cap": 256,
+  "cumulative_identity_navigation_requests": 160,
+  "cumulative_identity_values": 2048,
+  "cumulative_response_bytes": 16777216,
+  "fresh_source_rows": 0,
+  "max_additional_http_attempts": 96,
+  "max_consecutive_failures_per_route": 3,
+  "max_response_bytes": 2097152,
+  "max_unsuccessful_http_attempts": 12,
+  "max_wall_seconds": 1200,
+  "parent_manifest_sha256": "8a2f6526316fa7a4add75d10e2ce9af2c2e9a954e7657662c2506c90f0008275",
+  "parent_outcome": "phase03-supplement04-outcome",
+  "phase04_authorized": false,
+  "retries": 0,
+  "timeout_seconds": 20,
+  "workers": 1
+}

@@ -1,0 +1,24 @@
+{
+  "comparisons": [
+    {
+      "all_equal": true,
+      "bundle": "phase03-fits-frame-v1-r00043",
+      "fields": 15,
+      "rows": 1024
+    },
+    {
+      "all_equal": true,
+      "bundle": "phase03-fits-frame-v1-r00111",
+      "fields": 32,
+      "rows": 256
+    },
+    {
+      "all_equal": true,
+      "bundle": "phase03-fits-frame-v2-r00468",
+      "fields": 32,
+      "rows": 256
+    }
+  ],
+  "scope": "Independent automatic decoding on sealed checkpoint; no outcome values exported",
+  "status": "passed"
+}

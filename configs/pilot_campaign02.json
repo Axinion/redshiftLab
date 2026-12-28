@@ -1,0 +1,15 @@
+{
+  "authorization": "User explicitly authorized a documented bounded continuation to complete the 10,000-row pilot; Phase 02 only.",
+  "campaign_id": "phase02-pilot-v2",
+  "campaign_version": 1,
+  "max_elapsed_seconds": 2700,
+  "max_failed_invocations": 40,
+  "max_new_logical_strata": 75,
+  "max_new_source_rows": 7250,
+  "max_transport_attempts_upper_bound": 230,
+  "parent_bundle": "phase02-pilot-v1",
+  "parent_manifest_sha256": "0587d8f333529c0438149916a9db019da9279659198e92336814f8e9415fc50b",
+  "pause_after_failure_seconds": 5,
+  "sampling_plan_sha256": "f6e44cee6dcd4c8c2b9f9ea8d858307711859382430aa72f2ba91af8051ed981",
+  "target_source_rows": 10000
+}

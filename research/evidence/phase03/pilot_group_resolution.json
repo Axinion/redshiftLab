@@ -1,0 +1,19 @@
+{
+  "choice": 8,
+  "comparison": {
+    "16": {
+      "maximum_cell_count": 318,
+      "median_cell_count": 223.0,
+      "minimum_cell_count": 2,
+      "occupied_reference_cells": 28
+    },
+    "8": {
+      "maximum_cell_count": 318,
+      "median_cell_count": 270.0,
+      "minimum_cell_count": 67,
+      "occupied_reference_cells": 21
+    }
+  },
+  "reason": "Coarser whole-sky groups preserve more conservative spatial holdout; no independence guarantee from cell size.",
+  "scope": "Exposed pilot only; no fresh/test-label EDA"
+}

@@ -1,0 +1,51 @@
+import json,time
+from collections import Counter
+from pathlib import Path
+import numpy as np
+import pyarrow as pa
+import pyarrow.parquet as pq
+from astropy_healpix import HEALPix
+from astropy import units as u
+from redshiftlab.data.pilot import load_pilot
+from redshiftlab.pipeline import reproduce
+from redshiftlab.provenance import digest,json_bytes,runtime_context,utc_now
+root=Path.cwd();out=root/'research/evidence/phase02_campaign02';raw=root/'data/raw/phase02-pilot-v2';b=root/'data/processed/phase02-physics-v2'
+start=time.monotonic();rows,index=load_pilot(raw);reproduction=reproduce(b)
+table=pq.read_table(b/'raw_canonical.parquet');ledger=pq.read_table(b/'identity_quality.parquet');physical=pq.read_table(b/'physical.parquet');reference=ledger['reference_selected'].to_numpy();selected=[r for r,k in zip(rows,reference,strict=True) if k]
+ids=pq.read_table(b/'reference_ids.parquet')['target_id'].to_pylist();positive=Counter(r['ls_id'] for r in rows if r['ls_id'] is not None and r['ls_id']>0)
+brick=Counter((r['release'],r['brickid'],r['brick_objid']) for r in rows if r['ls_id'] is not None and r['ls_id']>0)
+checks={
+'full_requested_cap_reached':index['complete_cap'] and index['row_count']==10000,
+'original_2750_rows_reused':index['parent_pilot']['reused_source_rows']==2750,
+'raw_target_ids_unique':len({r['target_id'] for r in rows})==len(rows),
+'canonical_ids_remain_int64':table.schema.field('target_id').type==pa.int64() and table.schema.field('ls_id').type==pa.int64(),
+'reference_ids_exact_and_aligned':ids==[r['target_id'] for r in selected],
+'reference_targets_unique':len({r['target_id'] for r in selected})==len(selected),
+'reference_imaging_ids_unique':len({r['ls_id'] for r in selected})==len(selected),
+'reference_brick_keys_unique':len({(r['release'],r['brickid'],r['brick_objid']) for r in selected})==len(selected),
+'reference_imaging_ids_positive':all(r['ls_id'] is not None and r['ls_id']>0 for r in selected),
+'reference_ledger_indices_aligned':np.array_equal(ledger['reference_row_index'].to_numpy()[reference],np.arange(len(selected))),
+'rejected_ledger_indices_not_features':np.all(ledger['reference_row_index'].to_numpy()[~reference]==-1),
+'denylist_preserves_all_raw_identities':pq.read_table(b/'exposed_identity_keys.parquet').equals(table.select(['target_id','ls_id','release','brickid','brick_objid']))}
+for band in ('g','r','z','w1','w2'):
+ valid=physical[f'valid_{band}'].to_numpy();fc=physical[f'flux_corrected_{band}'].to_numpy();ivc=physical[f'ivar_corrected_{band}'].to_numpy();sigma=physical[f'sigma_corrected_{band}'].to_numpy();snr=physical[f'snr_{band}'].to_numpy();mag=physical[f'mag_{band}'].to_numpy()
+ checks[f'{band}_snr_invariant']=np.allclose(snr[valid],fc[valid]*np.sqrt(ivc[valid]),rtol=1e-12,atol=1e-12)
+ checks[f'{band}_error_units_consistent']=np.allclose(sigma[valid],1/np.sqrt(ivc[valid]),rtol=1e-12,atol=1e-12)
+ checks[f'{band}_nonpositive_flux_not_logged']=np.all(np.isnan(mag[valid & (fc<=0)]))
+ checks[f'{band}_invalid_values_flagged']=np.all(np.isnan(fc[~valid])) and np.all(np.isnan(ivc[~valid]))
+ checks[f'{band}_positive_flux_AB_magnitude']=np.allclose(mag[valid & (fc>0)],22.5-2.5*np.log10(fc[valid & (fc>0)]),rtol=1e-12,atol=1e-12)
+for feature_set in ('F0','F1','F2'):
+ t=pq.read_table(b/f'features_{feature_set}.parquet');state=json.loads((b/f'preprocess_{feature_set}.json').read_text());x=np.column_stack([t[n].to_numpy() for n in t.column_names])
+ checks[f'{feature_set}_finite_float32']=bool(np.all(np.isfinite(x)) and x.dtype==np.float32 and len(x)==len(selected))
+ checks[f'{feature_set}_no_forbidden_features']=not set(t.column_names)&{'target_id','ls_id','z_spec','ra_deg','dec_deg','desi_target','bgs_target','program','photsys','zwarn','deltachi2','zerr'}
+ checks[f'{feature_set}_development_only_fit']=state['fit_role']=='pilot_development' and state['fit_ids_sha256']==digest(json_bytes(sorted(ids)))
+exposure=json.loads((b/'development_exposure.json').read_text());exposed=set(exposure['excluded_from_future_final_test_pixels']);checks['all_queried_blocks_reserved']=set(index['queried_development_pixels'])<=exposed
+hp=HEALPix(nside=64,order='nested',frame='icrs');coordinate_rows=[r for r in rows if r['ra_deg'] is not None and r['dec_deg'] is not None and np.isfinite(r['ra_deg']) and np.isfinite(r['dec_deg']) and 0<=r['ra_deg']<360 and -90<=r['dec_deg']<=90]
+pixels=hp.lonlat_to_healpix(np.array([r['ra_deg'] for r in coordinate_rows])*u.deg,np.array([r['dec_deg'] for r in coordinate_rows])*u.deg)
+checks['all_valid_imaging_positions_reserved']=all(int(p)//64 in exposed for p in pixels)
+before=json.loads((out/'preservation_before.json').read_text());changed=[name for name,h in before['files'].items() if not (root/name).is_file() or digest((root/name).read_bytes())!=h];checks['all_original_files_byte_preserved']=not changed
+master=root/'RedshiftLab_Master_Project_Plan.md';checks['master_byte_preserved']=master.read_bytes()==Path('/Users/mihirpandya/Downloads/RedshiftLab_Master_Project_Plan.md').read_bytes() and digest(master.read_bytes())==before['master_sha256']
+runtime=runtime_context(root);checks['processed_source_hash_matches_final_code']=runtime['source_tree_sha256']==json.loads((b/'manifest.json').read_text())['runtime']['source_tree_sha256']
+report={'recorded_utc':utc_now(),'raw_rows':len(rows),'reference_rows':len(selected),'reproduction':reproduction,'checks':{k:bool(v) for k,v in checks.items()},'all_checks_passed':all(checks.values()),'zero_imaging_identity_rows':sum(r['ls_id']==0 for r in rows),'positive_duplicate_ls_id_groups':sum(v>1 for v in positive.values()),'positive_duplicate_ls_id_rows':sum(v for v in positive.values() if v>1),'positive_duplicate_brick_groups':sum(v>1 for v in brick.values()),'source_vs_imaging_healpix64_mismatches':sum(int(p)!=r['healpix64'] for p,r in zip(pixels,coordinate_rows,strict=True)),'reference_negative_raw_flux_counts':{band:sum(r[f'flux_{band}'] is not None and r[f'flux_{band}']<0 for r in selected) for band in ('g','r','z','w1','w2')},'reserved_nside8_cells':len(exposed),'original_files_checked':len(before['files']),'changed_original_files':changed,'validation_elapsed_seconds':time.monotonic()-start,'runtime':runtime,'scope':'Full-pilot identity, units, validity, feature isolation, exposure, lineage and offline reproduction; no model or hypothesis test'}
+(out/'validation.json').write_bytes(json_bytes(report));(out/'preservation_after.json').write_bytes(json_bytes({'recorded_utc':utc_now(),'checked_files':len(before['files']),'changed_files':changed,'all_preserved':not changed,'before_inventory_sha256':digest((out/'preservation_before.json').read_bytes())}))
+print(json.dumps(report,indent=2));assert all(checks.values())

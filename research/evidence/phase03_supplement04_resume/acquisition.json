@@ -1,0 +1,59 @@
+{
+  "actual_role_counts": null,
+  "created_utc": "2026-12-26T19:59:53.245531+00:00",
+  "cumulative_http_attempts": 170,
+  "cumulative_navigation_requests": 149,
+  "cumulative_navigation_values_budgeted": 413,
+  "cumulative_original_caps_preserved": true,
+  "cumulative_response_bytes": 59328,
+  "development_partition_boundaries_verified": true,
+  "failed_followup_requests": 1,
+  "failure_cause": "One accidental default-sandbox DNS failure(curl6/HTTP000/no body), corrected via normal require_escalated execution.",
+  "final_test_manifest": null,
+  "followup_http_attempts": 90,
+  "fresh_source_rows": 0,
+  "full_source_acquisition_or_core_resources_verified": false,
+  "historical_files_preserved": 1619,
+  "is_scientific_reference_count": false,
+  "kind": "source_only_metadata_continuation_outcome",
+  "known_pilot_source_keys_verified": 5,
+  "live_source_header_binding_verified": true,
+  "live_source_metadata_rows_verified": 87,
+  "new_full_rows": 0,
+  "normal_approval_review_restored_and_used": true,
+  "parent_manifest_sha256": "8a2f6526316fa7a4add75d10e2ce9af2c2e9a954e7657662c2506c90f0008275",
+  "parent_outcome": "phase03-supplement04-outcome",
+  "phase03_gate": "pending_fresh_frame_and_real_spatial_selection_manifests",
+  "phase04_started": false,
+  "raw_development_metadata_interval_rows": 13542,
+  "real_selection_counts": null,
+  "real_train_thresholds": null,
+  "retained_local_failures": [
+    {
+      "bundle": "phase03-supp04b-local-failure01",
+      "manifest_sha256": "999941959cb8198d58386b3437ed6faf6a4aeb81a63eba7dd1130ea83bace48e"
+    },
+    {
+      "bundle": "phase03-supp04b-local-failure02",
+      "manifest_sha256": "f9b7cad4fb27e71635fd525b78aab4be280cc5628777443bae7e532e3f294baf"
+    }
+  ],
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 26738688,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "580f77cc0c818d21ae6c109f01dddad51b6a89cd33b2f82498bf8ca727a7e233"
+  },
+  "source_outcomes_read": 0,
+  "start_manifest_sha256": "a8c243bae121667456852fd76ace500b69caf01ab178ac5a3052e391d55853af",
+  "start_to_seal_seconds": 332.742716,
+  "status": "verified_exposed_source_identity_and_partition_index",
+  "successful_followup_requests": 89
+}

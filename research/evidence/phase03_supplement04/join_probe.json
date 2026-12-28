@@ -1,0 +1,1507 @@
+{
+  "audit": [
+    {
+      "checks": [
+        {
+          "field": "release",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ls_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ra_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "dec_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "maskbits",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "morphology",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "matched_photometry_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brickid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brick_objid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        }
+      ],
+      "differences": [],
+      "exact_identity_keys_match": true,
+      "fields_compared": 32,
+      "nside4_matches_known_position": true,
+      "row_index": 318,
+      "target_id": 2780731843543046
+    },
+    {
+      "checks": [
+        {
+          "field": "release",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ls_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ra_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "dec_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "maskbits",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "morphology",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "matched_photometry_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brickid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brick_objid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        }
+      ],
+      "differences": [],
+      "exact_identity_keys_match": true,
+      "fields_compared": 32,
+      "nside4_matches_known_position": true,
+      "row_index": 365,
+      "target_id": 2780743767949327
+    },
+    {
+      "checks": [
+        {
+          "field": "release",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ls_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ra_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "dec_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "maskbits",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "morphology",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "matched_photometry_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brickid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brick_objid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        }
+      ],
+      "differences": [],
+      "exact_identity_keys_match": true,
+      "fields_compared": 32,
+      "nside4_matches_known_position": true,
+      "row_index": 366,
+      "target_id": 2780743767949330
+    },
+    {
+      "checks": [
+        {
+          "field": "release",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ls_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ra_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "dec_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "maskbits",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "morphology",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "matched_photometry_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brickid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brick_objid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        }
+      ],
+      "differences": [],
+      "exact_identity_keys_match": true,
+      "fields_compared": 32,
+      "nside4_matches_known_position": true,
+      "row_index": 877,
+      "target_id": 2780791738204172
+    },
+    {
+      "checks": [
+        {
+          "field": "release",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ls_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ra_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "dec_deg",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "flux_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "ivar_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "mw_transmission_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "maskbits",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "morphology",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "nobs_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "matched_photometry_id",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brickid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "brick_objid",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_g",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_r",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "psfdepth_z",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w1",
+          "matches_pilot_with_documented_csv_tolerance": true
+        },
+        {
+          "field": "wisemask_w2",
+          "matches_pilot_with_documented_csv_tolerance": true
+        }
+      ],
+      "differences": [],
+      "exact_identity_keys_match": true,
+      "fields_compared": 32,
+      "nside4_matches_known_position": true,
+      "row_index": 7196,
+      "target_id": 39627559482168767
+    }
+  ],
+  "created_utc": "2026-12-26T18:49:22.985405+00:00",
+  "float_comparison": {
+    "absolute_tolerance": 1e-07,
+    "purpose": "CSV decimal rendering versus binary float32; identity fields compared exactly",
+    "relative_tolerance": 5e-06
+  },
+  "fresh_frame_rows": 0,
+  "full_row_refs": [
+    {
+      "bundle": "phase03-supp04-http-075",
+      "manifest_sha256": "6b061481a743003c9449b76ee5c1a75664ac94866b546ea31c5a4a7493b060c8",
+      "row_index": 318,
+      "target_id": 2780731843543046
+    },
+    {
+      "bundle": "phase03-supp04-http-076",
+      "manifest_sha256": "af79f071d67c46010ec11ca799baf8eea3e03cdb6c0fbe533681de9f47ee2544",
+      "row_index": 365,
+      "target_id": 2780743767949327
+    },
+    {
+      "bundle": "phase03-supp04-http-077",
+      "manifest_sha256": "5ec3cae50f653a962dceb0e04303a7279fd5a9e906b0aa4e28f2379f362a513a",
+      "row_index": 366,
+      "target_id": 2780743767949330
+    },
+    {
+      "bundle": "phase03-supp04-http-078",
+      "manifest_sha256": "e020f9050f80d9a766457dd5534ad228528a70eb9fd66fb2222c61de63b5ab5d",
+      "row_index": 877,
+      "target_id": 2780791738204172
+    },
+    {
+      "bundle": "phase03-supp04-http-079",
+      "manifest_sha256": "d554e2a538fe2dd732c4f910fd180a29d528273db448b631c992425b4b71c245",
+      "row_index": 7196,
+      "target_id": 39627559482168767
+    }
+  ],
+  "full_source_spatial_selector_verified": false,
+  "global_join_cardinality_proven": false,
+  "mapping": {
+    "brick_objid": "objid",
+    "brickid": "brickid",
+    "dec_deg": "dec",
+    "flux_g": "flux_g",
+    "flux_r": "flux_r",
+    "flux_w1": "flux_w1",
+    "flux_w2": "flux_w2",
+    "flux_z": "flux_z",
+    "ivar_g": "flux_ivar_g",
+    "ivar_r": "flux_ivar_r",
+    "ivar_w1": "flux_ivar_w1",
+    "ivar_w2": "flux_ivar_w2",
+    "ivar_z": "flux_ivar_z",
+    "ls_id": "ls_id",
+    "maskbits": "maskbits",
+    "matched_photometry_id": "targetid",
+    "morphology": "type",
+    "mw_transmission_g": "mw_transmission_g",
+    "mw_transmission_r": "mw_transmission_r",
+    "mw_transmission_w1": "mw_transmission_w1",
+    "mw_transmission_w2": "mw_transmission_w2",
+    "mw_transmission_z": "mw_transmission_z",
+    "nobs_g": "nobs_g",
+    "nobs_r": "nobs_r",
+    "nobs_z": "nobs_z",
+    "psfdepth_g": "psfdepth_g",
+    "psfdepth_r": "psfdepth_r",
+    "psfdepth_z": "psfdepth_z",
+    "ra_deg": "ra",
+    "release": "release",
+    "wisemask_w1": "wisemask_w1",
+    "wisemask_w2": "wisemask_w2"
+  },
+  "missing_photometry_fields": {},
+  "navigation": [
+    {
+      "bundle": "phase03-supp04-http-014",
+      "manifest_sha256": "25c30de3761e5828aeab7ba7cd41fe38a5cf59ec3737df36e2958703bf8e4f01",
+      "row_index": 0,
+      "target_id": 2253092309434368
+    },
+    {
+      "bundle": "phase03-supp04-http-015",
+      "manifest_sha256": "cacddec4054cc1937f51aa64a2b60424edf1d0d6ca9a2fc737825c0435b54c39",
+      "row_index": 15487,
+      "target_id": 39627577261820059
+    },
+    {
+      "bundle": "phase03-supp04-http-016",
+      "manifest_sha256": "0e4594d3d0f9f1cf6ebca9ceab4a635dba6a9bb211483c08e82b7189293b780c",
+      "row_index": 30975,
+      "target_id": 39627595209248229
+    },
+    {
+      "bundle": "phase03-supp04-http-017",
+      "manifest_sha256": "7eec9952859a5a4b318ff9c07cf2c03d3ddc90408974be3bcd650fb8443ca7da",
+      "row_index": 46462,
+      "target_id": 39627607293040621
+    },
+    {
+      "bundle": "phase03-supp04-http-018",
+      "manifest_sha256": "83d89bcdda94dfb494ad38a0b6c1f23fe809b0ada5f4c1fd093d9bdd0725aad1",
+      "row_index": 61950,
+      "target_id": 39627619343275334
+    },
+    {
+      "bundle": "phase03-supp04-http-019",
+      "manifest_sha256": "c1aaf4c28d5e274e6fdb752c3a4939911dc8f43b064663ddeb352030026a835d",
+      "row_index": 77438,
+      "target_id": 39627631410286414
+    },
+    {
+      "bundle": "phase03-supp04-http-020",
+      "manifest_sha256": "5660ba495784b3fa59bc9216e190578409f41d5f74582a029484f2b7db1d150b",
+      "row_index": 92925,
+      "target_id": 39627643418580921
+    },
+    {
+      "bundle": "phase03-supp04-http-021",
+      "manifest_sha256": "58de004c71c45f2ec8508187b6836ed80549e6f9ff5b4a66b1ccc8d51a6dc5de",
+      "row_index": 108413,
+      "target_id": 39627655389123500
+    },
+    {
+      "bundle": "phase03-supp04-http-022",
+      "manifest_sha256": "043b74ffaf94857f8313b25d0087b93c60d28c4ad29ec52c0aebc642f8795803",
+      "row_index": 123901,
+      "target_id": 39627667359667079
+    },
+    {
+      "bundle": "phase03-supp04-http-023",
+      "manifest_sha256": "f823d2ae773922961e118e732ebd492c39b0c49ec4c64c5d2472b076b86a4d40",
+      "row_index": 139388,
+      "target_id": 39627673508514676
+    },
+    {
+      "bundle": "phase03-supp04-http-024",
+      "manifest_sha256": "dd29999f3f3880a7d78b711e2e2d0555a3b67c809251e36dabbace2879759ef3",
+      "row_index": 154876,
+      "target_id": 39627685500030309
+    },
+    {
+      "bundle": "phase03-supp04-http-025",
+      "manifest_sha256": "aad3d7d8f797bd6f8df9c1142ae99fb503f12d767681c0856ae8d02946d2fdce",
+      "row_index": 170363,
+      "target_id": 39627697520905017
+    },
+    {
+      "bundle": "phase03-supp04-http-026",
+      "manifest_sha256": "4751a27cfd171739ab694557c7bb5262a1bb051eb36034e1a5691b94fec1f4a5",
+      "row_index": 185851,
+      "target_id": 39627709562750269
+    },
+    {
+      "bundle": "phase03-supp04-http-027",
+      "manifest_sha256": "a5f63433a1c4fc3dfa841ba39d27220eae74001497d1f061c36941e039741ce5",
+      "row_index": 201339,
+      "target_id": 39627721650733443
+    },
+    {
+      "bundle": "phase03-supp04-http-028",
+      "manifest_sha256": "e1fd0b821c0a7af6887737ae87003dc714e8c99eefcc95c26eb2ebd8971b9237",
+      "row_index": 216826,
+      "target_id": 39627733772277451
+    },
+    {
+      "bundle": "phase03-supp04-http-029",
+      "manifest_sha256": "344c1860ebb43f3deca5776b7394d95681c30afc014959d56e1d42ac709c6b8f",
+      "row_index": 232314,
+      "target_id": 39627757902106046
+    },
+    {
+      "bundle": "phase03-supp04-http-030",
+      "manifest_sha256": "f692d2f134f863d8ece2bd9ae61f759a6a2d97099157618de72786713fd6a417",
+      "row_index": 247802,
+      "target_id": 2305843036321494586
+    },
+    {
+      "bundle": "phase03-supp04-http-022",
+      "manifest_sha256": "043b74ffaf94857f8313b25d0087b93c60d28c4ad29ec52c0aebc642f8795803",
+      "row_index": 123901,
+      "target_id": 39627667359667079
+    },
+    {
+      "bundle": "phase03-supp04-http-018",
+      "manifest_sha256": "83d89bcdda94dfb494ad38a0b6c1f23fe809b0ada5f4c1fd093d9bdd0725aad1",
+      "row_index": 61950,
+      "target_id": 39627619343275334
+    },
+    {
+      "bundle": "phase03-supp04-http-016",
+      "manifest_sha256": "0e4594d3d0f9f1cf6ebca9ceab4a635dba6a9bb211483c08e82b7189293b780c",
+      "row_index": 30975,
+      "target_id": 39627595209248229
+    },
+    {
+      "bundle": "phase03-supp04-http-015",
+      "manifest_sha256": "cacddec4054cc1937f51aa64a2b60424edf1d0d6ca9a2fc737825c0435b54c39",
+      "row_index": 15487,
+      "target_id": 39627577261820059
+    },
+    {
+      "bundle": "phase03-supp04-http-031",
+      "manifest_sha256": "70faa66fa7ab3787d86ae665b868facfe246137c3d40b0177259f14cbe9b8f04",
+      "row_index": 7743,
+      "target_id": 39627565308055921
+    },
+    {
+      "bundle": "phase03-supp04-http-032",
+      "manifest_sha256": "42cf1693e8decb1d66c15919f0c524234533e725db1ecc2dc0f465b470960e17",
+      "row_index": 3871,
+      "target_id": 39627547561953327
+    },
+    {
+      "bundle": "phase03-supp04-http-033",
+      "manifest_sha256": "f89f23f7e136bcf2f93b811a83f107b5c57fad0bb26461c9df9f54e490f90ef7",
+      "row_index": 1935,
+      "target_id": 2780863817318407
+    },
+    {
+      "bundle": "phase03-supp04-http-034",
+      "manifest_sha256": "37d49540258766350ecaf6f6d83e4c99d7fc03fd978f7c3dccb0fd763663c2ce",
+      "row_index": 967,
+      "target_id": 2780803608084489
+    },
+    {
+      "bundle": "phase03-supp04-http-035",
+      "manifest_sha256": "3c815b74e55e7bf72512f39424014573e821b62658fcbf0c8eb5e212986afa40",
+      "row_index": 483,
+      "target_id": 2780761652461585
+    },
+    {
+      "bundle": "phase03-supp04-http-036",
+      "manifest_sha256": "1d2941e605cb53f2dbda4920cecfe0c2efa20d724fefbf67b0389fec8de2ffb0",
+      "row_index": 241,
+      "target_id": 2714929375215620
+    },
+    {
+      "bundle": "phase03-supp04-http-037",
+      "manifest_sha256": "dba1cb716a88928b93fff15eba229069155816b56843a883d7dc522a7a5ca522",
+      "row_index": 362,
+      "target_id": 2780743767949318
+    },
+    {
+      "bundle": "phase03-supp04-http-038",
+      "manifest_sha256": "af95035358169a2bec1cdc65dea67fc0eb51272a18b42245e7a4d418f3b50b05",
+      "row_index": 302,
+      "target_id": 2780719822667797
+    },
+    {
+      "bundle": "phase03-supp04-http-039",
+      "manifest_sha256": "097fb6cadc1e92872ef5d209b15b0d391c54c77b0a982e4d9d6b38487d1a700a",
+      "row_index": 332,
+      "target_id": 2780737807843351
+    },
+    {
+      "bundle": "phase03-supp04-http-040",
+      "manifest_sha256": "4c7eefb13ecbb0f570afa8078b1f0ac3e9955376f021995b5f37926f23bb48b9",
+      "row_index": 317,
+      "target_id": 2780731839348768
+    },
+    {
+      "bundle": "phase03-supp04-http-041",
+      "manifest_sha256": "c38d7ab862dee53e3a4084db4ad0d01bacca72bddde7738eedf4cebd10ba65e5",
+      "row_index": 325,
+      "target_id": 2780737702985744
+    },
+    {
+      "bundle": "phase03-supp04-http-042",
+      "manifest_sha256": "43b4457eaf409657a5923970b1ecc7cd8e3a22b90eb9e16362b19b4ee6ecb17f",
+      "row_index": 321,
+      "target_id": 2780737665237002
+    },
+    {
+      "bundle": "phase03-supp04-http-043",
+      "manifest_sha256": "837311ff0f40faba1a177bd5d8e3bd54a93377ce58f87ae3d4919626af3b9797",
+      "row_index": 319,
+      "target_id": 2780737635876871
+    },
+    {
+      "bundle": "phase03-supp04-http-044",
+      "manifest_sha256": "e20383f94993e999d7d88d0a9f4c89aed17ef8cd8ca5e60bb96802228fd8501f",
+      "row_index": 318,
+      "target_id": 2780731843543046
+    },
+    {
+      "bundle": "phase03-supp04-http-044",
+      "manifest_sha256": "e20383f94993e999d7d88d0a9f4c89aed17ef8cd8ca5e60bb96802228fd8501f",
+      "row_index": 318,
+      "target_id": 2780731843543046
+    },
+    {
+      "bundle": "phase03-supp04-http-040",
+      "manifest_sha256": "4c7eefb13ecbb0f570afa8078b1f0ac3e9955376f021995b5f37926f23bb48b9",
+      "row_index": 317,
+      "target_id": 2780731839348768
+    },
+    {
+      "bundle": "phase03-supp04-http-043",
+      "manifest_sha256": "837311ff0f40faba1a177bd5d8e3bd54a93377ce58f87ae3d4919626af3b9797",
+      "row_index": 319,
+      "target_id": 2780737635876871
+    },
+    {
+      "bundle": "phase03-supp04-http-022",
+      "manifest_sha256": "043b74ffaf94857f8313b25d0087b93c60d28c4ad29ec52c0aebc642f8795803",
+      "row_index": 123901,
+      "target_id": 39627667359667079
+    },
+    {
+      "bundle": "phase03-supp04-http-018",
+      "manifest_sha256": "83d89bcdda94dfb494ad38a0b6c1f23fe809b0ada5f4c1fd093d9bdd0725aad1",
+      "row_index": 61950,
+      "target_id": 39627619343275334
+    },
+    {
+      "bundle": "phase03-supp04-http-016",
+      "manifest_sha256": "0e4594d3d0f9f1cf6ebca9ceab4a635dba6a9bb211483c08e82b7189293b780c",
+      "row_index": 30975,
+      "target_id": 39627595209248229
+    },
+    {
+      "bundle": "phase03-supp04-http-015",
+      "manifest_sha256": "cacddec4054cc1937f51aa64a2b60424edf1d0d6ca9a2fc737825c0435b54c39",
+      "row_index": 15487,
+      "target_id": 39627577261820059
+    },
+    {
+      "bundle": "phase03-supp04-http-031",
+      "manifest_sha256": "70faa66fa7ab3787d86ae665b868facfe246137c3d40b0177259f14cbe9b8f04",
+      "row_index": 7743,
+      "target_id": 39627565308055921
+    },
+    {
+      "bundle": "phase03-supp04-http-032",
+      "manifest_sha256": "42cf1693e8decb1d66c15919f0c524234533e725db1ecc2dc0f465b470960e17",
+      "row_index": 3871,
+      "target_id": 39627547561953327
+    },
+    {
+      "bundle": "phase03-supp04-http-033",
+      "manifest_sha256": "f89f23f7e136bcf2f93b811a83f107b5c57fad0bb26461c9df9f54e490f90ef7",
+      "row_index": 1935,
+      "target_id": 2780863817318407
+    },
+    {
+      "bundle": "phase03-supp04-http-034",
+      "manifest_sha256": "37d49540258766350ecaf6f6d83e4c99d7fc03fd978f7c3dccb0fd763663c2ce",
+      "row_index": 967,
+      "target_id": 2780803608084489
+    },
+    {
+      "bundle": "phase03-supp04-http-035",
+      "manifest_sha256": "3c815b74e55e7bf72512f39424014573e821b62658fcbf0c8eb5e212986afa40",
+      "row_index": 483,
+      "target_id": 2780761652461585
+    },
+    {
+      "bundle": "phase03-supp04-http-036",
+      "manifest_sha256": "1d2941e605cb53f2dbda4920cecfe0c2efa20d724fefbf67b0389fec8de2ffb0",
+      "row_index": 241,
+      "target_id": 2714929375215620
+    },
+    {
+      "bundle": "phase03-supp04-http-037",
+      "manifest_sha256": "dba1cb716a88928b93fff15eba229069155816b56843a883d7dc522a7a5ca522",
+      "row_index": 362,
+      "target_id": 2780743767949318
+    },
+    {
+      "bundle": "phase03-supp04-http-045",
+      "manifest_sha256": "9492ef436ce014c06a0eb08cb97dd610955b6824f3346d2a3b627ab7dbb3cbec",
+      "row_index": 423,
+      "target_id": 2780755637829633
+    },
+    {
+      "bundle": "phase03-supp04-http-046",
+      "manifest_sha256": "8a25d5a60fa9948b5e6f6fbacc7e3800f4005444c199e7bc83ee794d8840eaaf",
+      "row_index": 393,
+      "target_id": 2780749681917980
+    },
+    {
+      "bundle": "phase03-supp04-http-047",
+      "manifest_sha256": "adcd4c6c04b2e5b67ffe69a2aaae74b6c17b3809a071108730af358e11b8a485",
+      "row_index": 378,
+      "target_id": 2780749589643270
+    },
+    {
+      "bundle": "phase03-supp04-http-048",
+      "manifest_sha256": "77e376664f6e5371dac2f4bb68af2f3259ae6a890b0f005fb614e2d6d4dd1203",
+      "row_index": 370,
+      "target_id": 2780743797309465
+    },
+    {
+      "bundle": "phase03-supp04-http-049",
+      "manifest_sha256": "d6d2974efc5a78bdd78a2bb144268cc17dadaebc5d6fe310faea46dd8b853627",
+      "row_index": 366,
+      "target_id": 2780743767949330
+    },
+    {
+      "bundle": "phase03-supp04-http-050",
+      "manifest_sha256": "4262730d1bb74f53d8810e13df28c687ed68c753c8c060f31a3887de0b3b6690",
+      "row_index": 364,
+      "target_id": 2780743767949324
+    },
+    {
+      "bundle": "phase03-supp04-http-051",
+      "manifest_sha256": "06ed1ceeac92d82ecd5457dcc78e9a5988f49442d13d5e6364c84ce15e32a80a",
+      "row_index": 365,
+      "target_id": 2780743767949327
+    },
+    {
+      "bundle": "phase03-supp04-http-051",
+      "manifest_sha256": "06ed1ceeac92d82ecd5457dcc78e9a5988f49442d13d5e6364c84ce15e32a80a",
+      "row_index": 365,
+      "target_id": 2780743767949327
+    },
+    {
+      "bundle": "phase03-supp04-http-050",
+      "manifest_sha256": "4262730d1bb74f53d8810e13df28c687ed68c753c8c060f31a3887de0b3b6690",
+      "row_index": 364,
+      "target_id": 2780743767949324
+    },
+    {
+      "bundle": "phase03-supp04-http-049",
+      "manifest_sha256": "d6d2974efc5a78bdd78a2bb144268cc17dadaebc5d6fe310faea46dd8b853627",
+      "row_index": 366,
+      "target_id": 2780743767949330
+    },
+    {
+      "bundle": "phase03-supp04-http-022",
+      "manifest_sha256": "043b74ffaf94857f8313b25d0087b93c60d28c4ad29ec52c0aebc642f8795803",
+      "row_index": 123901,
+      "target_id": 39627667359667079
+    },
+    {
+      "bundle": "phase03-supp04-http-018",
+      "manifest_sha256": "83d89bcdda94dfb494ad38a0b6c1f23fe809b0ada5f4c1fd093d9bdd0725aad1",
+      "row_index": 61950,
+      "target_id": 39627619343275334
+    },
+    {
+      "bundle": "phase03-supp04-http-016",
+      "manifest_sha256": "0e4594d3d0f9f1cf6ebca9ceab4a635dba6a9bb211483c08e82b7189293b780c",
+      "row_index": 30975,
+      "target_id": 39627595209248229
+    },
+    {
+      "bundle": "phase03-supp04-http-015",
+      "manifest_sha256": "cacddec4054cc1937f51aa64a2b60424edf1d0d6ca9a2fc737825c0435b54c39",
+      "row_index": 15487,
+      "target_id": 39627577261820059
+    },
+    {
+      "bundle": "phase03-supp04-http-031",
+      "manifest_sha256": "70faa66fa7ab3787d86ae665b868facfe246137c3d40b0177259f14cbe9b8f04",
+      "row_index": 7743,
+      "target_id": 39627565308055921
+    },
+    {
+      "bundle": "phase03-supp04-http-032",
+      "manifest_sha256": "42cf1693e8decb1d66c15919f0c524234533e725db1ecc2dc0f465b470960e17",
+      "row_index": 3871,
+      "target_id": 39627547561953327
+    },
+    {
+      "bundle": "phase03-supp04-http-033",
+      "manifest_sha256": "f89f23f7e136bcf2f93b811a83f107b5c57fad0bb26461c9df9f54e490f90ef7",
+      "row_index": 1935,
+      "target_id": 2780863817318407
+    },
+    {
+      "bundle": "phase03-supp04-http-034",
+      "manifest_sha256": "37d49540258766350ecaf6f6d83e4c99d7fc03fd978f7c3dccb0fd763663c2ce",
+      "row_index": 967,
+      "target_id": 2780803608084489
+    },
+    {
+      "bundle": "phase03-supp04-http-035",
+      "manifest_sha256": "3c815b74e55e7bf72512f39424014573e821b62658fcbf0c8eb5e212986afa40",
+      "row_index": 483,
+      "target_id": 2780761652461585
+    },
+    {
+      "bundle": "phase03-supp04-http-036",
+      "manifest_sha256": "1d2941e605cb53f2dbda4920cecfe0c2efa20d724fefbf67b0389fec8de2ffb0",
+      "row_index": 241,
+      "target_id": 2714929375215620
+    },
+    {
+      "bundle": "phase03-supp04-http-037",
+      "manifest_sha256": "dba1cb716a88928b93fff15eba229069155816b56843a883d7dc522a7a5ca522",
+      "row_index": 362,
+      "target_id": 2780743767949318
+    },
+    {
+      "bundle": "phase03-supp04-http-045",
+      "manifest_sha256": "9492ef436ce014c06a0eb08cb97dd610955b6824f3346d2a3b627ab7dbb3cbec",
+      "row_index": 423,
+      "target_id": 2780755637829633
+    },
+    {
+      "bundle": "phase03-supp04-http-046",
+      "manifest_sha256": "8a25d5a60fa9948b5e6f6fbacc7e3800f4005444c199e7bc83ee794d8840eaaf",
+      "row_index": 393,
+      "target_id": 2780749681917980
+    },
+    {
+      "bundle": "phase03-supp04-http-047",
+      "manifest_sha256": "adcd4c6c04b2e5b67ffe69a2aaae74b6c17b3809a071108730af358e11b8a485",
+      "row_index": 378,
+      "target_id": 2780749589643270
+    },
+    {
+      "bundle": "phase03-supp04-http-048",
+      "manifest_sha256": "77e376664f6e5371dac2f4bb68af2f3259ae6a890b0f005fb614e2d6d4dd1203",
+      "row_index": 370,
+      "target_id": 2780743797309465
+    },
+    {
+      "bundle": "phase03-supp04-http-049",
+      "manifest_sha256": "d6d2974efc5a78bdd78a2bb144268cc17dadaebc5d6fe310faea46dd8b853627",
+      "row_index": 366,
+      "target_id": 2780743767949330
+    },
+    {
+      "bundle": "phase03-supp04-http-050",
+      "manifest_sha256": "4262730d1bb74f53d8810e13df28c687ed68c753c8c060f31a3887de0b3b6690",
+      "row_index": 364,
+      "target_id": 2780743767949324
+    },
+    {
+      "bundle": "phase03-supp04-http-051",
+      "manifest_sha256": "06ed1ceeac92d82ecd5457dcc78e9a5988f49442d13d5e6364c84ce15e32a80a",
+      "row_index": 365,
+      "target_id": 2780743767949327
+    },
+    {
+      "bundle": "phase03-supp04-http-049",
+      "manifest_sha256": "d6d2974efc5a78bdd78a2bb144268cc17dadaebc5d6fe310faea46dd8b853627",
+      "row_index": 366,
+      "target_id": 2780743767949330
+    },
+    {
+      "bundle": "phase03-supp04-http-051",
+      "manifest_sha256": "06ed1ceeac92d82ecd5457dcc78e9a5988f49442d13d5e6364c84ce15e32a80a",
+      "row_index": 365,
+      "target_id": 2780743767949327
+    },
+    {
+      "bundle": "phase03-supp04-http-052",
+      "manifest_sha256": "8fddd42ba79fdd5e47c928098d548afcfec6fe458cb72c8b69e0b95522efc117",
+      "row_index": 367,
+      "target_id": 2780743772143624
+    },
+    {
+      "bundle": "phase03-supp04-http-022",
+      "manifest_sha256": "043b74ffaf94857f8313b25d0087b93c60d28c4ad29ec52c0aebc642f8795803",
+      "row_index": 123901,
+      "target_id": 39627667359667079
+    },
+    {
+      "bundle": "phase03-supp04-http-018",
+      "manifest_sha256": "83d89bcdda94dfb494ad38a0b6c1f23fe809b0ada5f4c1fd093d9bdd0725aad1",
+      "row_index": 61950,
+      "target_id": 39627619343275334
+    },
+    {
+      "bundle": "phase03-supp04-http-016",
+      "manifest_sha256": "0e4594d3d0f9f1cf6ebca9ceab4a635dba6a9bb211483c08e82b7189293b780c",
+      "row_index": 30975,
+      "target_id": 39627595209248229
+    },
+    {
+      "bundle": "phase03-supp04-http-015",
+      "manifest_sha256": "cacddec4054cc1937f51aa64a2b60424edf1d0d6ca9a2fc737825c0435b54c39",
+      "row_index": 15487,
+      "target_id": 39627577261820059
+    },
+    {
+      "bundle": "phase03-supp04-http-031",
+      "manifest_sha256": "70faa66fa7ab3787d86ae665b868facfe246137c3d40b0177259f14cbe9b8f04",
+      "row_index": 7743,
+      "target_id": 39627565308055921
+    },
+    {
+      "bundle": "phase03-supp04-http-032",
+      "manifest_sha256": "42cf1693e8decb1d66c15919f0c524234533e725db1ecc2dc0f465b470960e17",
+      "row_index": 3871,
+      "target_id": 39627547561953327
+    },
+    {
+      "bundle": "phase03-supp04-http-033",
+      "manifest_sha256": "f89f23f7e136bcf2f93b811a83f107b5c57fad0bb26461c9df9f54e490f90ef7",
+      "row_index": 1935,
+      "target_id": 2780863817318407
+    },
+    {
+      "bundle": "phase03-supp04-http-034",
+      "manifest_sha256": "37d49540258766350ecaf6f6d83e4c99d7fc03fd978f7c3dccb0fd763663c2ce",
+      "row_index": 967,
+      "target_id": 2780803608084489
+    },
+    {
+      "bundle": "phase03-supp04-http-035",
+      "manifest_sha256": "3c815b74e55e7bf72512f39424014573e821b62658fcbf0c8eb5e212986afa40",
+      "row_index": 483,
+      "target_id": 2780761652461585
+    },
+    {
+      "bundle": "phase03-supp04-http-053",
+      "manifest_sha256": "3d57ff836bffc48a1cd10945eecbe791953d3a338a82891ddbbd370183bf4fb5",
+      "row_index": 725,
+      "target_id": 2780785513857035
+    },
+    {
+      "bundle": "phase03-supp04-http-054",
+      "manifest_sha256": "00cb2bb07c042d019915dc0c6ab0403e0d0cb0fe92ef336855073ab1b8d027b1",
+      "row_index": 846,
+      "target_id": 2780791637540882
+    },
+    {
+      "bundle": "phase03-supp04-http-055",
+      "manifest_sha256": "73f85cdf9134027ec46edf82b0090b593854a791895a6f2108b53aec06511a9b",
+      "row_index": 907,
+      "target_id": 2780797639589891
+    },
+    {
+      "bundle": "phase03-supp04-http-056",
+      "manifest_sha256": "7686f3feec9abfffe1a3753687f3c441da91e78e6e39d10ca2715fcbd18ddadd",
+      "row_index": 877,
+      "target_id": 2780791738204172
+    },
+    {
+      "bundle": "phase03-supp04-http-057",
+      "manifest_sha256": "d6643e30abde11ad41eccb5288568dbff34dba5906d333d744ef3af2b13e4420",
+      "row_index": 862,
+      "target_id": 2780791658512390
+    },
+    {
+      "bundle": "phase03-supp04-http-058",
+      "manifest_sha256": "e06b340d76ffd83d6398e4657e60ecbe7dd85a87dd672aed1c528c50aa05f148",
+      "row_index": 870,
+      "target_id": 2780791687872520
+    },
+    {
+      "bundle": "phase03-supp04-http-059",
+      "manifest_sha256": "b8c4ef93cd398f1ab7fb06cd935d1b2f6d753b20ed8d6eb0fc8850fddfd67344",
+      "row_index": 874,
+      "target_id": 2780791708844035
+    },
+    {
+      "bundle": "phase03-supp04-http-060",
+      "manifest_sha256": "26e87a6115fd9e2bdc1216fce6351d3868dfd824bc5cb72d51996f9660931ec2",
+      "row_index": 876,
+      "target_id": 2780791713038336
+    },
+    {
+      "bundle": "phase03-supp04-http-056",
+      "manifest_sha256": "7686f3feec9abfffe1a3753687f3c441da91e78e6e39d10ca2715fcbd18ddadd",
+      "row_index": 877,
+      "target_id": 2780791738204172
+    },
+    {
+      "bundle": "phase03-supp04-http-060",
+      "manifest_sha256": "26e87a6115fd9e2bdc1216fce6351d3868dfd824bc5cb72d51996f9660931ec2",
+      "row_index": 876,
+      "target_id": 2780791713038336
+    },
+    {
+      "bundle": "phase03-supp04-http-061",
+      "manifest_sha256": "9dce0ae2c86281fba336039f61c32883fae7fde75d0249cdcddf5211b80588dd",
+      "row_index": 878,
+      "target_id": 2780797522149386
+    },
+    {
+      "bundle": "phase03-supp04-http-022",
+      "manifest_sha256": "043b74ffaf94857f8313b25d0087b93c60d28c4ad29ec52c0aebc642f8795803",
+      "row_index": 123901,
+      "target_id": 39627667359667079
+    },
+    {
+      "bundle": "phase03-supp04-http-018",
+      "manifest_sha256": "83d89bcdda94dfb494ad38a0b6c1f23fe809b0ada5f4c1fd093d9bdd0725aad1",
+      "row_index": 61950,
+      "target_id": 39627619343275334
+    },
+    {
+      "bundle": "phase03-supp04-http-016",
+      "manifest_sha256": "0e4594d3d0f9f1cf6ebca9ceab4a635dba6a9bb211483c08e82b7189293b780c",
+      "row_index": 30975,
+      "target_id": 39627595209248229
+    },
+    {
+      "bundle": "phase03-supp04-http-015",
+      "manifest_sha256": "cacddec4054cc1937f51aa64a2b60424edf1d0d6ca9a2fc737825c0435b54c39",
+      "row_index": 15487,
+      "target_id": 39627577261820059
+    },
+    {
+      "bundle": "phase03-supp04-http-031",
+      "manifest_sha256": "70faa66fa7ab3787d86ae665b868facfe246137c3d40b0177259f14cbe9b8f04",
+      "row_index": 7743,
+      "target_id": 39627565308055921
+    },
+    {
+      "bundle": "phase03-supp04-http-032",
+      "manifest_sha256": "42cf1693e8decb1d66c15919f0c524234533e725db1ecc2dc0f465b470960e17",
+      "row_index": 3871,
+      "target_id": 39627547561953327
+    },
+    {
+      "bundle": "phase03-supp04-http-062",
+      "manifest_sha256": "cbe5aede6d2b0ad93b21bff2e972478980c399b513a58066f3680c4ed0da72c5",
+      "row_index": 5807,
+      "target_id": 39627559419250274
+    },
+    {
+      "bundle": "phase03-supp04-http-063",
+      "manifest_sha256": "c6d452b7923451651acdd89e79db96f6d701715b557e9773c10d04b44b79b394",
+      "row_index": 6775,
+      "target_id": 39627559465389704
+    },
+    {
+      "bundle": "phase03-supp04-http-064",
+      "manifest_sha256": "5348302dd651fe98938a2205523645713591a98773eabcc739d037ba9961f6c8",
+      "row_index": 7259,
+      "target_id": 39627559486361254
+    },
+    {
+      "bundle": "phase03-supp04-http-065",
+      "manifest_sha256": "16334a27da1105eb00bfdd0ef520d7b45a5aecf305970802c5aac9f743981700",
+      "row_index": 7017,
+      "target_id": 39627559477969563
+    },
+    {
+      "bundle": "phase03-supp04-http-066",
+      "manifest_sha256": "5a17b30686209379e85161983a18db20ba167250e96c558085c9a8f02870628d",
+      "row_index": 7138,
+      "target_id": 39627559482165220
+    },
+    {
+      "bundle": "phase03-supp04-http-067",
+      "manifest_sha256": "10cb0a647e7e9e11080ffafa6ce8a664d8d97a04d4ad9a020dd761c4d0bcf8c0",
+      "row_index": 7199,
+      "target_id": 39627559482168827
+    },
+    {
+      "bundle": "phase03-supp04-http-068",
+      "manifest_sha256": "fa94179d6c6a1fdef54b437185fe68faf070af3a37864e2d5534c12462f661b6",
+      "row_index": 7169,
+      "target_id": 39627559482167289
+    },
+    {
+      "bundle": "phase03-supp04-http-069",
+      "manifest_sha256": "15dd2fe2a52942c3520a225cb9999612a6ea22ec097d86e4f65971b8e3296fc9",
+      "row_index": 7184,
+      "target_id": 39627559482168128
+    },
+    {
+      "bundle": "phase03-supp04-http-070",
+      "manifest_sha256": "1502b7bf5420fea208540f15803980c1b96e00acd742de693a0a02b89bfdf65c",
+      "row_index": 7192,
+      "target_id": 39627559482168655
+    },
+    {
+      "bundle": "phase03-supp04-http-071",
+      "manifest_sha256": "5531015f2af3079fb38cf5bef37e3fd03424e143fe99c6996013beffaadd44cd",
+      "row_index": 7196,
+      "target_id": 39627559482168767
+    },
+    {
+      "bundle": "phase03-supp04-http-072",
+      "manifest_sha256": "787798d27fe403d29fba9c543b445b2f0fb0cc6476135fa45a7d0aedafcdc759",
+      "row_index": 7194,
+      "target_id": 39627559482168683
+    },
+    {
+      "bundle": "phase03-supp04-http-073",
+      "manifest_sha256": "f476837e84d87d58390e8182d37848d0b165398d5a3e9f1f6f10aae6ff98254e",
+      "row_index": 7195,
+      "target_id": 39627559482168688
+    },
+    {
+      "bundle": "phase03-supp04-http-071",
+      "manifest_sha256": "5531015f2af3079fb38cf5bef37e3fd03424e143fe99c6996013beffaadd44cd",
+      "row_index": 7196,
+      "target_id": 39627559482168767
+    },
+    {
+      "bundle": "phase03-supp04-http-073",
+      "manifest_sha256": "f476837e84d87d58390e8182d37848d0b165398d5a3e9f1f6f10aae6ff98254e",
+      "row_index": 7195,
+      "target_id": 39627559482168688
+    },
+    {
+      "bundle": "phase03-supp04-http-074",
+      "manifest_sha256": "5224023481c3ef709d6ca600c7d845dc997ea1834a8a18855d29a8cc08d86f47",
+      "row_index": 7197,
+      "target_id": 39627559482168769
+    }
+  ],
+  "ordering_basis": "Official write_tractorphot calls geomask.match; desitarget2.6.1 returns sorted-key indices. Sparse live navigation and neighbor checks pass; global catalog uniqueness/order not exhaustively scanned.",
+  "probe_rows": 5,
+  "sampled_identity_rows": 61,
+  "status": "verified_exposed_probe",
+  "unique_imaging_keys": 5,
+  "unique_positive_ls_ids": 5,
+  "unique_target_ids": 5,
+  "units_source": "Official DR9 Tractor documentation; live FITS TUNIT cards are absent for these fields.",
+  "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp100-iron.fits"
+}

@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-28T09:14:50.542809+00:00",
+  "gate": "proceed within frozen original Phase04 bounds; no setting changes from profile scores",
+  "measured_profile_compute_seconds": 2.334150542039424,
+  "measured_profile_peak_rss_bytes": 234815488,
+  "measured_profile_seconds": 84.65972137497738,
+  "profile_manifest_sha256": "411eae09cfdb694066e0aca583b549271de9f7b1a6a3d8459be81135416cd7ea",
+  "profile_train_rows": 1000,
+  "profile_validation_blocks": 8,
+  "profile_validation_rows": 256,
+  "projection_only_not_measured": {
+    "formula": "profile compute * 25 row/cost allowance * 12 candidate-cell allowance + measured integrity overhead + 120s margin",
+    "limitations": "Tree scaling and portable prediction cost need not be linear; periodic caps remain enforced",
+    "seconds": 902.5707334447652
+  }
+}

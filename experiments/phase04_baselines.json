@@ -1,0 +1,13 @@
+{
+  "final_test_state": "closed",
+  "handoff": "docs/phase04.md",
+  "phase": "04",
+  "phase05_authorized": false,
+  "plan": "configs/phase04.json",
+  "plan_sha256": "2d02c371c888b26018975978c994c03f4535de8c00c6d3459c4cd60a306e60ef",
+  "profile": "artifacts/phase04-profile-v1",
+  "prospective_freeze": "data/raw/phase04-prospective-freeze",
+  "run": "artifacts/phase04-baselines-v1",
+  "run_manifest_sha256": "042e83cc13504bdb414d6f434e42aeae8a33a10a38479298eb6ab99db1ebaf20",
+  "status": "completed_validation_only"
+}

@@ -1,0 +1,11 @@
+{
+  "checked_utc": "2026-12-25T08:37:17.504916+00:00",
+  "free_disk_bytes": 113049600000,
+  "file_content_bytes": {
+    ".venv": 507851832,
+    ".cache": 504027183,
+    "data": 109892,
+    "artifacts": 121045
+  },
+  "measurement_scope": "logical file sizes; shared hard links may be counted in both subtrees"
+}

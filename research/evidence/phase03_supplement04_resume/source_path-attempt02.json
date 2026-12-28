@@ -1,0 +1,25 @@
+{
+  "created_utc": "2026-12-26T19:56:08.902972+00:00",
+  "distinct_source_metadata_rows": 1,
+  "error": "RuntimeError: phase03-supp04b-http-083 failed: HTTP000,curl6; retained",
+  "fresh_rows": 0,
+  "full_source_extraction_or_core_resources_verified": false,
+  "global_order_or_cardinality_exhaustively_verified": false,
+  "navigation": [
+    {
+      "bundle": "phase03-supp04b-http-082",
+      "key": [
+        "cmx",
+        "other",
+        2152,
+        39628473198710603
+      ],
+      "manifest_sha256": "92768dd16447f8cedc3a42cb7df683c390766ed6e4d274a748cb8fb0cabc0a6d",
+      "row_index": 0
+    }
+  ],
+  "objects": [],
+  "source_outcomes_read": 0,
+  "source_url": "https://desidata.s3.amazonaws.com/dr1/spectro/redux/iron/zcatalog/v1/zall-pix-iron.fits",
+  "status": "source_metadata_probe_partial_or_failed"
+}

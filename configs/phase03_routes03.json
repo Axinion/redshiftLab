@@ -1,0 +1,33 @@
+{
+  "acquisition_gate": "Official DR1 identity/primary/quality plus matched DR9 full field/type/unit/join/provenance contract and a verified bounded extraction path; report feasibility before any fresh-frame acquisition.",
+  "authorization": "User explicitly authorized a bounded investigation of alternative official access routes, preserving exclusions/failures and verifying schema/provenance before acquisition; stop at Phase03 gate.",
+  "campaign_id": "phase03-routes03",
+  "catalog_probe_rows_per_route": 5,
+  "catalog_probe_rows_total": 20,
+  "catalog_probe_scope": "Only exact already-exposed pilot identities; metadata/header inspection before rows. No spectra or full catalogs.",
+  "direct_retries": 0,
+  "direct_timeout_seconds": 20,
+  "fresh_source_rows_authorized_in_this_investigation": 0,
+  "max_direct_http_attempts": 16,
+  "max_investigation_wall_seconds": 1800,
+  "max_web_operations": 32,
+  "metadata_body_bytes_per_request": 2097152,
+  "metadata_body_bytes_total": 16777216,
+  "new_dependencies": false,
+  "paid_resources": false,
+  "parent_outcomes": [
+    {
+      "bundle": "phase03-frame-v1-outcome",
+      "manifest_sha256": "a909a819bac88dd9be9755fffe96691f0fe27ffdef81a2825d7a51cd5c72bb76"
+    },
+    {
+      "bundle": "phase03-campaign02-outcome",
+      "manifest_sha256": "7edd4ec55de07d102928014d52b997f8a4b304e1c302a19e557b89012ef1beca"
+    }
+  ],
+  "phase04_authorized": false,
+  "preserve_sampling_design": "Existing 196-cell order,37 pilot cells/exact keys,quality and split rules unchanged. An alternative population/ordering is not silently equivalent.",
+  "version": 1,
+  "workers": 1,
+  "working_data_artifacts_cap_bytes": 5000000000
+}

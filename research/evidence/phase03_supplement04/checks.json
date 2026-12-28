@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-12-26T19:51:29.554171+00:00",
+  "dependency_sync_repeated": false,
+  "format_command": ".venv/bin/ruff format --check src tests",
+  "format_result": "36 files already formatted",
+  "independent_astropy_and_binary_lookup_replay": {
+    "actual_role_counts": null,
+    "compared_values": 160,
+    "downloaded_body_bytes": 51393,
+    "final_test_manifest": null,
+    "fresh_rows": 0,
+    "full_rows": 5,
+    "header_requests": 14,
+    "historical_files_preserved": 862,
+    "http_attempts": 80,
+    "identity_requests": 61,
+    "max_coordinate_difference_deg": 5.684341886080802e-14,
+    "object_total_bytes": 524640960,
+    "source_partition_navigation_executed": false,
+    "status": "verified_supplement_schema_and_five_exposed_joins"
+  },
+  "lint_command": ".venv/bin/ruff check src tests",
+  "lint_result": "All checks passed!",
+  "offline": true,
+  "package_build_repeated": false,
+  "pilot_reproduction": {
+    "kind": "physics_pilot",
+    "reference_rows": 5327,
+    "row_count": 10000,
+    "scope": "Offline raw/query/join/physics/QA/feature reproduction",
+    "status": "verified"
+  },
+  "pilot_reproduction_command": "REDSHIFTLAB_OFFLINE=1 .venv/bin/redshiftlab reproduce --bundle data/processed/phase02-physics-v2",
+  "production_source_changed": false,
+  "pytest_command": "REDSHIFTLAB_OFFLINE=1 MPLCONFIGDIR=.cache/matplotlib XDG_CACHE_HOME=.cache .venv/bin/python -m pytest -q",
+  "pytest_result": "........................................................................ [ 69%]\n................................                                         [100%]\n104 passed in 17.30s",
+  "pytest_returncode": 0,
+  "test_files_changed": false
+}

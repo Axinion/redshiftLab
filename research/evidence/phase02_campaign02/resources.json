@@ -1,0 +1,20 @@
+{
+  "data_artifact_bytes_before_manifest": 13459375,
+  "elapsed_seconds": 1.5970896249637008,
+  "free_disk_bytes": 113868800000,
+  "row_count": 10000,
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 223199232,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "55cfac81b4c8efa97a1645b04d4f566bd5c571818f007008f3d21a31af50c033"
+  },
+  "workers": 1
+}

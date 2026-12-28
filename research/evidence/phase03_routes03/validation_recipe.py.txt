@@ -1,0 +1,66 @@
+"""Offline metadata/provenance/preservation audit. Reads no catalog row blocks."""
+import json
+import math
+from pathlib import Path
+from astropy.io import fits
+from redshiftlab.data.pilot import selected_fields
+from redshiftlab.provenance import digest, verify_bundle
+
+root = Path.cwd()
+evidence = root / 'research/evidence/phase03_routes03'
+plan = json.loads((root / 'configs/phase03_routes03.json').read_text())
+requests = sorted((root / 'data/raw').glob('phase03-routes03-http-*'))
+assert len(requests) == plan['max_direct_http_attempts'] == 16
+metadata = [verify_bundle(p) for p in requests]
+assert all(not m['row_data_requested'] for m in metadata)
+aws_url = 'https://desidata.s3.amazonaws.com/dr1/spectro/redux/iron/zcatalog/v1/zall-pix-iron.fits'
+aws = [(int(m['byte_range'].split('-')[0]), p, m) for p, m in zip(requests, metadata) if m['url'] == aws_url and m['method'] == 'RANGE']
+aws.sort()
+assert len(aws) == 13 and [v[0] for v in aws] == list(range(0, 37440, 2880))
+assert all(m['header_block_validated'] and m['http_status'] == '206' for _, _, m in aws)
+blob = b''.join((p / 'response.bin').read_bytes() for _, p, _ in aws)
+primary = fits.Header.fromstring(blob[:2880].decode('ascii'))
+hdr = fits.Header.fromstring(blob[2880:].decode('ascii'))
+assert primary['NAXIS'] == 0 and primary['ZCATVER'] == 'v1'
+assert len(primary.tostring()) == 2880 and len(hdr.tostring()) == 34560
+assert hdr['EXTNAME'] == 'ZCATALOG' and hdr['TFIELDS'] == 136
+assert hdr['HPXNSIDE'] == 64 and hdr['HPXNEST'] and hdr['SPGRP'] == 'healpix'
+ends = [i for i in range(0, len(blob), 80) if blob[i:i+8] == b'END     ']
+assert len(ends) == 2 and math.ceil((ends[-1]+80)/2880)*2880 == len(blob)
+assert not blob[ends[-1]+80:].strip(b' '), 'No binary table bytes may follow END'
+cols = {hdr[f'TTYPE{i}'].lower(): {'fits_format': hdr[f'TFORM{i}'], 'unit': hdr.get(f'TUNIT{i}')} for i in range(1, hdr['TFIELDS']+1)}
+schema = json.loads((root / 'data/raw/phase01-schema-rest-20261225/schema.json').read_text())
+missing = sorted(f.name for f in selected_fields(schema) if f.source not in cols)
+saved = json.loads((evidence / 'aws_header_schema.json').read_text())
+assert cols == saved['columns']
+assert missing == sorted(v['canonical'] for v in saved['missing_current_extraction_columns'])
+assert len(missing) == 16 and saved['primary_plus_extension_header_sha256'] == digest(blob)
+assert {'targetid','z','zerr','zwarn','spectype','deltachi2','coadd_fiberstatus','survey','program','healpix','zcat_primary','main_primary','desi_target','bgs_target','release','brickid','brick_objid'} <= set(cols)
+assert cols['targetid']['fits_format'] == 'K' and cols['zcat_primary']['fits_format'] == 'L'
+etags = set()
+for _, p, m in aws:
+    headers = {line.split(':',1)[0].lower():line.split(':',1)[1].strip() for line in (p/'headers.txt').read_text().splitlines() if ':' in line}
+    etags.add(headers['etag'])
+    assert int(headers['content-range'].rsplit('/',1)[1]) == 22371272640
+assert len(etags) == 1 and saved['etag'] in etags
+mirror = next(p for p,m in zip(requests,metadata) if 'webdav-hdfs.pic.es' in m['url'] and m['method'] == 'RANGE')
+assert (mirror/'response.bin').read_bytes() == blob[:2880]
+assert verify_bundle(mirror)['header_block_validated']
+# This equality concerns one primary header block, never full-file identity.
+before = json.loads((evidence/'preservation_before.json').read_text())
+assert all((root/name).is_file() and digest((root/name).read_bytes()) == sha for name,sha in before['files'].items())
+exposure = json.loads((root/'data/processed/phase02-physics-v2/development_exposure.json').read_text())
+frozen = json.loads((root/'configs/phase03_acquisition.json').read_text())
+reserved = set(exposure['excluded_from_future_final_test_pixels'])
+assert len(reserved) == 37 and not reserved.intersection(frozen['pixels'])
+for parent in plan['parent_outcomes']:
+    p = root/'data/raw'/parent['bundle']
+    verify_bundle(p)
+    assert digest((p/'manifest.json').read_bytes()) == parent['manifest_sha256']
+assert digest((root/'RedshiftLab_Master_Project_Plan.md').read_bytes()) == before['master_sha256'] == 'e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88'
+assert (root/'RedshiftLab_Master_Project_Plan.md').read_bytes() == Path('/Users/mihirpandya/Downloads/RedshiftLab_Master_Project_Plan.md').read_bytes()
+assert not (root/'data/raw/phase03-frame-v2').exists()
+assert not (root/'data/benchmarks/phase03-benchmark-v1').exists()
+ledger = json.loads((evidence/'web_operations.json').read_text())
+assert ledger['logical_research_operations'] == 32
+print(json.dumps({'status':'verified_metadata_only','direct_http_attempts':16,'research_operations':32,'aws_header_bytes':37440,'mirror_header_bytes':2880,'table_rows_requested':0,'actual_zcatalog_columns':136,'missing_extraction_columns':missing,'historical_files_preserved':len(before['files']),'pilot_cells_preserved':37,'real_role_counts':None,'final_test_manifest':None},indent=2))

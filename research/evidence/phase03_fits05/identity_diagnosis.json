@@ -1,0 +1,15 @@
+{
+  "all_within_signed_int64": true,
+  "created_utc": "2026-12-28T02:35:23.954549+00:00",
+  "native_source_audit": {
+    "raw_partition_rows": 55291,
+    "row_start": 3932100,
+    "row_stop": 3987391,
+    "source_candidates_before_cap": 40150
+  },
+  "negative_target_ids": 1000,
+  "scope": "Cached first-stratum identity diagnosis only; no scientific outcomes displayed",
+  "selected_source_rows": 1000,
+  "unique_ids": 1000,
+  "zero_target_ids": 0
+}

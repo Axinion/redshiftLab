@@ -1,0 +1,217 @@
+{
+  "files": [
+    {
+      "bytes": 17814,
+      "change": "new",
+      "path": "src/redshiftlab/data/frame.py",
+      "sha256": "b83ee96bfd47998c185dce4b5bae6057b358952f042ffb4ada212688bea55f0c"
+    },
+    {
+      "bytes": 71,
+      "change": "new",
+      "path": "src/redshiftlab/splits/__init__.py",
+      "sha256": "0ccad9c272c011f423e02d2dbc2983049ed4aea90e6f79774dadb7f576ff77a0"
+    },
+    {
+      "bytes": 8014,
+      "change": "new",
+      "path": "src/redshiftlab/splits/design.py",
+      "sha256": "43f1a031d43427c6d56757db2aef50f89254f8d03198cdcbb4c130403659c339"
+    },
+    {
+      "bytes": 26882,
+      "change": "new",
+      "path": "src/redshiftlab/splits/bundle.py",
+      "sha256": "f2d0cdb8a21ac41bb02e0efdcd7b342152713237270171d14c76d82417f6502f"
+    },
+    {
+      "bytes": 2683,
+      "change": "new",
+      "path": "configs/phase03_acquisition.json",
+      "sha256": "78c4935c062b9100604f80c58e6c11871734cb1af6a1fec99a83bc0a852795b4"
+    },
+    {
+      "bytes": 792,
+      "change": "new",
+      "path": "configs/phase03_split.json",
+      "sha256": "ab9c75a80ea02d73bd4edf72925ae1410a3d43a1abdd3477064a0abf5e0cb518"
+    },
+    {
+      "bytes": 5662,
+      "change": "new",
+      "path": "tests/unit/test_frame.py",
+      "sha256": "f3e5b1982fee8f87a7213e799405ca0cdd270d2f1f6af35236a78f4a65a01222"
+    },
+    {
+      "bytes": 3706,
+      "change": "new",
+      "path": "tests/science/test_selection.py",
+      "sha256": "fc34cafb2eecb59f515bdcf838da1b52e67e86cdd1bf39ddfd061d8392f552e5"
+    },
+    {
+      "bytes": 8998,
+      "change": "new",
+      "path": "tests/integration/test_spatial_benchmark.py",
+      "sha256": "4c747126f766ba81192361ba5fbb610fc1578f400c7a5dd1301373dfeb2cfbea"
+    },
+    {
+      "bytes": 8127,
+      "change": "new",
+      "path": "research/phase03_protocol.md",
+      "sha256": "070541fdad44adaac98e6f2e87e36a15f6086840db1f8f7b6b7d6d87eb304e0f"
+    },
+    {
+      "bytes": 14067,
+      "change": "new",
+      "path": "docs/phase03.md",
+      "sha256": "824241a7a0410d8c5b3f3a8f6d65256b3c1128f75a110aea70a00086fce986f6"
+    },
+    {
+      "bytes": 31836,
+      "change": "modified",
+      "path": "src/redshiftlab/data/pilot.py",
+      "sha256": "692adef15a3e3acf708e6914fee8de3766e207cd62358ced99c7cf948d56e206"
+    },
+    {
+      "bytes": 16477,
+      "change": "modified",
+      "path": "src/redshiftlab/data/probe.py",
+      "sha256": "f324ca40b42d4e2296f8e02b53c6ccb01649f2498b6def2b3c030ed6e5f73496"
+    },
+    {
+      "bytes": 16398,
+      "change": "modified",
+      "path": "src/redshiftlab/cli.py",
+      "sha256": "1c8ad88b6abf9fbc1bbe5fce43dfb9cbcc987ce25a04e77be7074372ef2f7f1a"
+    },
+    {
+      "bytes": 678,
+      "change": "modified",
+      "path": "configs/core.yaml",
+      "sha256": "49744cf568d88737c98ff1830d16b72156e970349e85aca87a315ab61cdd2264"
+    },
+    {
+      "bytes": 4175,
+      "change": "modified",
+      "path": "AGENTS.md",
+      "sha256": "87fac24289ee8398c521d7462263f4da3b82bc35fb1515d64aac6e25062c1b0b"
+    },
+    {
+      "bytes": 5179,
+      "change": "modified",
+      "path": "README.md",
+      "sha256": "2c40679ff547a3adf7cc01910112359bdb09c4b1214b6287a6460e37c182226f"
+    },
+    {
+      "bytes": 10938,
+      "change": "modified",
+      "path": "docs/architecture.md",
+      "sha256": "0b28c745131c66d2185ab3d58c271a141a5e246a326a6f66be1e0de9a3933605"
+    },
+    {
+      "bytes": 16200,
+      "change": "modified",
+      "path": "research/phase_tracker.md",
+      "sha256": "9f98f47489f17984f47371073f169cfba4c09b61ce1b975b56ddb2be17340630"
+    },
+    {
+      "bytes": 26973,
+      "change": "modified",
+      "path": "research/decisions.md",
+      "sha256": "1648f17843e06201631452e494b7950236e948f71c2b732e5b194c3d87464aef"
+    },
+    {
+      "bytes": 11220,
+      "change": "modified",
+      "path": "research/limitations.md",
+      "sha256": "c13f2f02b5094b042803c10b1bf6ebf65f5bc1a0a85dde70873d60c0f4ab8057"
+    },
+    {
+      "bytes": 10378,
+      "change": "modified",
+      "path": "research/ai_log.md",
+      "sha256": "ce0b1ee5d0ec1290a6374f3d3e89bece670653f536618cb4b2aadd36f3a9de29"
+    },
+    {
+      "bytes": 13581,
+      "change": "modified",
+      "path": "research/source_register.md",
+      "sha256": "9b3a54943f9de5252dcb1e56b315ec01ea47f06409d7b3d3efa5b3ba4821255a"
+    },
+    {
+      "bytes": 17392,
+      "change": "new_evidence",
+      "path": "research/evidence/phase03/acquisition.json",
+      "sha256": "912eb3ed3e24aefcce328ac212e403d66079debc6c882e3be97a3d5a95cafd03"
+    },
+    {
+      "bytes": 2047,
+      "change": "new_evidence",
+      "path": "research/evidence/phase03/checks.json",
+      "sha256": "34213d72f19c66a3ba9f267e249a7e04de57fc90e6c27965e79d46c419def4d4"
+    },
+    {
+      "bytes": 532,
+      "change": "new_evidence",
+      "path": "research/evidence/phase03/pilot_group_resolution.json",
+      "sha256": "2a590e5a06fab78bc32b5cb59dc6ad9f63401628cd2e6c8dcef4b88c6b001a2b"
+    },
+    {
+      "bytes": 1035,
+      "change": "new_evidence",
+      "path": "research/evidence/phase03/pilot_regression.json",
+      "sha256": "2d390a7f7bf7d7ba6599b52b525f395730c3fa8e07bc965f748947636ad0a5b7"
+    },
+    {
+      "bytes": 226,
+      "change": "new_evidence",
+      "path": "research/evidence/phase03/preservation_after.json",
+      "sha256": "d8512e0cd5f7f7f78661fffe8166aef9f6a6be7142b339850b8d339ffdd6fd70"
+    },
+    {
+      "bytes": 55154,
+      "change": "new_evidence",
+      "path": "research/evidence/phase03/preservation_before.json",
+      "sha256": "ee69f6fcf90fad10e16b9353f418152f93b4779238e4daf139e595ec06bd8338"
+    },
+    {
+      "bytes": 1399,
+      "change": "new_evidence",
+      "path": "research/evidence/phase03/prospective_freeze.json",
+      "sha256": "539ba4ab74b1a354931a82b8672a9d541ce9499d61aee6e17b28b80a6c6aa707"
+    },
+    {
+      "bytes": 1063,
+      "change": "new_evidence",
+      "path": "research/evidence/phase03/resources_final.json",
+      "sha256": "813a71946027d3d6acd6ce9fa4044be0e94a8e47ef243c3befd39c998fcd3bba"
+    },
+    {
+      "bytes": 1175,
+      "change": "new_evidence",
+      "path": "research/evidence/phase03/synthetic_design_profile.json",
+      "sha256": "590d3cb86fafec78d53693b588b4ac93e84263cd94b9ddb1567ad19031ec9913"
+    }
+  ],
+  "inventory_excludes_own_hash_and_final_documentation_check": true,
+  "local_ignored_outputs": [
+    "data/raw/phase03-*",
+    "artifacts/phase03"
+  ],
+  "not_created": [
+    "real fresh frame",
+    "actual role/final-test ID manifests",
+    "real learned selection thresholds",
+    "real selection/overlap results"
+  ],
+  "outside_project_writes": "Temporary task scripts only in permitted temporary directories; no unrelated project modified.",
+  "phase": "03",
+  "status": "engineering implemented; real-data gate blocked",
+  "unchanged_governing_files": [
+    "RedshiftLab_Master_Project_Plan.md",
+    "research/protocol.md",
+    "research/literature_matrix.md",
+    "pyproject.toml",
+    "uv.lock"
+  ]
+}

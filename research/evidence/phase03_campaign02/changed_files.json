@@ -1,0 +1,117 @@
+{
+  "additional_generated_evidence": [
+    "research/evidence/phase03_campaign02/changed_files.json",
+    "research/evidence/phase03_campaign02/documentation_check.json",
+    "research/evidence/phase03_campaign02/resources_final.json"
+  ],
+  "created_utc": "2026-12-26T15:57:15.841500+00:00",
+  "historical_handoffs_modified": false,
+  "local_artifacts": [
+    "artifacts/phase03_campaign02/check-0.log",
+    "artifacts/phase03_campaign02/check-1.log",
+    "artifacts/phase03_campaign02/check-2.log",
+    "artifacts/phase03_campaign02/check-3.log",
+    "artifacts/phase03_campaign02/check-4.log",
+    "artifacts/phase03_campaign02/diagnose_access.py",
+    "artifacts/phase03_campaign02/dist/.gitignore",
+    "artifacts/phase03_campaign02/dist/redshiftlab-0.1.0-py3-none-any.whl",
+    "artifacts/phase03_campaign02/dist/redshiftlab-0.1.0.tar.gz",
+    "artifacts/phase03_campaign02/finalize_evidence.py",
+    "artifacts/phase03_campaign02/frame-plan-dry-run.json",
+    "artifacts/phase03_campaign02/pytest.log",
+    "artifacts/phase03_campaign02/query-get-photo-noauth.headers",
+    "artifacts/phase03_campaign02/query-get-photo.headers",
+    "artifacts/phase03_campaign02/query-get-source-noauth.headers",
+    "artifacts/phase03_campaign02/query-get-source.headers",
+    "artifacts/phase03_campaign02/query-post-photo.headers",
+    "artifacts/phase03_campaign02/query-post-source.headers",
+    "artifacts/phase03_campaign02/run_checks.py",
+    "artifacts/phase03_campaign02/seal_campaign.py",
+    "artifacts/phase03_campaign02/tap-get-source.headers",
+    "artifacts/phase03_campaign02/tap-post-source.headers",
+    "artifacts/phase03_campaign02/update_context.py"
+  ],
+  "lock_modified": false,
+  "master_modified": false,
+  "new_local_raw_bundles": [
+    "phase03-campaign02-access-start",
+    "phase03-campaign02-diag-00",
+    "phase03-campaign02-diag-01",
+    "phase03-campaign02-diag-02",
+    "phase03-campaign02-diag-03",
+    "phase03-campaign02-diag-04",
+    "phase03-campaign02-diag-05",
+    "phase03-campaign02-diag-06",
+    "phase03-campaign02-diag-07",
+    "phase03-campaign02-outcome"
+  ],
+  "persistent_source_config_document_evidence": [
+    {
+      "path": "AGENTS.md",
+      "sha256": "4ea37f5d2d25dac0794833cfb2bda7e2e0111de7d6cbde2b8d83d6e6e8202821"
+    },
+    {
+      "path": "README.md",
+      "sha256": "ea0eb96b0c07ef8535c1558ab76c0edd2dba73035ede53b55afb736dfac16e39"
+    },
+    {
+      "path": "configs/phase03_campaign02.json",
+      "sha256": "624ec82cde2ef6d3e4be02190847b02106d699974f7f471942f9452f421e7a9d"
+    },
+    {
+      "path": "configs/phase03_acquisition_campaign02.json",
+      "sha256": "20e9f0245183130e186257248e84326e968844a953d4732f4ca885730b325aa3"
+    },
+    {
+      "path": "docs/phase03_campaign02.md",
+      "sha256": "1070b57bb966ed2d04612c15d73a0371c3ac3663bd557feba8f5c1809fce808f"
+    },
+    {
+      "path": "research/decisions.md",
+      "sha256": "e7e9fccc2aa4c465c0b9fc0d02c49b1c492b4fa38a937219325f8cc00112ec1a"
+    },
+    {
+      "path": "research/phase_tracker.md",
+      "sha256": "b3c9315f9cfe9dad86dc1552c6eb9e7e86e67f59543d345174319b64c954d947"
+    },
+    {
+      "path": "research/limitations.md",
+      "sha256": "50d5ac858072dbe805d04b0513e94c096d1bf069eec51887aa3c28efb8304384"
+    },
+    {
+      "path": "research/ai_log.md",
+      "sha256": "f0c2230d8479ccca8b8437acc6a6de249c35425314f019f0b4662c35039c1645"
+    },
+    {
+      "path": "research/source_register.md",
+      "sha256": "aba09d10a2273e313b922278c9ba6d3e50d071231be7edb996407df004220ec1"
+    },
+    {
+      "path": "research/phase03_protocol.md",
+      "sha256": "8a6dec9685dfa44c630b989e26c16b04c4cd11cccbc0f425ccbef8becd32b859"
+    },
+    {
+      "path": "research/evidence/phase03_campaign02/acquisition.json",
+      "sha256": "9426d830d00a2d00eca47d7d82dc5e43886718805822a1e210d7e9d7be394c44"
+    },
+    {
+      "path": "research/evidence/phase03_campaign02/checks.json",
+      "sha256": "37c4e1eb342ba6a54b92276a354451a505c5967951bc82e60394296c9ba73b90"
+    },
+    {
+      "path": "research/evidence/phase03_campaign02/preservation_after.json",
+      "sha256": "91f7a9cd038191703e1726cacd92256e4d9d73d14da7a122474d9d2f7d84b199"
+    },
+    {
+      "path": "research/evidence/phase03_campaign02/preservation_before.json",
+      "sha256": "b1f99d3dbd280edaff5e850efee980f5707cc3e2cfdf053d849e45c3f5cca198"
+    },
+    {
+      "path": "research/evidence/phase03_campaign02/validation.json",
+      "sha256": "71378516cc1d590e34b55a7af7ab8a4d371dc7ec19de7552fd04390c674e8edc"
+    }
+  ],
+  "production_source_changes": [],
+  "scope": "This explicitly authorized continuation only; whole project remains untracked inside parent Git workspace.",
+  "test_changes": []
+}

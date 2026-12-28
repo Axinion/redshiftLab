@@ -1,0 +1,3 @@
+* text=auto eol=lf
+/RedshiftLab_Master_Project_Plan.md -text
+/tests/fixtures/*.csv -text whitespace=cr-at-eol

@@ -1,0 +1,17 @@
+{
+  "command": [
+    ".venv/bin/redshiftlab",
+    "prepare",
+    "--input",
+    "data/raw/phase02-pilot-v1",
+    "--run-id",
+    "phase02-physics-v1",
+    "--execute"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 14.102868209010921,
+  "peak_child_rss_bytes": 187498496,
+  "measurement": "Darwin child-process peak RSS in bytes, measured in a fresh runner",
+  "stdout": "{\n  \"bundle\": \"/Users/mihirpandya/Documents/ChatGPT/Projects/RedshiftLab/data/processed/phase02-physics-v1\",\n  \"raw_pilot_status\": \"partial\",\n  \"raw_rows\": 2750,\n  \"reference_rows\": 1353,\n  \"scope\": \"Pilot development only; no core transform or model\",\n  \"status\": \"success\"\n}\n",
+  "stderr": "Matplotlib is building the font cache; this may take a moment.\n"
+}

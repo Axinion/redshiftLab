@@ -1,0 +1,65 @@
+{
+  "earlier_probe_bundles": [
+    {
+      "bundle": "phase02-access-check-20261225",
+      "manifest_sha256": "0d7cc9438025f96d20ce5226020a3317a02dc25d19622df8ed49460c64770119"
+    },
+    {
+      "bundle": "phase02-grammar-check-20261225",
+      "manifest_sha256": "c07c8363cece33673f2e13ee5719623e6e8d55e093a67d615dc17263a4a7d695"
+    },
+    {
+      "bundle": "phase02-queryplan-check-20261225",
+      "manifest_sha256": "aced820c232ae87aa402bff362eed9269d365583e18cc284755fa8f7f2303ba7"
+    }
+  ],
+  "earlier_probe_imaging_ids": [
+    0,
+    9906629942577092,
+    9906630029283404,
+    9906630029410670,
+    9906630547079431,
+    9906630718194355,
+    9907735318431020,
+    9907735876535928,
+    9907735876535939
+  ],
+  "earlier_probe_target_ids": [
+    2254106391478272,
+    2324532593426433,
+    2350863431499777,
+    2350899150192640,
+    2350899150192641,
+    2389997239926788,
+    2390036876099585,
+    2390048112640002,
+    2390053653315585,
+    2390053737201665,
+    39628330349103044,
+    39628335898169420,
+    39628335906554222,
+    39628369037361415,
+    39628379988689587
+  ],
+  "excluded_from_future_final_test_pixels": [
+    4,
+    38,
+    57,
+    102,
+    118,
+    132,
+    144,
+    230,
+    307,
+    337,
+    354,
+    401,
+    506
+  ],
+  "nside": 8,
+  "order": "nested",
+  "pilot_identity_denylist": "exposed_identity_keys.parquet",
+  "pilot_target_ids_sha256": "531ddcd68bf2a0ff31d5ca60938ab250c5539323d4f815ae97cbf1181136315a",
+  "policy": "Exclude every queried coarse sky block, exposed position, and every target/imaging key in the denylist and earlier-probe lists; a later NSIDE16 split must exclude all four children. No final split exists.",
+  "role": "pilot_development_exposed"
+}

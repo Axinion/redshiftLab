@@ -1,0 +1,71 @@
+{
+  "created_utc": "2026-12-26T15:52:50.309990+00:00",
+  "checks": [
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "check",
+        "src",
+        "tests"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.04614887497154996,
+      "log": "artifacts/phase03_campaign02/check-0.log"
+    },
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "format",
+        "--check",
+        "src",
+        "tests"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.012316000007558614,
+      "log": "artifacts/phase03_campaign02/check-1.log"
+    },
+    {
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--offline"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.11504695797339082,
+      "log": "artifacts/phase03_campaign02/check-2.log"
+    },
+    {
+      "command": [
+        "uv",
+        "build",
+        "--offline",
+        "--out-dir",
+        "artifacts/phase03_campaign02/dist"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.779303083952982,
+      "log": "artifacts/phase03_campaign02/check-3.log"
+    },
+    {
+      "command": [
+        ".venv/bin/redshiftlab",
+        "reproduce",
+        "--bundle",
+        "data/processed/phase02-physics-v2"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 1.5823129580239765,
+      "log": "artifacts/phase03_campaign02/check-4.log"
+    }
+  ],
+  "pytest_command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "-q"
+  ],
+  "pytest_log": "artifacts/phase03_campaign02/pytest.log",
+  "pytest_summary": "........................................................................ [ 69%]\n................................                                         [100%]\n104 passed in 17.11s",
+  "offline": true
+}

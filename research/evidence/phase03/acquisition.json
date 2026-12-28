@@ -1,0 +1,409 @@
+{
+  "attempted_distinct_strata": 1,
+  "attempts": [
+    {
+      "bundle": "phase03-frame-v1-e000",
+      "created_utc": "2026-12-26T14:48:15.529886+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "c069948f866499560f717a7981d9048de716eaf988acdd7feab816752a7ea7c3",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e001",
+      "created_utc": "2026-12-26T14:49:01.758137+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "b6c35b1d4c75c1e990ab763eb474056342dd313bfd252b040928221eb0a74bfc",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e002",
+      "created_utc": "2026-12-26T14:49:47.984748+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "ad24b655b26370d51173324d6f5f6aab0ed57edd65589c1e2d80a81f8697da48",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e003",
+      "created_utc": "2026-12-26T14:50:34.220495+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "181177298cee623bcc59d77c05023d1f045cd566f949ba4e71937bf4edbb6f97",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e004",
+      "created_utc": "2026-12-26T14:51:27.450364+00:00",
+      "error": "Acquisition process explicitly paused during a repeated request to optimize materialized source projection. No validated body received; attempt count unknown, <=2. Counts against the same campaign failure budget.",
+      "manifest_sha256": "7356598b3a1bd82603e7f32e5ef5ee449713e9a5e615877b10938dfff5f2e5eb",
+      "pixel": 142,
+      "program": "bright",
+      "status": "interrupted"
+    },
+    {
+      "bundle": "phase03-frame-v1-e005",
+      "created_utc": "2026-12-26T14:53:04.611635+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "7807f4896c2e0f72c734b2bc6e54d00e0d18a965d1931d179453d5ec740c1a6e",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e006",
+      "created_utc": "2026-12-26T14:53:51.183027+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "309e245e80706ed9e13d66df0ccf346e2f0850f2cfc7e0baa031494af88b67ae",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e007",
+      "created_utc": "2026-12-26T14:54:37.442079+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "4433f0ff07fc9785150c2288881054b9dbfe4a3d84a3e777b5e4aceb5fce70fe",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e008",
+      "created_utc": "2026-12-26T14:55:11.419372+00:00",
+      "error": "Paused repeated compact-source query for bounded correlated photometry lookup. No validated body received; interrupted transport attempt count unknown <=2; consumes same unsuccessful-invocation budget.",
+      "manifest_sha256": "c0730983b518f8c5d979ce498fe843bd81088527802007239059997a660dd4f6",
+      "pixel": 142,
+      "program": "bright",
+      "status": "interrupted"
+    },
+    {
+      "bundle": "phase03-frame-v1-e009",
+      "created_utc": "2026-12-26T14:56:02.192845+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "e1527224258bda46955bc86ea2ba6086faf76dc69b790586eb4ac85a3117d8cd",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e010",
+      "created_utc": "2026-12-26T14:56:48.820773+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "b289b06a5eb29eeff1226e5cb32bacb80feeb00328fe60b147bfc2bf30666a09",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e011",
+      "created_utc": "2026-12-26T14:57:35.044926+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "ddb4e616cab75d0694097649b64fa66ca0baf96d0907ae3ca6f651ba92904d3d",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e012",
+      "created_utc": "2026-12-26T14:58:21.288215+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "670bdd541145e24c66487c8a65b9c64b6422fd7a1189e1d335a3e4896f7ffec5",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e013",
+      "created_utc": "2026-12-26T14:59:07.531579+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "1fd3cf030a37453d87e58646d8200f5f7fdf4935824236e69afe87dbcd96da73",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e014",
+      "created_utc": "2026-12-26T14:59:53.780991+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "af31050de6afe97283d0ee5b98ec1730e74b8733058827b471bb066b33772265",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e015",
+      "created_utc": "2026-12-26T15:00:40.017307+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "bc9a8bd57a9916f3c140b7b04794e0630b2001ded79ed73437ffd2812316ebc8",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e016",
+      "created_utc": "2026-12-26T15:01:26.254031+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "3631a6b88ebefabc583705ff3fe5a1a19a96be76198fdfb12ce5913bf767e5ad",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e017",
+      "created_utc": "2026-12-26T15:02:12.511979+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "ac45a65cb80bf5e4c21038f9fa1aeb6e0c9f9ce3d356dcf05b4bc804c607d81f",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e018",
+      "created_utc": "2026-12-26T15:02:58.779057+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "fab70e8fd7ec8278cc59de23d509e1f30f2a541f2913e7e1d4a320627ff0c0a8",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e019",
+      "created_utc": "2026-12-26T15:03:44.998861+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "12fd3f97a3e6f1c4c74892f6fdf3fc3360855abb0ce63c282f73f476300b7a9c",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e020",
+      "created_utc": "2026-12-26T15:04:31.238552+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "7cbef42f6471261a3965e38a00dbd1527acf918e993e342e3f88acb6052958d7",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e021",
+      "created_utc": "2026-12-26T15:05:17.535688+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "a70f12bd891319b913a4d287086322b0ff8818f1a0c8f28ceb6a13a4bfa16666",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e022",
+      "created_utc": "2026-12-26T15:06:03.765148+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "e7f85d2f6a6ecb0c6d60763aea52efcd226ec92d583d2e508a513269ddf1ac48",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e023",
+      "created_utc": "2026-12-26T15:06:50.031514+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "a59bdf7caa8e69779cead3832d2a4ca33b29543f1bbbbb5e4ee375213687791b",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e024",
+      "created_utc": "2026-12-26T15:07:36.252152+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "b5fbfbd68ffb5a6b7ecf42ab29d4ff4536f704a3003abc2c1a779b5f700d1576",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e025",
+      "created_utc": "2026-12-26T15:08:22.515058+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "033f62624a45cbf5097a7028a5dbc48703adc540bbeccec2db1c0549a776cacb",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e026",
+      "created_utc": "2026-12-26T15:09:08.762875+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "8ac1538d66d7b4cdc6972e48cc2d5f32aa561ab3deaef2398055e8b132c89943",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e027",
+      "created_utc": "2026-12-26T15:09:54.994425+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "722be93cd77b3b0c846891ae7f5ca9f1a6037672b398596f8b769b2c6799a2d2",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e028",
+      "created_utc": "2026-12-26T15:10:41.249446+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "ff9084977a4f9c9b10280f733c3087c3acde396cc14744133d0bd200ff95328d",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e029",
+      "created_utc": "2026-12-26T15:11:27.497008+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "8eadb72434a886aa5fd8e1861d087d945e4b9a04171b23e579a4ba0118047b26",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e030",
+      "created_utc": "2026-12-26T15:12:13.724692+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "5c99be8327f062ae74c03b037406b609f2c1a99e4b2cf04e5d71ddc29abdef40",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e031",
+      "created_utc": "2026-12-26T15:12:59.972331+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "e8b336e52381a84369c7b118193c48b9bd34fa7d77de01c1f2b73b9c64fef037",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e032",
+      "created_utc": "2026-12-26T15:13:46.217968+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "82076278eebae099785bf34da136c42e306682a8df8ef521d14ee4899dd7a60a",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e033",
+      "created_utc": "2026-12-26T15:14:32.496308+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "b02b0ca74e52f368bda7c1241883bcd7dd3962116ec75746ae939b4d0466ab29",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e034",
+      "created_utc": "2026-12-26T15:15:18.748253+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "b6d6775070adbf74366e963e2d38d406fc472712211e229e4a618852bed1ce12",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e035",
+      "created_utc": "2026-12-26T15:15:45.025484+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "cecfc222ab3c289209c4dabe2161f6f5d62aad0214c4ee97a8a66d9f0b77278a",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e036",
+      "created_utc": "2026-12-26T15:16:31.257913+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "eca58ee73ad6b000e6b364ddf5af406639fed8e35e7831b335616200e9dbd32c",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e037",
+      "created_utc": "2026-12-26T15:16:37.611300+00:00",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "manifest_sha256": "b7a75502cdf4c2c8fa4ae0ea08a9262c4a458bc668b9ab6fa011cf0c13b4dd5c",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e038",
+      "created_utc": "2026-12-26T15:17:23.863889+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "428b47b667021b37e81df1f588a66921d8e46d1c2c9129f95d3572cd9b3d1720",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-frame-v1-e039",
+      "created_utc": "2026-12-26T15:18:10.101757+00:00",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "manifest_sha256": "f042d627f24556e6eca6ae1e42418d07dcc63b6fb492fd4e6bb33b33899c0b15",
+      "pixel": 142,
+      "program": "bright",
+      "status": "failed"
+    }
+  ],
+  "campaign_wall_span_seconds": 1836.224083,
+  "catalog_transport_attempts_upper_bound": 80,
+  "diagnostics": [
+    {
+      "bundle": "phase03-service-health",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "kind": "service_health_diagnostic",
+      "manifest_sha256": "93e80d926c19ad155e8728a047b2ec53f6bc4cff3337cf3cf25adc04410a459f",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-tap-health",
+      "error": "The read operation timed out",
+      "kind": "tap_metadata_health",
+      "manifest_sha256": "4db6340af1be428f4f827da430acd317c0b0635da5e1242335135df21c98c901",
+      "status": "failed"
+    },
+    {
+      "bundle": "phase03-partition-occupancy",
+      "error": "Bounded service request failed: TimeoutError: The read operation timed out",
+      "kind": "partition_occupancy_diagnostic",
+      "manifest_sha256": "155f022dc0fd093af57c538090b1bdd664c6bef8e33d92f99ee33c7b500d361b",
+      "status": "failed"
+    }
+  ],
+  "failed_catalog_invocations": 38,
+  "failure_body_limit": "Diagnostic error excerpts only for HTTP failures; no full failed data body or row count is claimed.",
+  "gate_status": "blocked_on_unexposed_source_access",
+  "no_pilot_promoted_to_test": true,
+  "operator_interrupted_invocations": 2,
+  "outcome_bundle": "data/raw/phase03-frame-v1-outcome",
+  "outcome_manifest_sha256": "a909a819bac88dd9be9755fffe96691f0fe27ffdef81a2825d7a51cd5c72bb76",
+  "real_final_test_manifest": null,
+  "real_role_counts": null,
+  "real_selection_thresholds": null,
+  "recorded_utc": "2026-12-26T15:19:50.269917+00:00",
+  "requested_source_rows": 100000,
+  "source_population_counts": "unknown; no valid response establishes occupancy",
+  "start_manifest_sha256": "976800609fc154fe40d6c20bb1032c3279b09fe2032571eee9907a57df5ab8a0",
+  "status": "budget_exhausted",
+  "successful_batches": [],
+  "unsuccessful_catalog_invocations": 40,
+  "verified_fresh_source_rows": 0,
+  "wall_span_scope": "From immutable start to last failed invocation, including resumptions, operator query-optimization pauses, diagnostics and client gaps; not CPU or model time"
+}

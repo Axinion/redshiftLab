@@ -1,0 +1,24 @@
+{
+  "all_original_http_byte_wall_failure_caps_unchanged": true,
+  "allowed_additional_navigation": "Exactly the contiguous25 bytes containing TARGETID(int64),SURVEY(7A),PROGRAM(6A),HEALPIX(int32) in the previously verified global v1 schema.",
+  "amendment_version": 1,
+  "campaign_id": "phase03-supplement04",
+  "created_utc": "2026-12-26T18:52:39.740370+00:00",
+  "fresh_source_rows_unchanged": 0,
+  "full_row_cap_unchanged": 5,
+  "pinned_builder": {
+    "blob_sha": "eff632db0da4fe5d3bc4b80a8ecf9f0bde149c36",
+    "path": "py/desispec/zcatalog.py",
+    "ref": "0.60.2",
+    "repository": "desihub/desispec"
+  },
+  "reason": "Pinned DESI v1 builder explicitly sorts global zcatalog by SURVEY,PROGRAM,HEALPIX,TARGETID. Verify a source lookup using partition/identity bytes only; no new photometry or redshift exposure.",
+  "shared_navigation_request_cap": 160,
+  "shared_navigation_value_cap": 2048,
+  "source_etag": "\"08cecdca45dae8744fcbc76639be7d38-427\"",
+  "source_header_evidence_sha256": "602aa1ef2c3d53b659d3a0724814975d366070f03d4885223663896f7924d348",
+  "source_labels_or_unknown_photometry_permitted": false,
+  "source_object_bytes": 22371272640,
+  "source_prior_header_sha256": "fd189b9c93e5e92e7cb9cfff64c73230600cb46f3be4cd290025b14077aba0b0",
+  "source_url": "https://desidata.s3.amazonaws.com/dr1/spectro/redux/iron/zcatalog/v1/zall-pix-iron.fits"
+}

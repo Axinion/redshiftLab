@@ -1,0 +1,63 @@
+{
+  "actual_role_counts": null,
+  "bulk_frame_status": "not_started_access_gate_closed",
+  "campaign_id": "phase03-campaign02",
+  "created_utc": "2026-12-26T15:54:35.610773+00:00",
+  "diagnostic_http_attempts": 8,
+  "diagnostic_request_elapsed_sum_seconds": 160.191474540974,
+  "diagnostic_timeout_count": 8,
+  "diagnostic_wall_seconds_start_to_last": 207.207518,
+  "diagnostics": [
+    {
+      "bundle": "phase03-campaign02-diag-00",
+      "manifest_sha256": "3683962f520af7285f785e3112a999795372a8e9360c50cdef2cedd471947ef8"
+    },
+    {
+      "bundle": "phase03-campaign02-diag-01",
+      "manifest_sha256": "b1ff89c047fc9b5c4231678559ad058526f0bb201843d38f0d3a22722a7c4dfa"
+    },
+    {
+      "bundle": "phase03-campaign02-diag-02",
+      "manifest_sha256": "9a27202cfaec8b54ba74207beb9f161ce8624b0d6f80a6293c1d179b409d09b7"
+    },
+    {
+      "bundle": "phase03-campaign02-diag-03",
+      "manifest_sha256": "d1cef54cddc55371f94d610a0b540d2253deb8262b3ca63b26e47026f3facec1"
+    },
+    {
+      "bundle": "phase03-campaign02-diag-04",
+      "manifest_sha256": "6d2c891be1527b6a209516908e61a463479ffff8afc00bfa61f4ff50707a4504"
+    },
+    {
+      "bundle": "phase03-campaign02-diag-05",
+      "manifest_sha256": "f2c9d60f89bf2650b5b648097dccd17fa3edd83e5b6b6fe48dee04df3d5203d1"
+    },
+    {
+      "bundle": "phase03-campaign02-diag-06",
+      "manifest_sha256": "66d04c61c53c30ee1c01fdc7b283ce47e8d63492643b7a5a80bbc0622836eb9a"
+    },
+    {
+      "bundle": "phase03-campaign02-diag-07",
+      "manifest_sha256": "11302c86d2d0b96b8cbdbb26b8f756dbbfe5ab3f8ce13a4fc082c2a01405485a"
+    }
+  ],
+  "final_test_manifest": null,
+  "notes": [
+    "Two local setup errors stopped before any HTTP invocation: the first indexed pilot batch was empty (StopIteration); then the diagnostic script addressed a flat manifest as nested metadata (KeyError). Both were corrected locally before diagnostic00; no raw bundle was overwritten, no budget reset occurred, and the access-start timestamp was retained.",
+    "GET query manager with/without the documented public anonymous header, experimental form POST query manager, and standard TAP GET/POST were tested. None validated; POST support or source population is not inferred from timeout.",
+    "No personal credentials, new dependency, paid service, full catalog, fresh data query, split/model/calibration/cosmology run or test outcome inspection occurred.",
+    "Prospective bulk limits (including three consecutive failures) were not exercised or claimed as a newly implemented CLI capability. The access gate closed before the fresh frame start."
+  ],
+  "parent_failure_outcome": "phase03-frame-v1-outcome",
+  "parent_manifest_sha256": "a909a819bac88dd9be9755fffe96691f0fe27ffdef81a2825d7a51cd5c72bb76",
+  "phase03_gate": "blocked_not_accepted",
+  "phase04_started": false,
+  "pilot_exposure_file_sha256": "9af418e204459eab97379e63e2b7b0897598e9d147a23aad402772f981c4c724",
+  "pilot_exposure_manifest_sha256": "0bbd590817eead02afd3f8377092af0425f5d5553d98e81782a0f75592b58923",
+  "real_selection_counts": null,
+  "real_train_thresholds": null,
+  "response_body_bytes": 0,
+  "sampling_plan_unchanged_except_run_id_and_failure_budget": true,
+  "status": "access_gate_failed_diagnostic_cap_reached",
+  "validated_new_source_rows": 0
+}

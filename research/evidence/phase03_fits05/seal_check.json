@@ -1,0 +1,14 @@
+{
+  "acceptance_bundle": "phase03-fits05-acceptance",
+  "acceptance_manifest_sha256": "3eb83634a84c7ca6f12fbcd6dfada3c5302c9978e09cbbe1ebcb19893709dc10",
+  "data_artifact_allocated_file_bytes": 3244167168,
+  "data_artifact_logical_file_bytes": 3005874070,
+  "final_test_state": "closed",
+  "historical_files_preserved": 2461,
+  "master_unchanged": true,
+  "phase04_started": false,
+  "production_source_unchanged": true,
+  "status": "passed",
+  "verified_utc": "2026-12-28T08:59:46.119309+00:00",
+  "working_budget_bytes": 5000000000
+}

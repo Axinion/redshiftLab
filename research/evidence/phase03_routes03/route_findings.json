@@ -1,0 +1,163 @@
+{
+  "actual_fresh_source_rows": 0,
+  "actual_probe_rows": 0,
+  "actual_role_counts": null,
+  "created_utc": "2026-12-26T16:42:16.216996+00:00",
+  "final_test_manifest": null,
+  "geometry_documentation_check": {
+    "area_square_degrees_per_pixel": 214.8591731740587,
+    "documented_nside": 4,
+    "nested_pixel_count": 192,
+    "note": "The accompanying area statement is inconsistent with the standard HEALPix formula. Verify actual file grouping from headers/positions; do not use the stated area to select cells.",
+    "source": "R09"
+  },
+  "phase03_gate": "blocked_full_contract_and_bounded_subset_not_verified",
+  "routes": [
+    {
+      "acquisition_readiness": false,
+      "actual_object": "https://desidata.s3.amazonaws.com/dr1/spectro/redux/iron/zcatalog/v1/zall-pix-iron.fits",
+      "actual_object_bytes": 22371272640,
+      "http": "HEAD200 plus13 RANGE206",
+      "next_requirement": "Verified supplemental photometry and bounded exact subset/index preserving ordered strata; global table scan/download prohibited.",
+      "official_source": "R01",
+      "route": "AWS official DR1 mirror",
+      "schema": "Complete PRIMARY and136-column ZCATALOG headers;16 current extraction columns absent.",
+      "state": "metadata_access_verified_contract_incomplete"
+    },
+    {
+      "acquisition_readiness": false,
+      "actual_object": "https://webdav-hdfs.pic.es/data/public/DESI/DR1/spectro/redux/iron/zcatalog/v1/zall-pix-iron.fits",
+      "head_range_discrepancy": "HEAD advertised Content-Length0 and text/html, while verified RANGE returned FITS,2880 bytes and total22371272640. Use validated ranges, not HEAD alone.",
+      "http": "HEAD200 and RANGE206",
+      "next_requirement": "Same full-contract and bounded extraction requirements; primary equality is not whole-file equivalence.",
+      "official_source": "R01",
+      "route": "European official DR1 mirror",
+      "schema": "Primary2880-byte header equals AWS primary; remaining file equality/schema not verified through this mirror.",
+      "state": "metadata_access_verified"
+    },
+    {
+      "acquisition_readiness": false,
+      "caveats": "Secondary-target nearest matching and unmatched targets require audit. Actual FITS schema, joins, current source equivalence and bounded extraction remain unverified.",
+      "documented_fields": "Full Tractor photometry plus TARGETID and LS_ID.",
+      "documented_partition": "NESTED NSIDE4",
+      "official_source": [
+        "R08",
+        "R09"
+      ],
+      "release": "Iron v1.1 observed-targets/tractorphot",
+      "route": "Official DR9 matched-photometry VAC plus DR1 zcatalog",
+      "state": "best_documented_supplement_candidate_live_verification_pending"
+    },
+    {
+      "acquisition_readiness": false,
+      "next_requirement": "Verify live headers/release, exact target-to-imaging links and row ranges; do not replace imaging positions with target positions.",
+      "official_source": [
+        "R05",
+        "R06"
+      ],
+      "route": "Official DR9 per-brick Tractor supplement",
+      "schema": "Documented missing photometric fields and exact release/brick/object keys.",
+      "state": "documented_schema_candidate_live_verification_pending"
+    },
+    {
+      "access": "Validated-email public account documented; no account created or credentials inspected.",
+      "acquisition_readiness": false,
+      "official_source": [
+        "R01",
+        "R07"
+      ],
+      "route": "CosmoHub",
+      "schema": "DESI guide links clustering products; full raw parent/DR9 contract not established.",
+      "state": "officially_linked_subset_platform_not_verified_for_this_contract"
+    },
+    {
+      "access": "NERSC-internal network and existing account required; no credential/connection attempt.",
+      "acquisition_readiness": false,
+      "official_source": "R02",
+      "route": "NERSC PostgreSQL",
+      "state": "documented_network_account_dependency_not_locally_available"
+    },
+    {
+      "acquisition_readiness": false,
+      "official_source": "R01",
+      "reason": "Globus is transfer rather than row filtering; subset helper includes large file/spectra retrieval; SPARCL serves spectra. None was executed.",
+      "route": "Globus / desi_get_dr_subset / SPARCL",
+      "state": "not_adopted_for_current_tabular_subset"
+    },
+    {
+      "acquisition_readiness": false,
+      "official_source": "R10",
+      "reason": "Redshift-conditioned model outputs do not establish equivalence to measured input photometry.",
+      "route": "FastPhot VAC",
+      "state": "derived_fit_product_not_adopted"
+    }
+  ],
+  "sources": [
+    {
+      "id": "R01",
+      "url": "https://data.desi.lbl.gov/doc/access/",
+      "verified_scope": "Official mirror/service links and access constraints; documentation, not a catalog query."
+    },
+    {
+      "id": "R02",
+      "url": "https://data.desi.lbl.gov/doc/access/database/",
+      "verified_scope": "NERSC network restriction, Data Lab mirror, DR1 iron schema and unique-target photometry join documentation."
+    },
+    {
+      "id": "R03",
+      "url": "https://data.desi.lbl.gov/doc/organization/",
+      "verified_scope": "DR1 iron/v1 catalog identity and preferred primary flags."
+    },
+    {
+      "id": "R04",
+      "url": "https://desidatamodel.readthedocs.io/en/latest/DESI_SPECTRO_REDUX/SPECPROD/zcatalog/v1/zpix-SURVEY-PROGRAM.html",
+      "verified_scope": "Documented FITS model only; actual AWS zall header takes precedence for observed schema."
+    },
+    {
+      "id": "R05",
+      "url": "https://www.legacysurvey.org/dr9/catalogs/",
+      "verified_scope": "Tractor schema, units and composite imaging identity; no live file/row match verified."
+    },
+    {
+      "id": "R06",
+      "url": "https://www.legacysurvey.org/dr9/files/",
+      "verified_scope": "Official DR9 archive paths and file organization."
+    },
+    {
+      "id": "R07",
+      "url": "https://cosmohub.pic.es/faqs",
+      "verified_scope": "Public catalogs require validated email. Catalog schema/population not verified in this session."
+    },
+    {
+      "id": "R08",
+      "url": "https://data.desi.lbl.gov/doc/releases/dr1/vac/lsdr9-photometry/",
+      "verified_scope": "Official Iron v1.1 matched-photometry supplement link."
+    },
+    {
+      "connector": "GitHub fetch_file",
+      "github_blob_sha": "903d6dcf3eaa0eea300ebc666cd74549291ee82e",
+      "id": "R09",
+      "line_range": [
+        180,
+        371
+      ],
+      "url": "https://github.com/moustakas/desi-photometry/blob/main/README.md",
+      "verified_scope": "Supplement format/matching/partition caveats; mutable documentation, no live VAC FITS header or data rows."
+    },
+    {
+      "id": "R10",
+      "url": "https://data.desi.lbl.gov/doc/releases/dr1/vac/fastphot/",
+      "verified_scope": "Derived fit product considered; not adopted as raw matched photometry."
+    }
+  ],
+  "web_metadata_failures": [
+    {
+      "status": "not_accessible_via_web_tool_not_a_verified_server_status",
+      "url": "https://data.desi.lbl.gov/public/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/"
+    },
+    {
+      "status": "not_accessible_via_web_tool_not_a_verified_server_status",
+      "url": "https://desidata.s3.amazonaws.com/?list-type=2&prefix=dr1%2Fvac%2Fdr1%2Flsdr9-photometry%2Firon%2Fv1.1%2Fobserved-targets%2Ftractorphot%2F&max-keys=3"
+    }
+  ]
+}

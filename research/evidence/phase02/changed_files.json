@@ -1,0 +1,236 @@
+{
+  "files": [
+    {
+      "bytes": 662,
+      "change": "new",
+      "path": "configs/pilot_plan.yaml",
+      "sha256": "4db94d369e4fc8d384bce68af9b3e98ede8c993e4e781fe81300dcb310800ee6"
+    },
+    {
+      "bytes": 12256,
+      "change": "new",
+      "path": "docs/phase02.md",
+      "sha256": "644746b24f1d171440056c416dc8a4cc9c0f8fbd58956d95e75a57da03936d2c"
+    },
+    {
+      "bytes": 8355,
+      "change": "new",
+      "path": "research/phase02_protocol.md",
+      "sha256": "d575cb883789a03ed6fdb291f9a63d92c9d7357b7453bea37ac46f6ce7a9a7a0"
+    },
+    {
+      "bytes": 27140,
+      "change": "new",
+      "path": "src/redshiftlab/data/pilot.py",
+      "sha256": "96bb7bd602f45457b1b1a0ae6290dcc147c9b574bdd15b1d4c337dec082a8b8f"
+    },
+    {
+      "bytes": 6966,
+      "change": "new",
+      "path": "src/redshiftlab/data/quality.py",
+      "sha256": "95c34304567ff53f5cae24bd28ae8675b05e3b0b377fc1bd07f1d7e4d5ea0427"
+    },
+    {
+      "bytes": 18578,
+      "change": "new",
+      "path": "src/redshiftlab/pipeline.py",
+      "sha256": "c20aa33b45b28eb1eda18dfa6ac6cec352426018c027ad0630365538be44a783"
+    },
+    {
+      "bytes": 74,
+      "change": "new",
+      "path": "src/redshiftlab/features/__init__.py",
+      "sha256": "dad9d9ad7777e2831a5698daba819c921fd22a1ca5c46c0292e94eeccaf8ac8b"
+    },
+    {
+      "bytes": 2835,
+      "change": "new",
+      "path": "src/redshiftlab/features/physics.py",
+      "sha256": "11ed41ae78f40edb6061a584450db80aa49732f806ce59714124772d510295a5"
+    },
+    {
+      "bytes": 7706,
+      "change": "new",
+      "path": "src/redshiftlab/features/preprocess.py",
+      "sha256": "534675d0bf739495b2bcb97adddd1bddcfbcf9afafd40856276877b6c501801e"
+    },
+    {
+      "bytes": 4691,
+      "change": "new",
+      "path": "tests/science/test_photometry.py",
+      "sha256": "20d48c4c6fe39e6147e3f27e23513975713cb698825563336eb30a045aeab106"
+    },
+    {
+      "bytes": 2872,
+      "change": "new",
+      "path": "tests/unit/test_pilot.py",
+      "sha256": "905066ec0bf2d1e14bfce7531af4578a12d78ef7fd5148327a4ff4967a89653a"
+    },
+    {
+      "bytes": 3761,
+      "change": "new",
+      "path": "tests/unit/test_quality.py",
+      "sha256": "4d3670e9e018a1b230efb1f3eb656038b7a6dc22b28af80d09a447ad4809e62e"
+    },
+    {
+      "bytes": 5990,
+      "change": "new",
+      "path": "tests/integration/test_physics_pipeline.py",
+      "sha256": "0aeec90ef8be968ff93b1b7d2153a6752db62151abd6ec4f339884776d323e36"
+    },
+    {
+      "bytes": 3752,
+      "change": "modified",
+      "path": "AGENTS.md",
+      "sha256": "71e3117372ce0f55aafd8aee681078d35c2a830cf7d77424f298a3fe62a3ce5c"
+    },
+    {
+      "bytes": 5081,
+      "change": "modified",
+      "path": "README.md",
+      "sha256": "8dc835f4cb4f4f8c48f29bc8f5dfea594e8cd17dddfccb15437929acaf752253"
+    },
+    {
+      "bytes": 669,
+      "change": "modified",
+      "path": "configs/pilot.yaml",
+      "sha256": "6e36a5d55a286549f670f864cce01e66c6526b7c6084f78a5608d578f0e9465b"
+    },
+    {
+      "bytes": 9402,
+      "change": "modified",
+      "path": "docs/architecture.md",
+      "sha256": "c4b31def682d832f183f24ba87879a99aac0abf68024e2f266677892c4b6f3b4"
+    },
+    {
+      "bytes": 12494,
+      "change": "modified",
+      "path": "research/phase_tracker.md",
+      "sha256": "d9ba8176cc877f0c2938f3f0f6a7a130f538ab556b56ea455c5b9e7aa7ccca79"
+    },
+    {
+      "bytes": 17555,
+      "change": "modified",
+      "path": "research/decisions.md",
+      "sha256": "0274ab691aa901a68ee48466e119c965ddbdaefe321eaa81ad296714140533b2"
+    },
+    {
+      "bytes": 9163,
+      "change": "modified",
+      "path": "research/limitations.md",
+      "sha256": "73bd54e43341061ccd3e57afb37a20049c71f73acea464f19befdd64f562413f"
+    },
+    {
+      "bytes": 11966,
+      "change": "modified",
+      "path": "research/source_register.md",
+      "sha256": "ac1e921d70c4e68a6e43172bc678a0d7b1adc7562602e6b9f81339978cf7c7cb"
+    },
+    {
+      "bytes": 5793,
+      "change": "modified",
+      "path": "research/ai_log.md",
+      "sha256": "1a8b5ee3941db9f2758f128b0383c77eb8f55dfd880aa19e75890eb65bb9a906"
+    },
+    {
+      "bytes": 13204,
+      "change": "modified",
+      "path": "src/redshiftlab/cli.py",
+      "sha256": "267067650cdac702449b7397c5696ae03785de4636e2610f4aa7ddf3835a3795"
+    },
+    {
+      "bytes": 16362,
+      "change": "modified",
+      "path": "src/redshiftlab/data/probe.py",
+      "sha256": "d08e6f49c901bde3419cd9ceeccdcdd21df924e20acec15f7acfd53473935e31"
+    },
+    {
+      "bytes": 409,
+      "change": "modified",
+      "path": "tests/science/README.md",
+      "sha256": "41ee1af886d89b718cb5f4e1bf5eab8d6255937580629c8574fc03a823e232b6"
+    },
+    {
+      "bytes": 28496,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/acquisition.json",
+      "sha256": "7f0e41a01dca40d5b0f84abea532b935b08d84b97294f70bc1049d0f5674c941"
+    },
+    {
+      "bytes": 6234,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/audit.json",
+      "sha256": "dad0722773bf762adb0ea2f58e79563d4dbc8a195c67d83b812ed63b5ee1640f"
+    },
+    {
+      "bytes": 2042,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/checks.json",
+      "sha256": "6d4d1dfe9eed19df36d48f59e1c08f427929e5e2a92705f31ffe5945e83a684d"
+    },
+    {
+      "bytes": 1709,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/development_exposure.json",
+      "sha256": "246da75af3ad28250126045269eb9c12aa37e49dda93bf19831ac9b4181c80c7"
+    },
+    {
+      "bytes": 1248,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/identity_audit.json",
+      "sha256": "749c8512225332772171c0514feb40b916503f56fa5c05b34f4c2c1167aa1494"
+    },
+    {
+      "bytes": 256,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/integrity.json",
+      "sha256": "7fe849feb0b2e87540e983a02ea48a3d76955e1fb775356a9b35b7f72836b8cf"
+    },
+    {
+      "bytes": 757,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/prepare_benchmark.json",
+      "sha256": "9dce097b095fec7dbdc36c79be1928076f3bcc8dbb5845824201389f89aa213e"
+    },
+    {
+      "bytes": 4403,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/real_smoke.json",
+      "sha256": "09c21167f4e3847ca2e78fb3b606cd0a844046864ac4d6793035a3f8badad0c5"
+    },
+    {
+      "bytes": 766,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/resources.json",
+      "sha256": "528739bb59e7fde115554b12e3a83cc25f88c470cc7e8099f91ad3f1a4abdb16"
+    },
+    {
+      "bytes": 1215,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/resources_final.json",
+      "sha256": "454c9537d3b836ea1013c8aa40edb0a9b13452003bf1d92614ea617eb2e07dca"
+    },
+    {
+      "bytes": 829,
+      "change": "new_evidence",
+      "path": "research/evidence/phase02/targetmask_source.json",
+      "sha256": "b3b7633e016c042e81678b6ae48dc0b2437df9b2e1e88087a46094cae11641e5"
+    }
+  ],
+  "inventory_excludes_own_hash_and_later_documentation_check": true,
+  "local_ignored_outputs": [
+    "data/raw/phase02-*",
+    "data/processed/phase02-physics-v1",
+    "artifacts/phase02"
+  ],
+  "outside_project": "Only temporary task scripts/logs in permitted temporary directories; no unrelated workspace project edited.",
+  "phase": "02",
+  "scope": "Explicitly authorized pilot and physics; stopped at pending gate",
+  "unchanged_governing_files": [
+    "RedshiftLab_Master_Project_Plan.md",
+    "research/protocol.md",
+    "research/literature_matrix.md",
+    "pyproject.toml",
+    "uv.lock"
+  ]
+}

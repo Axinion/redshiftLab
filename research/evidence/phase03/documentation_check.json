@@ -1,0 +1,19 @@
+{
+  "changed_original_files": [],
+  "dependency_lock_unchanged": true,
+  "gate_status": "blocked: zero validated unexposed rows; real role/sample/test manifests unavailable",
+  "master_equal_to_original": true,
+  "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+  "missing_links": [],
+  "no_phase04_models": true,
+  "no_real_test_manifest_created": true,
+  "offline_checks_passed": true,
+  "original_files_checked": 459,
+  "relative_links_checked": 108,
+  "wheel_matches_final_source": {
+    "redshiftlab/cli.py": true,
+    "redshiftlab/data/frame.py": true,
+    "redshiftlab/splits/bundle.py": true,
+    "redshiftlab/splits/design.py": true
+  }
+}

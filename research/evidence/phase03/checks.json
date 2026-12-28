@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "check",
+        "src",
+        "tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.05943541700253263,
+      "output": "All checks passed!\n",
+      "cumulative_peak_child_rss_bytes": 17022976
+    },
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "format",
+        "--check",
+        "src",
+        "tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.014290250022895634,
+      "output": "36 files already formatted\n",
+      "cumulative_peak_child_rss_bytes": 17252352
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "--junitxml=artifacts/phase03/pytest.xml"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 17.3277922909474,
+      "output": "........................................................................ [ 69%]\n................................                                         [100%]\n104 passed in 16.94s\n",
+      "cumulative_peak_child_rss_bytes": 292093952
+    },
+    {
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--offline"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.15662050002720207,
+      "output": "Resolved 32 packages in 14ms\nChecked 31 packages in 6ms\n",
+      "cumulative_peak_child_rss_bytes": 292093952
+    },
+    {
+      "command": [
+        "uv",
+        "build",
+        "--offline",
+        "--out-dir",
+        "artifacts/phase03/dist"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.713404415990226,
+      "output": "Building source distribution...\nBuilding wheel from source distribution...\nSuccessfully built artifacts/phase03/dist/redshiftlab-0.1.0.tar.gz\nSuccessfully built artifacts/phase03/dist/redshiftlab-0.1.0-py3-none-any.whl\n",
+      "cumulative_peak_child_rss_bytes": 292093952
+    }
+  ],
+  "all_passed": true,
+  "measurement_note": "Darwin cumulative maximum child ru_maxrss in bytes, not per-command isolated RSS. Synthetic tests only."
+}

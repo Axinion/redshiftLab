@@ -1,0 +1,16 @@
+{
+  "archive_note": "Pre-fix wheel preserved here; original build path was reused only after retaining that artifact. Physical formulas/quality policy unchanged.",
+  "elapsed_seconds": 0.5465492089861073,
+  "original_processed_snapshot_reproduction": {
+    "kind": "physics_pilot",
+    "reference_rows": 1353,
+    "row_count": 2750,
+    "scope": "Offline raw/query/join/physics/QA/feature reproduction",
+    "status": "verified"
+  },
+  "scope": "Offline original-snapshot regression and package inventory; no new data or model",
+  "wheel": "artifacts/phase02_campaign02/dist/redshiftlab-0.1.0-py3-none-any.whl",
+  "wheel_archived_path": "artifacts/phase02_campaign02/dist-before-mapping-fix/redshiftlab-0.1.0-py3-none-any.whl",
+  "wheel_contains_campaign_module": true,
+  "wheel_sha256": "b571e1161db24aa4244be0fc010bf5074580d1ef7a34df90988f5505761bd906"
+}

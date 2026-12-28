@@ -1,0 +1,137 @@
+{
+  "ambiguous_rows_quarantined": 186,
+  "baseline_rows": 83835,
+  "duplicate_brick_key_groups": 92,
+  "duplicate_ls_id_groups": 92,
+  "duplicate_policy": "All ambiguous imaging keys quarantined; no arbitrary first match",
+  "inclusion_probabilities": "unknown; no survey prevalence or representativeness claim",
+  "matched_rows": 96145,
+  "membership_counts": {
+    "bgs": 49877,
+    "bgs_lrg_overlap": 3909,
+    "elg": 20366,
+    "elg_only_quality_unavailable": 20347,
+    "lrg": 16795,
+    "lrg_elg_overlap": 11,
+    "neither_bgs_nor_lrg": 37237
+  },
+  "negative_flux_policy": "Retained when measurement valid; no positive-flux row cut",
+  "objtype_limitation": "Exact OBJTYPE=TGT applied in official source before unchanged cap; historical pilot proxy remains separately preserved",
+  "overlapping_rejection_counts": {
+    "ambiguous_imaging_identity": 186,
+    "bad_source_flags": 8478,
+    "invalid_coordinates": 3855,
+    "invalid_imaging_identity": 3855,
+    "invalid_optical_measurement": 3860,
+    "missing_optical_observations": 3859,
+    "outside_redshift_support": 3276,
+    "permissive_mask_rejected": 6129,
+    "unknown_dr9_release": 3855,
+    "unmatched_photometry": 3855
+  },
+  "permissive_mask_bits": [
+    1,
+    10,
+    12,
+    13
+  ],
+  "photometric_system_counts": {
+    "N": 25566,
+    "S": 70579,
+    "unknown": 3855
+  },
+  "program_counts": {
+    "bright": 51639,
+    "dark": 48361
+  },
+  "quality_scope": "Predeclared fresh-frame row-quality counts before metadata/spatial exclusions; no outcome EDA",
+  "quality_sensitivity_baseline_counts": {
+    "deltachi2_gt15": 82928,
+    "deltachi2_gt40": 80037,
+    "deltachi2_gt9": 83835,
+    "published_class_specific": 59951
+  },
+  "raw_rows": 100000,
+  "reference_rows": 59951,
+  "reference_rows_after_metadata_spatial_exclusions": 59951,
+  "selection_flow": [
+    {
+      "remaining": 100000,
+      "removed_at_step": 0,
+      "step": "raw_source_rows"
+    },
+    {
+      "remaining": 96145,
+      "removed_at_step": 3855,
+      "step": "unmatched_photometry"
+    },
+    {
+      "remaining": 96145,
+      "removed_at_step": 0,
+      "step": "invalid_imaging_identity"
+    },
+    {
+      "remaining": 95959,
+      "removed_at_step": 186,
+      "step": "ambiguous_imaging_identity"
+    },
+    {
+      "remaining": 95959,
+      "removed_at_step": 0,
+      "step": "unknown_dr9_release"
+    },
+    {
+      "remaining": 95959,
+      "removed_at_step": 0,
+      "step": "invalid_coordinates"
+    },
+    {
+      "remaining": 88040,
+      "removed_at_step": 7919,
+      "step": "bad_source_flags"
+    },
+    {
+      "remaining": 85884,
+      "removed_at_step": 2156,
+      "step": "outside_redshift_support"
+    },
+    {
+      "remaining": 85881,
+      "removed_at_step": 3,
+      "step": "missing_optical_observations"
+    },
+    {
+      "remaining": 85879,
+      "removed_at_step": 2,
+      "step": "invalid_optical_measurement"
+    },
+    {
+      "remaining": 83835,
+      "removed_at_step": 2044,
+      "step": "permissive_mask_rejected"
+    },
+    {
+      "remaining": 59951,
+      "removed_at_step": 23884,
+      "step": "published_bgs_lrg_quality"
+    }
+  ],
+  "strict_mask_bits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+  ],
+  "strict_mask_reference_rows_after_metadata_spatial_exclusions": 57255,
+  "strict_reference_rows": 57255,
+  "unique_targets": 100000,
+  "unmatched_rows": 3855
+}

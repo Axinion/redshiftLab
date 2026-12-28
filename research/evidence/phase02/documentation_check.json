@@ -1,0 +1,11 @@
+{
+  "all_documentation_checks_passed": true,
+  "changed_file_inventory_entries": 36,
+  "changed_source_config_document_files": 25,
+  "gate_status": "pending_planned_extraction_incomplete_and_researcher_review",
+  "master_equal_to_supplied_original": true,
+  "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+  "missing_links": [],
+  "phase02_wheel_contains_all_new_modules": true,
+  "relative_links_checked": 63
+}

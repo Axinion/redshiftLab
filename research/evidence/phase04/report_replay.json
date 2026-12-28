@@ -1,0 +1,5 @@
+{
+  "aggregate_csv_json_png_byte_identical": true,
+  "input_scope": "Saved validation artifacts only; no label loader",
+  "status": "passed"
+}

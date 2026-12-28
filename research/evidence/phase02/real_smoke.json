@@ -1,0 +1,169 @@
+{
+  "audit": {
+    "ambiguous_rows_quarantined": 3,
+    "baseline_rows": 235,
+    "duplicate_brick_key_groups": 1,
+    "duplicate_ls_id_groups": 1,
+    "duplicate_policy": "All ambiguous imaging keys quarantined; no arbitrary first match",
+    "inclusion_probabilities": "unknown; no survey prevalence or representativeness claim",
+    "matched_rows": 250,
+    "membership_counts": {
+      "bgs": 239,
+      "bgs_lrg_overlap": 13,
+      "elg": 0,
+      "elg_only_quality_unavailable": 0,
+      "lrg": 13,
+      "lrg_elg_overlap": 0,
+      "neither_bgs_nor_lrg": 11
+    },
+    "negative_flux_policy": "Retained when measurement valid; no positive-flux row cut",
+    "objtype_limitation": "OBJTYPE absent in Data Lab zpix; GALAXY/primary/quality proxy only",
+    "overlapping_rejection_counts": {
+      "ambiguous_imaging_identity": 3,
+      "bad_source_flags": 3,
+      "invalid_coordinates": 0,
+      "invalid_imaging_identity": 3,
+      "invalid_optical_measurement": 3,
+      "missing_optical_observations": 3,
+      "outside_redshift_support": 6,
+      "permissive_mask_rejected": 4,
+      "unknown_dr9_release": 3,
+      "unmatched_photometry": 0
+    },
+    "permissive_mask_bits": [
+      1,
+      10,
+      12,
+      13
+    ],
+    "photometric_system_counts": {
+      "S": 247,
+      "unknown": 3
+    },
+    "program_counts": {
+      "bright": 250
+    },
+    "quality_scope": "Pilot DR1 BGS bright/faint or LRG reference; ELG-only QA unavailable",
+    "quality_sensitivity_baseline_counts": {
+      "deltachi2_gt15": 235,
+      "deltachi2_gt40": 233,
+      "deltachi2_gt9": 235,
+      "published_class_specific": 233
+    },
+    "raw_rows": 250,
+    "reference_rows": 233,
+    "selection_flow": [
+      {
+        "remaining": 250,
+        "removed_at_step": 0,
+        "step": "raw_source_rows"
+      },
+      {
+        "remaining": 250,
+        "removed_at_step": 0,
+        "step": "unmatched_photometry"
+      },
+      {
+        "remaining": 247,
+        "removed_at_step": 3,
+        "step": "invalid_imaging_identity"
+      },
+      {
+        "remaining": 247,
+        "removed_at_step": 0,
+        "step": "ambiguous_imaging_identity"
+      },
+      {
+        "remaining": 247,
+        "removed_at_step": 0,
+        "step": "unknown_dr9_release"
+      },
+      {
+        "remaining": 247,
+        "removed_at_step": 0,
+        "step": "invalid_coordinates"
+      },
+      {
+        "remaining": 244,
+        "removed_at_step": 3,
+        "step": "bad_source_flags"
+      },
+      {
+        "remaining": 239,
+        "removed_at_step": 5,
+        "step": "outside_redshift_support"
+      },
+      {
+        "remaining": 239,
+        "removed_at_step": 0,
+        "step": "missing_optical_observations"
+      },
+      {
+        "remaining": 239,
+        "removed_at_step": 0,
+        "step": "invalid_optical_measurement"
+      },
+      {
+        "remaining": 235,
+        "removed_at_step": 4,
+        "step": "permissive_mask_rejected"
+      },
+      {
+        "remaining": 233,
+        "removed_at_step": 2,
+        "step": "published_bgs_lrg_quality"
+      }
+    ],
+    "strict_mask_bits": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      10,
+      11,
+      12,
+      13
+    ],
+    "strict_reference_rows": 225,
+    "unique_targets": 250,
+    "unmatched_rows": 0
+  },
+  "elapsed_seconds": 0.01289858401287347,
+  "feature_shapes": {
+    "F0": [
+      233,
+      9
+    ],
+    "F1": [
+      233,
+      15
+    ],
+    "F2": [
+      233,
+      28
+    ]
+  },
+  "kind": "real_development_physics_smoke",
+  "raw_rows": 250,
+  "reference_rows": 233,
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 89620480,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "e52b43dc1624e6900bd75bdccf34222a7021cd8ee869b8905a61ebd1c5fbb000"
+  },
+  "scope": "250-row physics/QA check before full-pilot processing; no model",
+  "source_bundle": "phase02-pilot-v1-b002",
+  "source_manifest_sha256": "91072eec55d433b63a877eb95d898ddc7d30ca6752e6aa77c435a73dcc8e785c"
+}

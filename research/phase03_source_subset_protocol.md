@@ -1,0 +1,17 @@
+# Historical Phase03 source-subset design
+
+Current status: this historical proposal is superseded by the [completed native campaign and core acceptance evidence](../docs/phase03_fits05.md). Preserve it as the design/failure history; it does not authorize further acquisition.
+
+At the original writing this was a proposed next check, not an executed source acquisition. The [supplement campaign](../docs/phase03_supplement04.md) verified live photometry and five exposed-object joins. Its source navigation refinement was not executed, and its original deadline has elapsed. Preserve all existing starts, outcomes and exclusions; no new budget follows from this document.
+
+The DESI v1 implementation at [desispec 0.60.2](https://github.com/desihub/desispec/blob/0.60.2/py/desispec/zcatalog.py) explicitly sorts the combined HEALPix catalog by SURVEY, PROGRAM, HEALPIX and TARGETID. The consulted file has Git blob SHA eff632db0da4fe5d3bc4b80a8ecf9f0bde149c36. This differs from newer code; it is an implementation-level basis for a candidate index, not a completed check of the actual remote table order.
+
+The existing [metadata refinement](../configs/phase03_supplement04_navigation.json) describes a 25-byte source navigation tuple: exact int64 TARGETID, seven-byte SURVEY, six-byte PROGRAM and int32 HEALPIX. These columns occupy the beginning of each record in the previously verified v1 source schema. They contain no redshift, quality outcome or photometry. A later bounded campaign should:
+
+1. Revalidate the pinned source object identity and header layout before any lookup. Bind ranges to the source ETag, total size and verified schema; compare actual bytes and preserve each request. A successful HEAD alone is insufficient.
+2. Check live metadata ordering, then locate the five already-exposed pilot keys using the composite order. Validate neighboring keys and the exact expected identity, survey, program and NSIDE64 cell. Stop on contradictions or unsupported semantics.
+3. Locate an already-exposed NSIDE8/program interval with lower-bound keys (main, program, 64*pixel8, minimum int64) and (main, program, 64*(pixel8+1), minimum int64). Verify both boundaries using metadata only. A raw interval count is not an eligible-reference count.
+4. Design and profile bounded source extraction before any fresh frame. The physical order is by HEALPIX before TARGETID. The frozen sampling policy orders TARGETID across the whole coarse cell after Main/GALAXY/primary source predicates, and takes at most 1,000 source rows before the photometry LEFT JOIN. Taking the first 1,000 physical records would change the sample. Preserve bad-quality raw source records for the later fixed QA and role-allocation protocol.
+5. Integrate the supplement lookup with explicit unmatched/duplicate handling and full provenance. The five-object check does not establish global uniqueness, secondary-match equivalence, other shard ordering or full-population completeness. Re-audit the actual acquired frame and every pilot exclusion.
+
+Single-object range lookup is verified for the supplement. Its scaling to 100,000 rows, range batching, full-source filtering, total transferred bytes, runtime and memory remain unmeasured. The original acquisition caps cannot be assumed feasible for FITS extraction. Do not silently increase them, reconstruct primary flags, change the source population or claim a completed real split/selection benchmark. No Phase 04 work is authorized.

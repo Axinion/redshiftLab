@@ -1,0 +1,89 @@
+"""Offline source-metadata replay; no network, source outcomes or photometry reads."""
+import json
+from pathlib import Path
+from datetime import datetime,timedelta
+import numpy as np
+from redshiftlab.provenance import digest,verify_bundle
+r=Path.cwd();ev=r/'research/evidence/phase03_supplement04_resume'
+plan=json.loads((r/'configs/phase03_supplement04_resume.json').read_text())
+start=verify_bundle(r/'data/raw/phase03-supplement04-resume-start')
+parent=r/'data/raw'/plan['parent_outcome'];verify_bundle(parent)
+assert digest((parent/'manifest.json').read_bytes())==plan['parent_manifest_sha256']
+paths=sorted((r/'data/raw').glob('phase03-supp04b-http-[0-9][0-9][0-9]'))
+ms=[verify_bundle(p) for p in paths]
+assert len(ms)<=plan['max_additional_http_attempts']
+deadline=datetime.fromisoformat(start['created_utc'])+timedelta(seconds=plan['max_wall_seconds'])
+assert all(datetime.fromisoformat(m['retrieved_utc'])<deadline for m in ms)
+for p,m in zip(paths,ms):
+    d=r/'data/raw'/(p.name+'-start');verify_bundle(d)
+    assert digest((d/'manifest.json').read_bytes())==m['reservation_manifest_sha256']
+    assert (d/'request.json').read_bytes()==(p/'request.json').read_bytes()
+assert not any(m['category']=='pilot_row' for m in ms)
+valid=[(p,m) for p,m in zip(paths,ms) if m['valid_transport']]
+failed=[(p,m) for p,m in zip(paths,ms) if not m['valid_transport']]
+assert len(failed)==1 and failed[0][1]['curl_exit_code']==6 and failed[0][1]['response_body_bytes']==0
+assert all(m['http_status']=='206' and m['curl_exit_code']==0 for p,m in valid)
+assert len({m['etag'] for p,m in valid})==1
+binding=json.loads((ev/'source_header_binding.json').read_text())
+assert all(m['etag']==binding['etag'] and m['total_object_bytes']==binding['object_bytes'] for p,m in valid)
+oldprimary=(r/'artifacts/phase03_routes03/zall_primary.hdr').read_bytes()
+oldtable=(r/'artifacts/phase03_routes03/zall_zcatalog.hdr').read_bytes()
+assert digest(oldprimary+oldtable)==binding['prior_header_sha256']
+for p,m in valid:
+    if m['category']=='header':
+        assert m['lo'] in {0,2880}
+        assert (p/'response.bin').read_bytes()==(oldprimary if m['lo']==0 else oldtable[:2880])
+nav={}
+dtype=np.dtype([('target','>i8'),('survey','S7'),('program','S6'),('pixel','>i4')])
+assert dtype.itemsize==25
+for p,m in valid:
+    if m['category']!='partition_identity':continue
+    assert m['response_body_bytes']==25 and m['identity_values']==4
+    off=m['lo']-binding['data_start']
+    assert off%binding['row_bytes']==0
+    row=np.frombuffer((p/'response.bin').read_bytes(),dtype=dtype,count=1)[0]
+    key=(bytes(row['survey']).decode('ascii').rstrip('\x00 '),bytes(row['program']).decode('ascii').rstrip('\x00 '),int(row['pixel']),int(row['target']))
+    nav[off//binding['row_bytes']]=key
+ordered=sorted(nav.items());assert all(a[1]<=b[1] for a,b in zip(ordered,ordered[1:]))
+report=json.loads((ev/'source_path.json').read_text())
+assert report['status']=='verified_live_source_metadata_index_for_exposed_probe'
+assert len(report['objects'])==5 and report['source_outcomes_read']==report['fresh_rows']==0
+assert len(nav)==report['distinct_source_metadata_rows']==87
+for ref in report['navigation']:
+    p=r/'data/raw'/ref['bundle'];verify_bundle(p)
+    assert digest((p/'manifest.json').read_bytes())==ref['manifest_sha256']
+    assert nav[ref['row_index']]==tuple(ref['key'])
+
+def lower(key):
+    lo=0;hi=binding['row_count_metadata']
+    while lo<hi:
+        mid=(lo+hi)//2
+        assert mid in nav,'Cached metadata must cover every replay branch'
+        if nav[mid]<key:lo=mid+1
+        else:hi=mid
+    return lo
+
+probe=json.loads((r/'configs/phase03_supplement04.json').read_text())['probe_objects']
+for obj,frozen in zip(report['objects'],probe):
+    key=tuple(obj['source_key']);idx=obj['source_row_index']
+    assert key[3]==frozen['target_id']==obj['target_id'] and lower(key)==idx
+    assert nav[idx]==key and nav[idx-1]<key<nav[idx+1]
+d=report['development_partition'];a=(d['survey'],d['program'],64*d['nside8'],-2**63);b=(d['survey'],d['program'],64*(d['nside8']+1),-2**63)
+assert lower(a)==d['row_start'] and lower(b)==d['row_stop_exclusive']
+assert nav[d['row_start']-1]<a<=nav[d['row_start']]
+assert nav[d['row_stop_exclusive']-1]<b<=nav[d['row_stop_exclusive']]
+assert d['raw_metadata_interval_rows']==13542 and d['is_scientific_reference_count'] is False
+for name in ['phase03-supp04b-local-failure01','phase03-supp04b-local-failure02']:
+    verify_bundle(r/'data/raw'/name)
+before=json.loads((ev/'preservation_before.json').read_text())
+assert all((r/k).is_file() and digest((r/k).read_bytes())==v for k,v in before['files'].items())
+old=[verify_bundle(p) for p in sorted((r/'data/raw').glob('phase03-supp04-http-[0-9][0-9][0-9]'))]
+allm=old+ms
+assert len(allm)<=256
+assert sum(m['category'] in {'identity','partition_identity'} for m in allm)<=160
+assert sum(m.get('identity_values',0) for m in allm)<=2048
+assert sum(m['response_body_bytes'] for m in allm)<=16777216
+assert sum(m['category']=='pilot_row' for m in allm)==5
+assert not (r/'data/raw/phase03-frame-v2').exists()
+assert not (r/'data/benchmarks/phase03-benchmark-v1').exists()
+print(json.dumps({'status':'verified_source_identity_and_partition_metadata_replay','followup_http_attempts':len(ms),'successful_followup_requests':len(valid),'failed_followup_requests':len(failed),'source_metadata_rows':len(nav),'known_pilot_keys_matched':5,'followup_response_bytes':sum(m['response_body_bytes'] for m in ms),'cumulative_http_attempts':len(allm),'cumulative_navigation_requests':sum(m['category'] in {'identity','partition_identity'} for m in allm),'cumulative_navigation_values_budgeted':sum(m.get('identity_values',0) for m in allm),'cumulative_response_bytes':sum(m['response_body_bytes'] for m in allm),'historical_files_preserved':len(before['files']),'source_outcomes_read':0,'new_full_rows':0,'fresh_rows':0,'actual_role_counts':None,'final_test_manifest':None},indent=2))

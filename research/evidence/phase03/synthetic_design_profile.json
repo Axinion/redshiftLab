@@ -1,0 +1,31 @@
+{
+  "astronomical_rows": 0,
+  "elapsed_seconds": 0.33827616600319743,
+  "groups": 100,
+  "kind": "synthetic_design_resource_profile",
+  "redshift_labels_generated": false,
+  "role_counts": {
+    "adaptation": 5000,
+    "calibration": 10000,
+    "test": 15000,
+    "train": 55000,
+    "validation": 15000
+  },
+  "row_count": 100000,
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 75169792,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "580f77cc0c818d21ae6c109f01dddad51b6a89cd33b2f82498bf8ca727a7e233"
+  },
+  "scope": "Synthetic IDs and magnitudes only; design allocator/acceptance/controls. Excludes real-data parsing, QA, private-label output and full benchmark I/O. Not a scientific or model result.",
+  "selection_runs": 18,
+  "synthetic": true
+}

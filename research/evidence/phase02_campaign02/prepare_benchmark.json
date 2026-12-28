@@ -1,0 +1,17 @@
+{
+  "command": [
+    ".venv/bin/redshiftlab",
+    "prepare",
+    "--input",
+    "data/raw/phase02-pilot-v2",
+    "--run-id",
+    "phase02-physics-v2",
+    "--execute"
+  ],
+  "exit_code": 0,
+  "elapsed_seconds": 2.3841839999658987,
+  "peak_child_rss_bytes": 226000896,
+  "measurement": "Fresh runner; Darwin child ru_maxrss in bytes. Includes imports, Parquet and EDA; warmed font cache.",
+  "stdout": "{\n  \"bundle\": \"/Users/mihirpandya/Documents/ChatGPT/Projects/RedshiftLab/data/processed/phase02-physics-v2\",\n  \"raw_pilot_status\": \"success\",\n  \"raw_rows\": 10000,\n  \"reference_rows\": 5327,\n  \"scope\": \"Pilot development only; no core transform or model\",\n  \"status\": \"success\"\n}\n",
+  "stderr": ""
+}

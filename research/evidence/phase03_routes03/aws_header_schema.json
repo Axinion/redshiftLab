@@ -1,0 +1,765 @@
+{
+  "catalog_version": "v1",
+  "column_count": 136,
+  "columns": {
+    "bgs_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "brick_objid": {
+      "fits_format": "J",
+      "unit": null
+    },
+    "brickid": {
+      "fits_format": "J",
+      "unit": null
+    },
+    "brickname": {
+      "fits_format": "8A",
+      "unit": null
+    },
+    "chi2": {
+      "fits_format": "D",
+      "unit": null
+    },
+    "cmx_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "coadd_exptime": {
+      "fits_format": "E",
+      "unit": "s"
+    },
+    "coadd_fiberstatus": {
+      "fits_format": "J",
+      "unit": null
+    },
+    "coadd_numexp": {
+      "fits_format": "I",
+      "unit": null
+    },
+    "coadd_numnight": {
+      "fits_format": "I",
+      "unit": null
+    },
+    "coadd_numtile": {
+      "fits_format": "I",
+      "unit": null
+    },
+    "coeff": {
+      "fits_format": "10D",
+      "unit": null
+    },
+    "deltachi2": {
+      "fits_format": "D",
+      "unit": null
+    },
+    "desi_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "desiname": {
+      "fits_format": "22A",
+      "unit": null
+    },
+    "ebv": {
+      "fits_format": "E",
+      "unit": "mag"
+    },
+    "fa_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "fa_type": {
+      "fits_format": "B",
+      "unit": null
+    },
+    "fiberflux_g": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "fiberflux_r": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "fiberflux_z": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "fibertotflux_g": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "fibertotflux_r": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "fibertotflux_z": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "flux_g": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "flux_ivar_g": {
+      "fits_format": "E",
+      "unit": "nanomaggy^-2"
+    },
+    "flux_ivar_r": {
+      "fits_format": "E",
+      "unit": "nanomaggy^-2"
+    },
+    "flux_ivar_w1": {
+      "fits_format": "E",
+      "unit": "nanomaggy^-2"
+    },
+    "flux_ivar_w2": {
+      "fits_format": "E",
+      "unit": "nanomaggy^-2"
+    },
+    "flux_ivar_z": {
+      "fits_format": "E",
+      "unit": "nanomaggy^-2"
+    },
+    "flux_r": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "flux_w1": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "flux_w2": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "flux_z": {
+      "fits_format": "E",
+      "unit": "nanomaggy"
+    },
+    "gaia_phot_bp_mean_mag": {
+      "fits_format": "E",
+      "unit": "mag"
+    },
+    "gaia_phot_g_mean_mag": {
+      "fits_format": "E",
+      "unit": "mag"
+    },
+    "gaia_phot_rp_mean_mag": {
+      "fits_format": "E",
+      "unit": "mag"
+    },
+    "healpix": {
+      "fits_format": "J",
+      "unit": null
+    },
+    "main_nspec": {
+      "fits_format": "I",
+      "unit": null
+    },
+    "main_primary": {
+      "fits_format": "L",
+      "unit": null
+    },
+    "maskbits": {
+      "fits_format": "I",
+      "unit": null
+    },
+    "max_mjd": {
+      "fits_format": "D",
+      "unit": null
+    },
+    "mean_delta_x": {
+      "fits_format": "E",
+      "unit": "mm"
+    },
+    "mean_delta_y": {
+      "fits_format": "E",
+      "unit": "mm"
+    },
+    "mean_fiber_dec": {
+      "fits_format": "D",
+      "unit": "deg"
+    },
+    "mean_fiber_ra": {
+      "fits_format": "D",
+      "unit": "deg"
+    },
+    "mean_mjd": {
+      "fits_format": "D",
+      "unit": null
+    },
+    "mean_psf_to_fiber_specflux": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "min_mjd": {
+      "fits_format": "D",
+      "unit": null
+    },
+    "morphtype": {
+      "fits_format": "4A",
+      "unit": null
+    },
+    "mws_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "ncoeff": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "npixels": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "numobs_init": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "objtype": {
+      "fits_format": "3A",
+      "unit": null
+    },
+    "obsconditions": {
+      "fits_format": "J",
+      "unit": null
+    },
+    "parallax": {
+      "fits_format": "E",
+      "unit": "mas"
+    },
+    "photsys": {
+      "fits_format": "1A",
+      "unit": null
+    },
+    "plate_dec": {
+      "fits_format": "D",
+      "unit": "deg"
+    },
+    "plate_ra": {
+      "fits_format": "D",
+      "unit": "deg"
+    },
+    "pmdec": {
+      "fits_format": "E",
+      "unit": "mas yr-1"
+    },
+    "pmra": {
+      "fits_format": "E",
+      "unit": "mas yr-1"
+    },
+    "priority_init": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "program": {
+      "fits_format": "6A",
+      "unit": null
+    },
+    "ref_cat": {
+      "fits_format": "2A",
+      "unit": null
+    },
+    "ref_epoch": {
+      "fits_format": "E",
+      "unit": "yr"
+    },
+    "ref_id": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "release": {
+      "fits_format": "I",
+      "unit": null
+    },
+    "rms_delta_x": {
+      "fits_format": "E",
+      "unit": "mm"
+    },
+    "rms_delta_y": {
+      "fits_format": "E",
+      "unit": "mm"
+    },
+    "scnd_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sersic": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "shape_e1": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "shape_e2": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "shape_r": {
+      "fits_format": "E",
+      "unit": "arcsec"
+    },
+    "spectype": {
+      "fits_format": "6A",
+      "unit": null
+    },
+    "spgrpval": {
+      "fits_format": "J",
+      "unit": null
+    },
+    "std_fiber_dec": {
+      "fits_format": "E",
+      "unit": "arcsec"
+    },
+    "std_fiber_ra": {
+      "fits_format": "E",
+      "unit": "arcsec"
+    },
+    "subpriority": {
+      "fits_format": "D",
+      "unit": null
+    },
+    "subtype": {
+      "fits_format": "20A",
+      "unit": null
+    },
+    "survey": {
+      "fits_format": "7A",
+      "unit": null
+    },
+    "sv1_bgs_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv1_desi_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv1_mws_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv1_scnd_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv2_bgs_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv2_desi_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv2_mws_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv2_scnd_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv3_bgs_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv3_desi_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv3_mws_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv3_scnd_target": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "sv_nspec": {
+      "fits_format": "I",
+      "unit": null
+    },
+    "sv_primary": {
+      "fits_format": "L",
+      "unit": null
+    },
+    "target_dec": {
+      "fits_format": "D",
+      "unit": "deg"
+    },
+    "target_ra": {
+      "fits_format": "D",
+      "unit": "deg"
+    },
+    "targetid": {
+      "fits_format": "K",
+      "unit": null
+    },
+    "tsnr2_bgs": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_bgs_b": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_bgs_r": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_bgs_z": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_elg": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_elg_b": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_elg_r": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_elg_z": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbbackup": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbbackup_b": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbbackup_r": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbbackup_z": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbbright": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbbright_b": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbbright_r": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbbright_z": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbdark": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbdark_b": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbdark_r": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_gpbdark_z": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_lrg": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_lrg_b": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_lrg_r": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_lrg_z": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_lya": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_lya_b": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_lya_r": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_lya_z": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_qso": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_qso_b": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_qso_r": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "tsnr2_qso_z": {
+      "fits_format": "E",
+      "unit": null
+    },
+    "z": {
+      "fits_format": "D",
+      "unit": null
+    },
+    "zcat_nspec": {
+      "fits_format": "I",
+      "unit": null
+    },
+    "zcat_primary": {
+      "fits_format": "L",
+      "unit": null
+    },
+    "zerr": {
+      "fits_format": "D",
+      "unit": null
+    },
+    "zwarn": {
+      "fits_format": "K",
+      "unit": null
+    }
+  },
+  "created_utc": "2026-12-26T16:37:34.700004+00:00",
+  "data_rows_requested": 0,
+  "data_rows_validated": 0,
+  "etag": "\"08cecdca45dae8744fcbc76639be7d38-427\"",
+  "etag_is_not_assumed_full_file_checksum": true,
+  "full_current_contract_satisfied": false,
+  "full_file_checksum_validated": false,
+  "hdu": "ZCATALOG",
+  "header_bytes": 37440,
+  "header_provenance": {
+    "CHECKSUM": "76TQB5TQ95TQA5TQ",
+    "DATASUM": "4124175408",
+    "EXTNAME": "ZCATALOG",
+    "HPXNEST": true,
+    "HPXNSIDE": 64,
+    "RRVER": "0.17.0",
+    "SPGRP": "healpix",
+    "ZCATVER": "v1"
+  },
+  "kind": "actual_remote_header_schema_audit_no_rows",
+  "missing_current_extraction_columns": [
+    {
+      "canonical": "ls_id",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "ls_id",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "ra_deg",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "ra",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "dec_deg",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "dec",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "mw_transmission_g",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "mw_transmission_g",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "mw_transmission_r",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "mw_transmission_r",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "mw_transmission_z",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "mw_transmission_z",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "mw_transmission_w1",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "mw_transmission_w1",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "mw_transmission_w2",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "mw_transmission_w2",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "nobs_g",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": false,
+      "source_column": "nobs_g",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "nobs_r",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": false,
+      "source_column": "nobs_r",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "nobs_z",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": false,
+      "source_column": "nobs_z",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "psfdepth_g",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "psfdepth_g",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "psfdepth_r",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "psfdepth_r",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "psfdepth_z",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "psfdepth_z",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "wisemask_w1",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "wisemask_w1",
+      "source_table": "photometry"
+    },
+    {
+      "canonical": "wisemask_w2",
+      "reason": "Column absent in actual ZCATALOG FITS header; no substitute assumed",
+      "required": true,
+      "source_column": "wisemask_w2",
+      "source_table": "photometry"
+    }
+  ],
+  "not_semantically_substituted": {
+    "dec": "TARGET_DEC is target position, not automatically identical to matched imaging DEC",
+    "ls_id": "Composite imaging keys exist; no unverified LS_ID reconstruction",
+    "mw_transmission": "EBV exists but transmission is not silently reconstructed",
+    "ra": "TARGET_RA is target position, not automatically identical to matched imaging RA"
+  },
+  "object_bytes": 22371272640,
+  "primary_header_sha256": "7bc448595c251df71149f4f089687ce7be7b77da59b87886a1359cd9fb470b50",
+  "primary_plus_extension_header_sha256": "fd189b9c93e5e92e7cb9cfff64c73230600cb46f3be4cd290025b14077aba0b0",
+  "production": "iron",
+  "range_bundles": [
+    {
+      "bundle": "phase03-routes03-http-01",
+      "byte_range": "0-2879",
+      "manifest_sha256": "ace5c171159ca0ee6597b6033c1e72718a4f2022b46659efb56154ca84faf761"
+    },
+    {
+      "bundle": "phase03-routes03-http-02",
+      "byte_range": "2880-5759",
+      "manifest_sha256": "45e1901ea8231bfc8913cd4aff491e99492629b06686ddc60af7145cd3e128b5"
+    },
+    {
+      "bundle": "phase03-routes03-http-03",
+      "byte_range": "5760-8639",
+      "manifest_sha256": "9955f4f19acde0a8c14a52843be8b04d2ef17713268e5f00e4628de1d2ac2b87"
+    },
+    {
+      "bundle": "phase03-routes03-http-04",
+      "byte_range": "8640-11519",
+      "manifest_sha256": "15e0570e30506db24d6d7ee99ed2048842bd23d01a3bd1f28d40fc5231b827b5"
+    },
+    {
+      "bundle": "phase03-routes03-http-05",
+      "byte_range": "11520-14399",
+      "manifest_sha256": "3aaa2a02ee00561850e30ff2f3e2ce10225726d40a44e1c595720054f48b7c5a"
+    },
+    {
+      "bundle": "phase03-routes03-http-06",
+      "byte_range": "14400-17279",
+      "manifest_sha256": "1dae539581b25bcd37efd723081c0bf6c4a6cd9a43727ebcfa2f2c6d13db6616"
+    },
+    {
+      "bundle": "phase03-routes03-http-07",
+      "byte_range": "17280-20159",
+      "manifest_sha256": "810e06e525baa871831f5d3971a33bd8b38982c99104f2b08d33b811f6b552bf"
+    },
+    {
+      "bundle": "phase03-routes03-http-08",
+      "byte_range": "20160-23039",
+      "manifest_sha256": "53a285ad99301f550d18af95fb4a53277a8809580d4680cb47a3036aba6990c2"
+    },
+    {
+      "bundle": "phase03-routes03-http-09",
+      "byte_range": "23040-25919",
+      "manifest_sha256": "348cdc511619c9b90a51cd4e2cff31ec92a44ff0cf1a0fc03300ba25e5d7702c"
+    },
+    {
+      "bundle": "phase03-routes03-http-10",
+      "byte_range": "25920-28799",
+      "manifest_sha256": "994e705a42f6d0f92713e0dfa9f06c7a3962a71346ed8706ac11c22e15657294"
+    },
+    {
+      "bundle": "phase03-routes03-http-11",
+      "byte_range": "28800-31679",
+      "manifest_sha256": "955e4e7d42095dee4d69b12ca7f85619b9d12304ce9a90b02f2e4f365386644f"
+    },
+    {
+      "bundle": "phase03-routes03-http-12",
+      "byte_range": "31680-34559",
+      "manifest_sha256": "7159a8b8ab6b9ab9c9e31bcf75ea3454929a02fff5502a93642cc3f572ec2a12"
+    },
+    {
+      "bundle": "phase03-routes03-http-13",
+      "byte_range": "34560-37439",
+      "manifest_sha256": "8e4648a3e7e62a43e845335ba3ab6f488b9463ae4c5f14f22807f2736b21e95c"
+    }
+  ],
+  "release": "DESI DR1",
+  "row_count_metadata": 28425963,
+  "row_width_bytes_metadata": 787,
+  "url": "https://desidata.s3.amazonaws.com/dr1/spectro/redux/iron/zcatalog/v1/zall-pix-iron.fits"
+}

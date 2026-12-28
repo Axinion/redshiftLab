@@ -1,0 +1,19 @@
+{
+  "all_full_measurement_objects_previously_pilot_exposed": true,
+  "created_utc": "2026-12-26T19:48:37.351439+00:00",
+  "existing_pilot_exposure_files_modified": false,
+  "fresh_split_eligibility_changed": false,
+  "full_measurement_objects": [
+    2780731843543046,
+    2780743767949327,
+    2780743767949330,
+    2780791738204172,
+    39627559482168767
+  ],
+  "identity_only_objects_read": 61,
+  "identity_only_reads_contain_no_positions_photometry_or_labels": true,
+  "new_final_test_outcomes_read": 0,
+  "new_objects_with_scientific_measurements_read": 0,
+  "pilot_reserved_nside8_cells": 37,
+  "source_redshift_or_quality_outcomes_read": 0
+}

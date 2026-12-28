@@ -1,0 +1,209 @@
+{
+  "reviewed_utc": "2026-12-25T08:37:17.504916+00:00",
+  "status": "live_schema_verified_catalog_acquisition_blocked",
+  "verified_catalog_rows": 0,
+  "metadata_columns": {
+    "zpix": 107,
+    "photometry": 103
+  },
+  "discovery_requests": [
+    {
+      "discovery_record": "discovery-get.json",
+      "method": "GET",
+      "endpoint": "https://datalab.noirlab.edu/tap/sync",
+      "query": "SELECT TOP 600 table_name,column_name,datatype,unit FROM TAP_SCHEMA.columns WHERE table_name IN ('desi_dr1.zpix','desi_dr1.photometry','desi_dr1.target')",
+      "retrieval_utc": "2026-12-25T08:15:49.594047+00:00",
+      "timeout_seconds": 20,
+      "cap_bytes": 1048576,
+      "status": "blocked",
+      "error_type": "TimeoutError",
+      "error": "The read operation timed out",
+      "elapsed_seconds": 20.14448524999898
+    },
+    {
+      "discovery_record": "discovery-rest-anonymous.json",
+      "method": "GET",
+      "endpoint": "https://datalab.noirlab.edu/query/query",
+      "query": "SELECT table_name,column_name,data_type AS datatype FROM information_schema.columns WHERE table_schema='desi_dr1' AND table_name IN ('zpix','photometry','target') LIMIT 600",
+      "retrieval_utc": "2026-12-25T08:24:00.926059+00:00",
+      "timeout_seconds": 20,
+      "cap_bytes": 1048576,
+      "source_reference": "https://datalab.noirlab.edu/docs/api/_modules/dl/Util.html",
+      "auth_mode": "documented public anonymous client; no personal credentials",
+      "status": "blocked",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 400: BAD REQUEST",
+      "elapsed_seconds": 8.171987082983833
+    },
+    {
+      "discovery_record": "discovery-rest-corrected.json",
+      "method": "GET",
+      "endpoint": "https://datalab.noirlab.edu/query/query",
+      "query": "select table_name,column_name,data_type as datatype from information_schema.columns where table_schema='desi_dr1' and table_name in ('zpix','photometry','target') limit 600",
+      "retrieval_utc": "2026-12-25T08:24:54.304558+00:00",
+      "timeout_seconds": 20,
+      "cap_bytes": 1048576,
+      "auth_mode": "documented public anonymous client; no personal credentials",
+      "out_parameter": "None",
+      "status": "blocked",
+      "error_type": "HTTPError",
+      "http_status": 400,
+      "error_body": "Error: The specified query has invalid syntax",
+      "elapsed_seconds": 5.195655292016454
+    },
+    {
+      "discovery_record": "discovery-rest.json",
+      "method": "GET",
+      "endpoint": "https://datalab.noirlab.edu/query/query",
+      "query": "SELECT table_name,column_name,data_type AS datatype FROM information_schema.columns WHERE table_schema='desi_dr1' AND table_name IN ('zpix','photometry','target') LIMIT 600",
+      "retrieval_utc": "2026-12-25T08:20:16.528945+00:00",
+      "timeout_seconds": 20,
+      "cap_bytes": 1048576,
+      "source_reference": "https://datalab.noirlab.edu/docs/api/_modules/dl/queryClient.html",
+      "auth": "no credentials or token",
+      "status": "blocked",
+      "error_type": "HTTPError",
+      "error": "HTTP Error 401: UNAUTHORIZED",
+      "elapsed_seconds": 5.696296625013929
+    },
+    {
+      "discovery_record": "discovery-retry.json",
+      "query": "SELECT TOP 600 table_name,column_name,datatype,unit FROM TAP_SCHEMA.columns WHERE table_name IN ('desi_dr1.zpix','desi_dr1.photometry','desi_dr1.target')",
+      "endpoint": "https://datalab.noirlab.edu/tap/sync",
+      "retrieval_utc": "2026-12-25T08:07:29.509488+00:00",
+      "cap_bytes": 1048576,
+      "timeout_seconds": 20,
+      "context": "network-enabled retry of authorized Phase01 metadata probe",
+      "status": "blocked",
+      "error_type": "TimeoutError",
+      "error": "The read operation timed out",
+      "elapsed_seconds": 20.13178729196079
+    },
+    {
+      "discovery_record": "discovery-schema-service.json",
+      "endpoint": "https://datalab.noirlab.edu/query/schema",
+      "params": {
+        "value": "desi_dr1.zpix",
+        "format": "json",
+        "profile": "default"
+      },
+      "retrieval_utc": "2026-12-25T08:26:00.187929+00:00",
+      "timeout_seconds": 15,
+      "cap_bytes": 1048576,
+      "status": "response_received",
+      "http_status": 200,
+      "bytes": 21805,
+      "content_type": "application/json",
+      "elapsed_seconds": 6.511205874965526
+    },
+    {
+      "discovery_record": "discovery-schema-service.json",
+      "endpoint": "https://datalab.noirlab.edu/query/schema",
+      "params": {
+        "value": "desi_dr1.photometry",
+        "format": "json",
+        "profile": "default"
+      },
+      "retrieval_utc": "2026-12-25T08:26:06.699530+00:00",
+      "timeout_seconds": 15,
+      "cap_bytes": 1048576,
+      "status": "response_received",
+      "http_status": 200,
+      "bytes": 22401,
+      "content_type": "application/json",
+      "elapsed_seconds": 8.08300095796585
+    },
+    {
+      "discovery_record": "discovery.json",
+      "query": "SELECT TOP 600 table_name,column_name,datatype,unit FROM TAP_SCHEMA.columns WHERE table_name IN ('desi_dr1.zpix','desi_dr1.photometry','desi_dr1.target')",
+      "endpoint": "https://datalab.noirlab.edu/tap/sync",
+      "retrieval_utc": "2026-12-25T08:07:09.090571+00:00",
+      "cap_bytes": 1048576,
+      "timeout_seconds": 20,
+      "status": "blocked",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "elapsed_seconds": 0.0482669590273872
+    }
+  ],
+  "cli_bundles": [
+    {
+      "run_id": "phase01-catalog-20261225",
+      "kind": "failed_probe_or_import",
+      "status": "failed",
+      "created_utc": "2026-12-25T08:31:28.802654+00:00",
+      "row_count": null,
+      "row_count_kind": "unverified_or_failed",
+      "failure": {
+        "error_type": "RedshiftLabError",
+        "message": "Service returned an error/document instead of requested data",
+        "status": "error"
+      },
+      "manifest_sha256": "0ffcd329f6f58a97a773568b370acf8ce25a9b7eb8fdc2c2c1d68b575b4ecf68"
+    },
+    {
+      "run_id": "phase01-catalog-five-20261225",
+      "kind": "failed_probe_or_import",
+      "status": "failed",
+      "created_utc": "2026-12-25T08:33:27.723892+00:00",
+      "row_count": null,
+      "row_count_kind": "unverified_or_failed",
+      "failure": {
+        "error_type": "RedshiftLabError",
+        "message": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+        "status": "error"
+      },
+      "manifest_sha256": "93e04040c20fa6fd625888bf774a4a229750368ec3d83e3a10c1e975edd7404b"
+    },
+    {
+      "run_id": "phase01-minimal-diagnostic-20261225",
+      "kind": "minimal_unjoined_catalog_diagnostic",
+      "status": "failed",
+      "created_utc": "2026-12-25T08:34:58.438649+00:00",
+      "row_count": null,
+      "row_count_kind": "unverified_or_failed",
+      "failure": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "manifest_sha256": "78711093db61426eb72f3a42232091dfdb322295d4d714c95273d14cdecdf6a9"
+    },
+    {
+      "run_id": "phase01-schema-20261225",
+      "kind": "failed_probe_or_import",
+      "status": "failed",
+      "created_utc": "2026-12-25T08:17:11.960203+00:00",
+      "row_count": null,
+      "row_count_kind": "unverified_or_failed",
+      "failure": {
+        "error_type": "RedshiftLabError",
+        "message": "Bounded TAP request failed: TimeoutError: The read operation timed out",
+        "status": "error"
+      },
+      "manifest_sha256": "fd451a711ffb4fba38edb01ea57d35e8a5dc95b51465361293064cf40130db1a"
+    },
+    {
+      "run_id": "phase01-schema-rest-20261225",
+      "kind": "schema_probe",
+      "status": "success",
+      "created_utc": "2026-12-25T08:30:19.592836+00:00",
+      "row_count": 210,
+      "row_count_kind": "schema_columns",
+      "failure": null,
+      "manifest_sha256": "f0b93476e0869b9bc75bf1f7fbc7f2c3bb83b1f5ff5a0a227e3460a65a2a64ff"
+    },
+    {
+      "run_id": "phase01-synthetic-offline-20261225",
+      "kind": "manual_import",
+      "status": "success",
+      "created_utc": "2026-12-25T08:37:17.648451+00:00",
+      "row_count": 2,
+      "row_count_kind": "synthetic_objects",
+      "failure": null,
+      "manifest_sha256": "37807a12f19c19185b858ea531a2cc06727de4d0dc5ae3be5773b75e6658dc25"
+    }
+  ],
+  "limitations": [
+    "First catalog attempt was rejected before validation; bounded response bytes were not retained by that earlier guard.",
+    "Its contents and row count are unknown; it is not a verified scientific sample.",
+    "Subsequent catalog attempts and minimal unjoined diagnostic returned HTTP 502.",
+    "No final-test split or model was constructed; manual smoke objects are synthetic."
+  ]
+}

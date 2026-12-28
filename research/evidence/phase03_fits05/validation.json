@@ -1,0 +1,622 @@
+{
+  "acquisition_wall_seconds_from_original_start": 5560.716978,
+  "aggregate_join_audit": {
+    "duplicate_target_rows": 0,
+    "joined_rows": 100000,
+    "matched_rows": 96145,
+    "one_to_many_join_rows": 0,
+    "source_rows": 100000,
+    "unmatched_rows": 3855
+  },
+  "archive_response_bytes": 2885402028,
+  "benchmark": {
+    "final_test_state": "closed",
+    "kind": "spatial_selection_benchmark",
+    "reference_rows": 59951,
+    "role_counts": {
+      "adaptation": 3277,
+      "calibration": 5719,
+      "test": 9374,
+      "train": 32564,
+      "validation": 9017
+    },
+    "scope": "Identity/group/design/selection reproduction; no test label values parsed",
+    "status": "verified"
+  },
+  "benchmark_resources": {
+    "elapsed_seconds": 76.96486391697545,
+    "free_disk_bytes": 112230400000,
+    "runtime": {
+      "backend": "cpu",
+      "code_commit": null,
+      "code_dirty": true,
+      "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+      "machine": "arm64",
+      "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "process_peak_rss_bytes": 546684928,
+      "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+      "python": "3.12.9",
+      "source_tree_sha256": "c9b5ff74fa15ee66da50be4e2d6ca7ac7d7d0ff064eec7f96c4ad21628123348"
+    },
+    "workers": 1
+  },
+  "canonical_batches": 132,
+  "closed_label_loader_rejections": [
+    "calibration",
+    "test",
+    "adaptation"
+  ],
+  "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+  "elapsed_seconds": 114.32472095900448,
+  "frame_rows": 100000,
+  "http_attempts": 11088,
+  "http_failures": 3,
+  "http_status_counts": {
+    "000": 3,
+    "206": 11085
+  },
+  "independent_astropy_comparisons": [
+    {
+      "all_equal": true,
+      "bundle": "phase03-fits-frame-v1-r00043",
+      "fields": 15,
+      "rows": 1024,
+      "table": "source"
+    },
+    {
+      "all_equal": true,
+      "bundle": "phase03-fits-frame-v1-r00111",
+      "fields": 32,
+      "rows": 256,
+      "table": "photometry"
+    },
+    {
+      "all_equal": true,
+      "bundle": "phase03-fits-frame-v2-r00468",
+      "fields": 32,
+      "rows": 256,
+      "table": "photometry"
+    },
+    {
+      "all_equal": true,
+      "bundle": "phase03-fits-frame-v3-r00695",
+      "fields": 32,
+      "rows": 256,
+      "table": "photometry"
+    }
+  ],
+  "master_unchanged": true,
+  "natural_shift_membership_counts": {
+    "adaptation": {
+      "source_south_ids": {
+        "groups": 0,
+        "rows": 0
+      },
+      "target_north_ids": {
+        "groups": 1,
+        "rows": 1283
+      }
+    },
+    "calibration": {
+      "source_south_ids": {
+        "groups": 4,
+        "rows": 4486
+      },
+      "target_north_ids": {
+        "groups": 0,
+        "rows": 0
+      }
+    },
+    "test": {
+      "source_south_ids": {
+        "groups": 0,
+        "rows": 0
+      },
+      "target_north_ids": {
+        "groups": 2,
+        "rows": 2000
+      }
+    },
+    "train": {
+      "source_south_ids": {
+        "groups": 19,
+        "rows": 20651
+      },
+      "target_north_ids": {
+        "groups": 0,
+        "rows": 0
+      }
+    },
+    "validation": {
+      "source_south_ids": {
+        "groups": 0,
+        "rows": 0
+      },
+      "target_north_ids": {
+        "groups": 0,
+        "rows": 0
+      }
+    }
+  },
+  "physical_body_bytes_recorded": 4957241268,
+  "preservation_mismatches": [],
+  "previous_files_preserved": 2461,
+  "private_verification_reads": "target_id column only",
+  "remote_table_coverage": [
+    {
+      "fraction_read": 0.14721474992096123,
+      "table_bytes": 22371232881,
+      "unique_table_bytes_read": 3293375454,
+      "url": "https://desidata.s3.amazonaws.com/dr1/spectro/redux/iron/zcatalog/v1/zall-pix-iron.fits"
+    },
+    {
+      "fraction_read": 0.13456800611672756,
+      "table_bytes": 398707312,
+      "unique_table_bytes_read": 53653248,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp002-iron.fits"
+    },
+    {
+      "fraction_read": 0.04322511108797267,
+      "table_bytes": 752273833,
+      "unique_table_bytes_read": 32517120,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp016-iron.fits"
+    },
+    {
+      "fraction_read": 0.061182080225702186,
+      "table_bytes": 726357519,
+      "unique_table_bytes_read": 44440064,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp018-iron.fits"
+    },
+    {
+      "fraction_read": 0.10707321026187974,
+      "table_bytes": 404920707,
+      "unique_table_bytes_read": 43356160,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp021-iron.fits"
+    },
+    {
+      "fraction_read": 0.09421482534068024,
+      "table_bytes": 414165646,
+      "unique_table_bytes_read": 39020544,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp025-iron.fits"
+    },
+    {
+      "fraction_read": 0.11061969396573636,
+      "table_bytes": 166574028,
+      "unique_table_bytes_read": 18426368,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp026-iron.fits"
+    },
+    {
+      "fraction_read": 0.036439828732804956,
+      "table_bytes": 371812944,
+      "unique_table_bytes_read": 13548800,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp027-iron.fits"
+    },
+    {
+      "fraction_read": 0.18686977286359366,
+      "table_bytes": 374120474,
+      "unique_table_bytes_read": 69911808,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp030-iron.fits"
+    },
+    {
+      "fraction_read": 0.05739867886454296,
+      "table_bytes": 859211971,
+      "unique_table_bytes_read": 49317632,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp032-iron.fits"
+    },
+    {
+      "fraction_read": 0.07299166013258251,
+      "table_bytes": 653386646,
+      "unique_table_bytes_read": 47691776,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp033-iron.fits"
+    },
+    {
+      "fraction_read": 0.05048816994915891,
+      "table_bytes": 1019752549,
+      "unique_table_bytes_read": 51485440,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp035-iron.fits"
+    },
+    {
+      "fraction_read": 0.02050431990639332,
+      "table_bytes": 607915603,
+      "unique_table_bytes_read": 12464896,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp037-iron.fits"
+    },
+    {
+      "fraction_read": 0.15915959767597251,
+      "table_bytes": 956828958,
+      "unique_table_bytes_read": 152288512,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp038-iron.fits"
+    },
+    {
+      "fraction_read": 0.053076474526488567,
+      "table_bytes": 490117255,
+      "unique_table_bytes_read": 26013696,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp039-iron.fits"
+    },
+    {
+      "fraction_read": 0.0516046100585752,
+      "table_bytes": 724638515,
+      "unique_table_bytes_read": 37394688,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp040-iron.fits"
+    },
+    {
+      "fraction_read": 0.02806029733300258,
+      "table_bytes": 733925794,
+      "unique_table_bytes_read": 20594176,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp043-iron.fits"
+    },
+    {
+      "fraction_read": 0.09480896240972779,
+      "table_bytes": 274380136,
+      "unique_table_bytes_read": 26013696,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp044-iron.fits"
+    },
+    {
+      "fraction_read": 0.10434540556124428,
+      "table_bytes": 212946913,
+      "unique_table_bytes_read": 22220032,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp046-iron.fits"
+    },
+    {
+      "fraction_read": 0.14930665721057837,
+      "table_bytes": 453723908,
+      "unique_table_bytes_read": 67744000,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp048-iron.fits"
+    },
+    {
+      "fraction_read": 0.1295734908489799,
+      "table_bytes": 393162889,
+      "unique_table_bytes_read": 50943488,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp052-iron.fits"
+    },
+    {
+      "fraction_read": 0.09993737648120887,
+      "table_bytes": 260299969,
+      "unique_table_bytes_read": 26013696,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp067-iron.fits"
+    },
+    {
+      "fraction_read": 0.1402450518378888,
+      "table_bytes": 359381920,
+      "unique_table_bytes_read": 50401536,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp068-iron.fits"
+    },
+    {
+      "fraction_read": 0.05031219221281479,
+      "table_bytes": 937145092,
+      "unique_table_bytes_read": 47149824,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp069-iron.fits"
+    },
+    {
+      "fraction_read": 0.05035909468082062,
+      "table_bytes": 591896264,
+      "unique_table_bytes_read": 29807360,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp070-iron.fits"
+    },
+    {
+      "fraction_read": 0.08493237352344359,
+      "table_bytes": 274382253,
+      "unique_table_bytes_read": 23303936,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp072-iron.fits"
+    },
+    {
+      "fraction_read": 0.04410624551328069,
+      "table_bytes": 884694300,
+      "unique_table_bytes_read": 39020544,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp074-iron.fits"
+    },
+    {
+      "fraction_read": 0.05264804048003633,
+      "table_bytes": 494105683,
+      "unique_table_bytes_read": 26013696,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp075-iron.fits"
+    },
+    {
+      "fraction_read": 0.13938149461763424,
+      "table_bytes": 408267684,
+      "unique_table_bytes_read": 56904960,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp077-iron.fits"
+    },
+    {
+      "fraction_read": 0.08895420703954976,
+      "table_bytes": 371641467,
+      "unique_table_bytes_read": 33059072,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp078-iron.fits"
+    },
+    {
+      "fraction_read": 0.2192501120350545,
+      "table_bytes": 212578555,
+      "unique_table_bytes_read": 46607872,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp079-iron.fits"
+    },
+    {
+      "fraction_read": 0.08236397663574695,
+      "table_bytes": 467177443,
+      "unique_table_bytes_read": 38478592,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp090-iron.fits"
+    },
+    {
+      "fraction_read": 0.0223931919548597,
+      "table_bytes": 2105542796,
+      "unique_table_bytes_read": 47149824,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp101-iron.fits"
+    },
+    {
+      "fraction_read": 0.036499122471664855,
+      "table_bytes": 1677864339,
+      "unique_table_bytes_read": 61240576,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp105-iron.fits"
+    },
+    {
+      "fraction_read": 0.07335430383454529,
+      "table_bytes": 664932764,
+      "unique_table_bytes_read": 48775680,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp107-iron.fits"
+    },
+    {
+      "fraction_read": 0.07150152365945064,
+      "table_bytes": 507832311,
+      "unique_table_bytes_read": 36310784,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp108-iron.fits"
+    },
+    {
+      "fraction_read": 0.11779091608153593,
+      "table_bytes": 335870518,
+      "unique_table_bytes_read": 39562496,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp111-iron.fits"
+    },
+    {
+      "fraction_read": 0.08745907473309608,
+      "table_bytes": 223078875,
+      "unique_table_bytes_read": 19510272,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp117-iron.fits"
+    },
+    {
+      "fraction_read": 0.027149206670803207,
+      "table_bytes": 1337452856,
+      "unique_table_bytes_read": 36310784,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp123-iron.fits"
+    },
+    {
+      "fraction_read": 0.043524367190741854,
+      "table_bytes": 734649808,
+      "unique_table_bytes_read": 31975168,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp127-iron.fits"
+    },
+    {
+      "fraction_read": 0.0900721280713071,
+      "table_bytes": 180506005,
+      "unique_table_bytes_read": 16258560,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp141-iron.fits"
+    },
+    {
+      "fraction_read": 0.3383425522541485,
+      "table_bytes": 86496386,
+      "unique_table_bytes_read": 29265408,
+      "url": "https://desidata.s3.amazonaws.com/dr1/vac/dr1/lsdr9-photometry/iron/v1.1/observed-targets/tractorphot/tractorphot-nside4-hp142-iron.fits"
+    }
+  ],
+  "request_elapsed_max_seconds": 8.032392875000369,
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 462356480,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "c9b5ff74fa15ee66da50be4e2d6ca7ac7d7d0ff064eec7f96c4ad21628123348"
+  },
+  "scope": "Automated source/join/QA replay and identity/design acceptance; no outcome EDA, predictions or model metrics",
+  "selection_mechanism_checks": [
+    {
+      "checks_passed": true,
+      "condition": "moderate",
+      "control_finite_r_median": 19.392026436918183,
+      "matched_control_rows": 20086,
+      "role": "train",
+      "seed": 17,
+      "selected_finite_r_median": 19.11735673512602,
+      "selected_rows": 20086,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "severe",
+      "control_finite_r_median": 19.384107974417127,
+      "matched_control_rows": 16773,
+      "role": "train",
+      "seed": 17,
+      "selected_finite_r_median": 18.867918176325958,
+      "selected_rows": 16773,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "support_gap",
+      "control_finite_r_median": 19.39371732358045,
+      "matched_control_rows": 24423,
+      "role": "train",
+      "seed": 17,
+      "selected_finite_r_median": 19.145073283592914,
+      "selected_rows": 24423,
+      "zero_probability_rows": 8141
+    },
+    {
+      "checks_passed": true,
+      "condition": "moderate",
+      "control_finite_r_median": 19.390691721743718,
+      "matched_control_rows": 19967,
+      "role": "train",
+      "seed": 43,
+      "selected_finite_r_median": 19.116973357694427,
+      "selected_rows": 19967,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "severe",
+      "control_finite_r_median": 19.38274383817444,
+      "matched_control_rows": 16874,
+      "role": "train",
+      "seed": 43,
+      "selected_finite_r_median": 18.876394514063747,
+      "selected_rows": 16874,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "support_gap",
+      "control_finite_r_median": 19.391645292430702,
+      "matched_control_rows": 24423,
+      "role": "train",
+      "seed": 43,
+      "selected_finite_r_median": 19.145073283592914,
+      "selected_rows": 24423,
+      "zero_probability_rows": 8141
+    },
+    {
+      "checks_passed": true,
+      "condition": "moderate",
+      "control_finite_r_median": 19.389580149148376,
+      "matched_control_rows": 19993,
+      "role": "train",
+      "seed": 101,
+      "selected_finite_r_median": 19.104342127703458,
+      "selected_rows": 19993,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "severe",
+      "control_finite_r_median": 19.393993478027802,
+      "matched_control_rows": 16835,
+      "role": "train",
+      "seed": 101,
+      "selected_finite_r_median": 18.87179708220782,
+      "selected_rows": 16835,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "support_gap",
+      "control_finite_r_median": 19.38289839377244,
+      "matched_control_rows": 24423,
+      "role": "train",
+      "seed": 101,
+      "selected_finite_r_median": 19.145073283592914,
+      "selected_rows": 24423,
+      "zero_probability_rows": 8141
+    },
+    {
+      "checks_passed": true,
+      "condition": "moderate",
+      "control_finite_r_median": 19.35887691626045,
+      "matched_control_rows": 3511,
+      "role": "calibration",
+      "seed": 17,
+      "selected_finite_r_median": 19.070132639309612,
+      "selected_rows": 3511,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "severe",
+      "control_finite_r_median": 19.355990556497296,
+      "matched_control_rows": 3025,
+      "role": "calibration",
+      "seed": 17,
+      "selected_finite_r_median": 18.823624862157303,
+      "selected_rows": 3025,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "support_gap",
+      "control_finite_r_median": 19.355990556497296,
+      "matched_control_rows": 4363,
+      "role": "calibration",
+      "seed": 17,
+      "selected_finite_r_median": 19.118745033604682,
+      "selected_rows": 4363,
+      "zero_probability_rows": 1356
+    },
+    {
+      "checks_passed": true,
+      "condition": "moderate",
+      "control_finite_r_median": 19.357106290531725,
+      "matched_control_rows": 3580,
+      "role": "calibration",
+      "seed": 43,
+      "selected_finite_r_median": 19.067347462424703,
+      "selected_rows": 3580,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "severe",
+      "control_finite_r_median": 19.355990556497296,
+      "matched_control_rows": 3039,
+      "role": "calibration",
+      "seed": 43,
+      "selected_finite_r_median": 18.843859831658413,
+      "selected_rows": 3039,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "support_gap",
+      "control_finite_r_median": 19.35542550655814,
+      "matched_control_rows": 4363,
+      "role": "calibration",
+      "seed": 43,
+      "selected_finite_r_median": 19.118745033604682,
+      "selected_rows": 4363,
+      "zero_probability_rows": 1356
+    },
+    {
+      "checks_passed": true,
+      "condition": "moderate",
+      "control_finite_r_median": 19.350327170699725,
+      "matched_control_rows": 3558,
+      "role": "calibration",
+      "seed": 101,
+      "selected_finite_r_median": 19.070410230359325,
+      "selected_rows": 3558,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "severe",
+      "control_finite_r_median": 19.37716822599681,
+      "matched_control_rows": 3084,
+      "role": "calibration",
+      "seed": 101,
+      "selected_finite_r_median": 18.85075677515089,
+      "selected_rows": 3084,
+      "zero_probability_rows": 0
+    },
+    {
+      "checks_passed": true,
+      "condition": "support_gap",
+      "control_finite_r_median": 19.3585102848187,
+      "matched_control_rows": 4363,
+      "role": "calibration",
+      "seed": 101,
+      "selected_finite_r_median": 19.118745033604682,
+      "selected_rows": 4363,
+      "zero_probability_rows": 1356
+    }
+  ],
+  "status": "passed",
+  "supplied_master_equality_checked": true,
+  "test_covariates_closed": true,
+  "unknown_interrupted_transfer_allowance_bytes": 1048576,
+  "verified_utc": "2026-12-28T04:09:10.367757+00:00",
+  "working_data_artifact_allocated_bytes": 3243237376,
+  "working_data_artifact_file_bytes": 3005061291
+}

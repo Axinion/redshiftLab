@@ -1,0 +1,7 @@
+{
+  "lock_unchanged_from_phase01": true,
+  "master_equal_to_original": true,
+  "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+  "no_phase03_split_or_model_modules": true,
+  "runtime_source_matches_physics_run": true
+}

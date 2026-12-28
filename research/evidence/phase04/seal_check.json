@@ -1,0 +1,14 @@
+{
+  "acceptance_bundle": "data/raw/phase04-acceptance",
+  "acceptance_manifest_sha256": "2630161336f77177d8abd96f5d98a3db1c0fff2d6be55d22c14eb80ace47ea2a",
+  "created_utc": "2026-12-28T09:24:19.472092+00:00",
+  "final_test_state": "closed",
+  "master_unchanged": true,
+  "phase05_started": false,
+  "post_seal_storage": {
+    "allocated_file_bytes": 3269320704,
+    "logical_bytes": 3030100756
+  },
+  "source_unchanged": true,
+  "status": "passed"
+}

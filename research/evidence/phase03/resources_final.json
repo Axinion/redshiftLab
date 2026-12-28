@@ -1,0 +1,24 @@
+{
+  "actual_fresh_benchmark_elapsed_seconds": null,
+  "actual_fresh_benchmark_peak_rss_bytes": null,
+  "data_artifact_logical_bytes": 14247020,
+  "free_disk_bytes": 116326400000,
+  "new_dependencies_installed": false,
+  "paid_resources_used": false,
+  "reason": "No real fresh frame/benchmark exists; do not substitute synthetic profile as real performance.",
+  "recorded_utc": "2026-12-26T15:19:50.435239+00:00",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 26116096,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "580f77cc0c818d21ae6c109f01dddad51b6a89cd33b2f82498bf8ca727a7e233"
+  },
+  "working_data_artifact_cap_bytes": 5000000000
+}

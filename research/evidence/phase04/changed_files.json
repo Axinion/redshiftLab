@@ -1,0 +1,146 @@
+{
+  "baseline_manifest_sha256": "042e83cc13504bdb414d6f434e42aeae8a33a10a38479298eb6ab99db1ebaf20",
+  "benchmark_manifest_sha256": "f3aacc36f8f5dae5341fa60cfd2dc7961cfd67034c78383fa0a3844240d316af",
+  "created_utc": "2026-12-28T09:23:02.334325+00:00",
+  "files": {
+    "AGENTS.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "faa7f3fcaadd3f2a39eecf3d8e10de268e4ca66a96f8cc4b01daaa7af3bd8463"
+    },
+    "README.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "65ff02d7bf075c4c46a0230d53c1d38899796b23dc5963bd06a0bc8d11375d7f"
+    },
+    "configs/phase04.json": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "2d02c371c888b26018975978c994c03f4535de8c00c6d3459c4cd60a306e60ef"
+    },
+    "docs/architecture.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "4d658c4faec8e9323b6b9793424404b36806356cf0a5cd8a3b1e89bfdc00bc81"
+    },
+    "docs/phase04.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "92115fba82f6004eb9a38ece6543b3676d273b798d9a6c44ce502d0a2abf2f82"
+    },
+    "experiments/phase04_baselines.json": {
+      "scope": "run pointer/acceptance evidence",
+      "sha256": "7e8eca2600c400fd8ae0a378a9c61f77195d55906820fc8a09c9951c34837094"
+    },
+    "research/ai_log.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "6c3193a236183bfa3b622985e38c20ad5b08f923e9d33bae7855c87bd5436739"
+    },
+    "research/decisions.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "1453f29acb8768ce8fb9baad695d7b37a2fe922980b630fa792eb34e75688797"
+    },
+    "research/evidence/phase04/checks_final.json": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "124892980a63de855659eadca849c7d2692d9a85fa1298de70698c5d2bb59c51"
+    },
+    "research/evidence/phase04/documentation_check.json": {
+      "scope": "run pointer/acceptance evidence",
+      "sha256": "fa37260227b338a9010cf6bc13161f30f61fa48f76595ec94450003c84104dae"
+    },
+    "research/evidence/phase04/package_check.json": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "bd88cd831b18084818396466d4394f89df64e9f4f894bed1ef807fb9ff8d40a2"
+    },
+    "research/evidence/phase04/package_check_failure.json": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "b0c31e97f6fce56d654cbc23e6b18e105fc2cbd84309bbb7d2dfc7f6c00377f3"
+    },
+    "research/evidence/phase04/preservation_before.json": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "5fc2087416d97bd2c29ef55493f5d6b16a1a165dc9d1ac3271842e0c82dd1420"
+    },
+    "research/evidence/phase04/profile_gate.json": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "4fdb9ff1842024519bf783017b5751a7fd274e90735c011e18a51aae50023e3b"
+    },
+    "research/evidence/phase04/report.py": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "f7e6e0df96818523c49cf6d17e699e82c7d5e69f38147857f405373351f502a9"
+    },
+    "research/evidence/phase04/report_replay.json": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "18761dd922dfe8813ad96d9b11e2b6c29238fe00c63819655629e481a08f0ae4"
+    },
+    "research/evidence/phase04/source_verification.json": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "71d0196b2b63ca4ef0d8366942030ae3d6787c078fa7155c4ead621c3f189459"
+    },
+    "research/evidence/phase04/validate.py": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "b3d0cef351fc8c82f2f55879839db7a05b9650fc6c2d0e2673d34f4711ded234"
+    },
+    "research/evidence/phase04/validation.json": {
+      "scope": "acceptance evidence/recipe",
+      "sha256": "3784487d09995620166944de2f657b1598bd1407d648797690ed6883be51e237"
+    },
+    "research/limitations.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "0069e7d8b399664117e24833da0fc1aaea17f29f95f18c64acc1f43a1f9db3c0"
+    },
+    "research/literature_matrix.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "38e5d8de80ef302960142c2949da4e81c9ac95e4869ea29b96e76874dc99b61f"
+    },
+    "research/phase04_protocol.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "47488c64d5d35b2e7ac1eb486bd8885970dd73c0859a4ac976b3cff7f345815e"
+    },
+    "research/phase_tracker.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "53e00d03c6f160f5a26d348623c45c2dcc3b052009740eb580bd9b8268f7db08"
+    },
+    "research/protocol.md": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "e3114461e5086fb852fd8535094dfdecdb42cba62306f6ddf48c0146fa79c9c2"
+    },
+    "src/redshiftlab/cli.py": {
+      "scope": "production baseline/CLI implementation",
+      "sha256": "005db7f4e3ce15958acd0c48369777f8bed41abfb21c6380717d177b4b47b0f0"
+    },
+    "src/redshiftlab/evaluation/__init__.py": {
+      "scope": "production baseline/CLI implementation",
+      "sha256": "c1a841bc350a998f5174b2dea34bcdd1c53dd41f2636fc42c4826dce9382789d"
+    },
+    "src/redshiftlab/evaluation/baselines.py": {
+      "scope": "production baseline/CLI implementation",
+      "sha256": "de49dce9c68fe82e99dc7c3d7c3da3c51156ee3e268282ff80364ab55ba57610"
+    },
+    "src/redshiftlab/models/__init__.py": {
+      "scope": "production baseline/CLI implementation",
+      "sha256": "7ef1eb1dd803d37c31b24b06f6b87397290d093428fe30aeb2ff4bf5a9b1277b"
+    },
+    "src/redshiftlab/models/baselines.py": {
+      "scope": "production baseline/CLI implementation",
+      "sha256": "30f30aae440617d369759522f58cf17a9d2d035ac4afc2b970ffaacc5eeba458"
+    },
+    "src/redshiftlab/models/experiment.py": {
+      "scope": "production baseline/CLI implementation",
+      "sha256": "129eb8d406d3395724e5a9341c9a20a953576f9e47cc0a408491703722379455"
+    },
+    "tests/integration/test_baseline_workflow.py": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "4847b6ffdecf50943bd78cfddb7e610f67728fc2848e1d3679ac51a8950d6fa5"
+    },
+    "tests/integration/test_cli.py": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "084d8f28b9eccf9cd19c9a818b163d7c9388da61be4f11922dcc8de79fcc18bc"
+    },
+    "tests/science/test_baselines.py": {
+      "scope": "phase context/plan/documentation/scientific tests",
+      "sha256": "517c9785e79523816ab237c2888c075d1d5101b9853dbfc2ba7d77d86e39d328"
+    }
+  },
+  "historical_preservation_inventory": {
+    "path": "research/evidence/phase04/preservation_before.json",
+    "sha256": "5fc2087416d97bd2c29ef55493f5d6b16a1a165dc9d1ac3271842e0c82dd1420"
+  },
+  "protected_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+  "protected_master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+  "scope": "Implementation/context/evidence inventory; project untracked in parent Git, no commit claimed"
+}

@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-12-26T20:06:24.714340+00:00",
+  "cumulative_direct_catalog_response_bytes": 59328,
+  "cumulative_http_attempts": 170,
+  "cumulative_navigation_requests": 149,
+  "cumulative_navigation_values_budgeted": 413,
+  "followup_direct_catalog_response_bytes": 7935,
+  "free_disk_bytes": 115916800000,
+  "fresh_core_peak_rss_bytes": null,
+  "fresh_core_time_seconds": null,
+  "fresh_science_rows": 0,
+  "full_exposed_objects": 5,
+  "logical_bytes": {
+    "artifacts": 1871671,
+    "data": 14419450
+  },
+  "new_dependencies_installed": false,
+  "original_direct_catalog_response_bytes": 51393,
+  "paid_resources": false,
+  "scope": "Final closure storage snapshot includes both stages. Current verification-process RSS only; neither a bulk/source acquisition nor split resource benchmark.",
+  "verification_runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 20578304,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "580f77cc0c818d21ae6c109f01dddad51b6a89cd33b2f82498bf8ca727a7e233"
+  },
+  "working_budget_bytes": 5000000000,
+  "working_data_artifacts_bytes": 16291121
+}

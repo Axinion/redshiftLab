@@ -1,0 +1,65 @@
+{
+  "actual_fresh_source_rows": 0,
+  "actual_role_counts": null,
+  "all_executed_direct_requests_within_original_deadline": true,
+  "bounded_photometry_lookup_verified": true,
+  "campaign_deadline_utc": "2026-12-26T19:30:04.703601+00:00",
+  "closure_includes_review_failure_and_user_interruption": true,
+  "closure_wall_span_seconds": 3984.85057,
+  "created_utc": "2026-12-26T19:51:29.554171+00:00",
+  "deadline_elapsed_before_continuation_processed": true,
+  "direct_http_attempts": 80,
+  "direct_http_elapsed_sum_seconds": 23.82212579215411,
+  "downloaded_body_bytes": 51393,
+  "final_test_manifest": null,
+  "full_exposed_rows": 5,
+  "full_source_plus_supplement_acquisition_verified": false,
+  "global_join_or_order_verified": false,
+  "header_requests": 14,
+  "historical_files_preserved": 862,
+  "identity_only_requests": 61,
+  "kind": "bounded_official_supplement_verification_outcome",
+  "known_exposed_objects_join_verified": 5,
+  "last_direct_response_utc": "2026-12-26T18:49:22.971387+00:00",
+  "live_spectroscopy_source_index_verified": false,
+  "navigation_refinement_manifest_sha256": "081c66123dc2069efd9cbeeb6e8ad9c04519e5e622aba52f499104e0c139691d",
+  "no_deadline_or_budget_reset": true,
+  "original_start_manifest_sha256": "fefc95179721a8ee731eda8313803d5c7b0c9fbae0875c313536b37750d63480",
+  "parent_outcomes": [
+    {
+      "bundle": "phase03-frame-v1-outcome",
+      "manifest_sha256": "a909a819bac88dd9be9755fffe96691f0fe27ffdef81a2825d7a51cd5c72bb76"
+    },
+    {
+      "bundle": "phase03-campaign02-outcome",
+      "manifest_sha256": "7edd4ec55de07d102928014d52b997f8a4b304e1c302a19e557b89012ef1beca"
+    },
+    {
+      "bundle": "phase03-routes03-outcome",
+      "manifest_sha256": "22af41cb983dd93d879e654563623d865c211d31818f8e29bb17cf02ebefa4d4"
+    }
+  ],
+  "phase03_gate": "blocked_fresh_frame_and_real_splits_unavailable",
+  "phase04_started": false,
+  "photometry_fields_mapped": 32,
+  "real_selection_counts": null,
+  "real_train_thresholds": null,
+  "remote_http_failures": 0,
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 26542080,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "580f77cc0c818d21ae6c109f01dddad51b6a89cd33b2f82498bf8ca727a7e233"
+  },
+  "schema_verified": true,
+  "source_metadata_command_not_executed_due_to_automatic_review_usage_limit": true,
+  "start_to_last_direct_response_seconds": 258.267786,
+  "status": "supplement_verified_source_index_pending_campaign_closed"
+}

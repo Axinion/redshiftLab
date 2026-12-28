@@ -1,0 +1,93 @@
+{
+  "campaign_id": "phase03-supplement04",
+  "requested_research_operations": 8,
+  "budget": 16,
+  "calls": [
+    {
+      "kind": "web",
+      "request": {
+        "open": "https://data.desi.lbl.gov/doc/releases/dr1/vac/lsdr9-photometry/"
+      }
+    },
+    {
+      "kind": "GitHub",
+      "request": {
+        "url": "https://api.github.com/repos/moustakas/desi-photometry/contents"
+      }
+    },
+    {
+      "kind": "GitHub",
+      "request": {
+        "repository_full_name": "moustakas/desi-photometry",
+        "path": "mpi-photometry"
+      },
+      "sha": "e00138d440b8223104a6370db09f5e6d8af81313"
+    },
+    {
+      "kind": "GitHub",
+      "request": {
+        "repository_full_name": "desihub/desitarget",
+        "path": "py/desitarget/geomask.py",
+        "ref": "2.6.1"
+      },
+      "sha": "3285d0b579fe17d2faaa2d08091dd04a9bf6e6e9"
+    },
+    {
+      "kind": "GitHub",
+      "request": {
+        "repository_full_name": "desihub/desispec",
+        "path": "py/desispec/zcatalog.py"
+      },
+      "sha": "b95b6daed114bc3590bc8ddd5d4bd9c9cd9b5555"
+    },
+    {
+      "kind": "web",
+      "request": {
+        "open": [
+          {
+            "ref_id": "https://www.legacysurvey.org/dr9/catalogs/"
+          }
+        ],
+        "response_length": "short"
+      }
+    },
+    {
+      "kind": "GitHub",
+      "request": {
+        "repository_full_name": "desihub/desispec",
+        "path": "py/desispec/scripts/zcatalog.py",
+        "ref": "0.60.2"
+      },
+      "sha": "adde635989511a38546bc7014fa41e637d530847"
+    },
+    {
+      "kind": "GitHub",
+      "request": {
+        "repository_full_name": "desihub/desispec",
+        "path": "py/desispec/zcatalog.py",
+        "ref": "0.60.2"
+      },
+      "sha": "eff632db0da4fe5d3bc4b80a8ecf9f0bde149c36"
+    }
+  ],
+  "source_notes": [
+    {
+      "repository": "moustakas/desi-photometry",
+      "path": "mpi-photometry",
+      "blob_sha": "e00138d440b8223104a6370db09f5e6d8af81313"
+    },
+    {
+      "repository": "desihub/desitarget",
+      "path": "py/desitarget/geomask.py",
+      "ref": "2.6.1",
+      "blob_sha": "3285d0b579fe17d2faaa2d08091dd04a9bf6e6e9"
+    },
+    {
+      "repository": "desihub/desispec",
+      "path": "py/desispec/zcatalog.py",
+      "ref": "0.60.2",
+      "blob_sha": "eff632db0da4fe5d3bc4b80a8ecf9f0bde149c36"
+    }
+  ],
+  "full_external_source_not_executed": true
+}

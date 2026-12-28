@@ -1,0 +1,97 @@
+{
+  "benchmark_cli_reproduction": {
+    "final_test_state": "closed",
+    "kind": "spatial_selection_benchmark",
+    "reference_rows": 59951,
+    "role_counts": {
+      "adaptation": 3277,
+      "calibration": 5719,
+      "test": 9374,
+      "train": 32564,
+      "validation": 9017
+    },
+    "scope": "Identity/group/design/selection reproduction; no test label values parsed",
+    "status": "verified"
+  },
+  "distributions": {
+    "artifacts/phase03_fits05/dist-final/redshiftlab-0.1.0-py3-none-any.whl": {
+      "bytes": 71921,
+      "sha256": "586eb96423987dc8e710f6673aabd040ce54f2f87abd2e7f345689562e527e04"
+    },
+    "artifacts/phase03_fits05/dist-final/redshiftlab-0.1.0.tar.gz": {
+      "bytes": 580863,
+      "sha256": "af19b49976abbd22eec4c338685febe661f59df731bc12ece885ff33d7b977b5"
+    }
+  },
+  "execution_logs_bundle": "phase03-fits05-execution-logs",
+  "execution_logs_manifest_sha256": "609019bc8a79acf026f8b8d6943a2798201980e08754c95f64c8ae6d40fa6464",
+  "final_offline_build": "passed",
+  "format": "passed",
+  "format_files": 42,
+  "lint": "passed",
+  "locked_offline_sync": "passed; retained pre-resume log, lock/dependencies unchanged",
+  "phase": "03",
+  "pilot_cli_reproduction": {
+    "kind": "physics_pilot",
+    "reference_rows": 5327,
+    "row_count": 10000,
+    "scope": "Offline raw/query/join/physics/QA/feature reproduction",
+    "status": "verified"
+  },
+  "private_raw_data_excluded_from_packages": true,
+  "production_source_unchanged_from_live_start": true,
+  "real_acceptance_report_sha256": "c244b43efd6a4d1e6de899024c9c88f7721f15e61d9902a1dc5ae3debf3a08e1",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 21741568,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "c9b5ff74fa15ee66da50be4e2d6ca7ac7d7d0ff064eec7f96c4ad21628123348"
+  },
+  "sdist_file_count": 195,
+  "sdist_source_and_native_tests_equal_current": true,
+  "status": "passed",
+  "tests": {
+    "log": "artifacts/phase03_fits05/tests-final.log",
+    "passed": 112,
+    "seconds": 19.52,
+    "source_test_sha256": "23e2bece5f00715b9c853db493ffa84812ca7cb3e3c6aa02d009484ebed7b9dc"
+  },
+  "verified_utc": "2026-12-28T08:59:30.824200+00:00",
+  "wheel_files": [
+    "redshiftlab/__init__.py",
+    "redshiftlab/__main__.py",
+    "redshiftlab/cli.py",
+    "redshiftlab/config.py",
+    "redshiftlab/errors.py",
+    "redshiftlab/pipeline.py",
+    "redshiftlab/provenance.py",
+    "redshiftlab/data/__init__.py",
+    "redshiftlab/data/campaign.py",
+    "redshiftlab/data/fits_frame.py",
+    "redshiftlab/data/fits_io.py",
+    "redshiftlab/data/frame.py",
+    "redshiftlab/data/manual.py",
+    "redshiftlab/data/pilot.py",
+    "redshiftlab/data/probe.py",
+    "redshiftlab/data/quality.py",
+    "redshiftlab/data/schema.py",
+    "redshiftlab/features/__init__.py",
+    "redshiftlab/features/physics.py",
+    "redshiftlab/features/preprocess.py",
+    "redshiftlab/splits/__init__.py",
+    "redshiftlab/splits/bundle.py",
+    "redshiftlab/splits/design.py",
+    "redshiftlab-0.1.0.dist-info/METADATA",
+    "redshiftlab-0.1.0.dist-info/WHEEL",
+    "redshiftlab-0.1.0.dist-info/entry_points.txt",
+    "redshiftlab-0.1.0.dist-info/RECORD"
+  ],
+  "wheel_source_bytes_equal_current": true
+}

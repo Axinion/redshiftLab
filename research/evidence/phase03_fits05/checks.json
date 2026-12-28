@@ -1,0 +1,66 @@
+{
+  "artifacts": {
+    "artifacts/phase03_fits05/dist/.gitignore": "684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1",
+    "artifacts/phase03_fits05/dist/redshiftlab-0.1.0-py3-none-any.whl": "f7d15284b7f5cb6704187eec3369fe0982b4bfa033933cf8f663c4d3fd94fa61",
+    "artifacts/phase03_fits05/dist/redshiftlab-0.1.0.tar.gz": "12daa0d72b578d93f2cf0ef2136c55a6d17fbb1393b824ba28fbac6dd1e5fd86"
+  },
+  "format": "passed",
+  "lint": "passed",
+  "locked_offline_sync": "passed",
+  "offline_wheel_sdist": "passed",
+  "pilot_reproduction": {
+    "kind": "physics_pilot",
+    "reference_rows": 5327,
+    "row_count": 10000,
+    "scope": "Offline raw/query/join/physics/QA/feature reproduction",
+    "status": "verified"
+  },
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 20824064,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "c9b5ff74fa15ee66da50be4e2d6ca7ac7d7d0ff064eec7f96c4ad21628123348"
+  },
+  "tests": {
+    "log": "artifacts/phase03_fits05/tests-pre-resume.log",
+    "passed": 111,
+    "seconds": 16.86
+  },
+  "verified_utc": "2026-12-28T02:52:20.674542+00:00",
+  "wheel_files": [
+    "redshiftlab/__init__.py",
+    "redshiftlab/__main__.py",
+    "redshiftlab/cli.py",
+    "redshiftlab/config.py",
+    "redshiftlab/errors.py",
+    "redshiftlab/pipeline.py",
+    "redshiftlab/provenance.py",
+    "redshiftlab/data/__init__.py",
+    "redshiftlab/data/campaign.py",
+    "redshiftlab/data/fits_frame.py",
+    "redshiftlab/data/fits_io.py",
+    "redshiftlab/data/frame.py",
+    "redshiftlab/data/manual.py",
+    "redshiftlab/data/pilot.py",
+    "redshiftlab/data/probe.py",
+    "redshiftlab/data/quality.py",
+    "redshiftlab/data/schema.py",
+    "redshiftlab/features/__init__.py",
+    "redshiftlab/features/physics.py",
+    "redshiftlab/features/preprocess.py",
+    "redshiftlab/splits/__init__.py",
+    "redshiftlab/splits/bundle.py",
+    "redshiftlab/splits/design.py",
+    "redshiftlab-0.1.0.dist-info/METADATA",
+    "redshiftlab-0.1.0.dist-info/WHEEL",
+    "redshiftlab-0.1.0.dist-info/entry_points.txt",
+    "redshiftlab-0.1.0.dist-info/RECORD"
+  ]
+}

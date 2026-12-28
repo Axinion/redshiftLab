@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "phase": "04",
+  "run_id": "phase04-baselines-v1",
+  "benchmark": "data/benchmarks/phase03-benchmark-v1",
+  "benchmark_manifest_sha256": "f3aacc36f8f5dae5341fa60cfd2dc7961cfd67034c78383fa0a3844240d316af",
+  "feature_sets": ["F1", "F0"],
+  "seeds": [17, 43, 101],
+  "source_condition": "moderate",
+  "source_membership": "matched_control",
+  "support": [0.001, 1.5],
+  "bins": 150,
+  "knn_candidates": [32, 64],
+  "leaf_candidates": [15, 31],
+  "max_iter": 80,
+  "learning_rate": 0.08,
+  "min_samples_leaf": 20,
+  "l2_regularization": 1.0,
+  "quantiles": [0.025, 0.05, 0.16, 0.5, 0.84, 0.95, 0.975],
+  "prediction_batch_rows": 256,
+  "bootstrap_seed": 271828,
+  "bootstrap_replicates": 200,
+  "resources": {
+    "threads": 1,
+    "max_process_rss_bytes": 4000000000,
+    "max_working_bytes": 5000000000,
+    "max_run_seconds": 7200,
+    "max_cell_seconds": 1800,
+    "max_artifact_bytes": 250000000
+  }
+}

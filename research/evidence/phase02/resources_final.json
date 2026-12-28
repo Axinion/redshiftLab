@@ -1,0 +1,25 @@
+{
+  "cache_logical_bytes": 529087993,
+  "data_artifact_logical_bytes": 3663435,
+  "free_disk_bytes": 112640000000,
+  "measurement_limits": "Logical file sizes can double-count hard-linked venv/cache content. Acquisition wall span includes client gaps; physics benchmark includes plotting/font-cache startup. No model/core-compute projection is validated.",
+  "new_dependencies_installed_this_phase": false,
+  "paid_resources_used": false,
+  "python_rss_aim_bytes": 4000000000,
+  "recorded_utc": "2026-12-25T09:44:24.853299+00:00",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 19841024,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "4ac3e0f4d18f9dba78801053982d732ea000ea26817139cddf4f71ae0b734f31"
+  },
+  "venv_logical_bytes": 512120346,
+  "working_data_artifact_cap_bytes": 5000000000
+}

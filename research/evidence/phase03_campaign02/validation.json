@@ -1,0 +1,33 @@
+{
+  "actual_role_counts": null,
+  "candidate_cells": 196,
+  "candidate_pilot_cell_intersection": [],
+  "created_utc": "2026-12-26T15:57:15.840935+00:00",
+  "final_test_manifest": null,
+  "fresh_frame_started": false,
+  "master_equals_supplied_original": true,
+  "new_diagnostic_bundles_verified": 8,
+  "outcome_and_parent_links_verified": true,
+  "phase03_gate": "blocked",
+  "phase04_started": false,
+  "pilot_reserved_cells": 37,
+  "preserved_historical_files": 641,
+  "real_benchmark_created": false,
+  "real_selection_counts": null,
+  "real_train_thresholds": null,
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": null,
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 24903680,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "580f77cc0c818d21ae6c109f01dddad51b6a89cd33b2f82498bf8ca727a7e233"
+  },
+  "source_and_lock_unchanged": true,
+  "status": "verified_access_failure_and_preservation_only"
+}

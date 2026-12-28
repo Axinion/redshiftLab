@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-28T02:53:29.230091+00:00",
+  "file_bytes_data_artifacts": 385354132,
+  "new_archive_bytes": 131325964,
+  "new_failed_http": 0,
+  "new_http_attempts": 678,
+  "new_physical_bytes": 233061095,
+  "scope": "Partial operational counters only; no outcome reads"
+}

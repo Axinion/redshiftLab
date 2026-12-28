@@ -1,0 +1,31 @@
+{
+  "counts": [
+    {
+      "identity_sign": "negative",
+      "objtype": "",
+      "source_galaxy_primary_rows": 2214
+    },
+    {
+      "identity_sign": "nonnegative",
+      "objtype": "BAD",
+      "source_galaxy_primary_rows": 5
+    },
+    {
+      "identity_sign": "negative",
+      "objtype": "SKY",
+      "source_galaxy_primary_rows": 6195
+    },
+    {
+      "identity_sign": "nonnegative",
+      "objtype": "SKY",
+      "source_galaxy_primary_rows": 2027
+    },
+    {
+      "identity_sign": "nonnegative",
+      "objtype": "TGT",
+      "source_galaxy_primary_rows": 29709
+    }
+  ],
+  "created_utc": "2026-12-28T02:36:13.271336+00:00",
+  "scope": "Source membership/identity audit only; no redshift values or prediction/test outcomes"
+}

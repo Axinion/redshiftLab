@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-26T19:55:22.027258+00:00",
+  "distinct_source_metadata_rows": 0,
+  "error": "AssertionError: ",
+  "fresh_rows": 0,
+  "full_source_extraction_or_core_resources_verified": false,
+  "global_order_or_cardinality_exhaustively_verified": false,
+  "navigation": [],
+  "objects": [],
+  "source_outcomes_read": 0,
+  "source_url": "https://desidata.s3.amazonaws.com/dr1/spectro/redux/iron/zcatalog/v1/zall-pix-iron.fits",
+  "status": "source_metadata_probe_partial_or_failed"
+}

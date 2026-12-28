@@ -1,0 +1,123 @@
+"""Offline audit of the bounded supplement probe; no network or new raw outputs."""
+import csv
+import io
+import json
+import math
+import struct
+from pathlib import Path
+import numpy as np
+from astropy.io import fits
+from astropy_healpix import HEALPix
+from astropy import units as u
+from redshiftlab.provenance import digest, verify_bundle
+
+root=Path.cwd()
+ev=root/'research/evidence/phase03_supplement04'
+plan=json.loads((root/'configs/phase03_supplement04.json').read_text())
+schema=json.loads((ev/'live_schema.json').read_text())
+join=json.loads((ev/'join_probe.json').read_text())
+requests=sorted((root/'data/raw').glob('phase03-supp04-http-[0-9][0-9][0-9]'))
+starts=sorted((root/'data/raw').glob('phase03-supp04-http-*-start'))
+assert len(requests)==len(starts)==80
+manifest=[verify_bundle(p) for p in requests]
+assert all(m['valid_transport'] and m['http_status']=='206' and m['curl_exit_code']==0 for m in manifest)
+assert sum(m['category']=='header' for m in manifest)==14
+assert sum(m['category']=='identity' for m in manifest)==61
+assert sum(m['category']=='pilot_row' for m in manifest)==5
+assert not any(m['category']=='partition_identity' for m in manifest)
+assert not (ev/'source_header_binding.json').exists()
+for p,m in zip(requests,manifest):
+    reserved=root/'data/raw'/(p.name+'-start')
+    verify_bundle(reserved)
+    assert digest((reserved/'manifest.json').read_bytes())==m['reservation_manifest_sha256']
+    req=json.loads((p/'request.json').read_text())
+    assert req==json.loads((reserved/'request.json').read_text())
+    assert len((p/'response.bin').read_bytes())==m['hi']-m['lo']+1
+assert len({m['etag'] for m in manifest})==1
+assert len({m['total_object_bytes'] for m in manifest})==1
+assert len({m['url'] for m in manifest})==1
+parts=[(m['lo'],(p/'response.bin').read_bytes()) for p,m in zip(requests,manifest) if m['category']=='header']
+parts.sort()
+assert [lo for lo,b in parts]==list(range(0,40320,2880))
+blob=b''.join(b for lo,b in parts)
+primary=fits.Header.fromstring(blob[:2880].decode('ascii'))
+hdr=fits.Header.fromstring(blob[2880:].decode('ascii'))
+assert primary['NAXIS']==0 and hdr['EXTNAME']=='TRACTORPHOT'
+assert hdr['TFIELDS']==183 and hdr['NAXIS1']==2117 and hdr['NAXIS2']==247803
+assert hdr['FILENSID']==4 and hdr['FILENEST'] and hdr['FILEHPIX']==100
+assert len(primary.tostring())+len(hdr.tostring())==40320
+assert digest(hdr.tostring().encode('ascii'))==schema['table_header_sha256']
+assert hdr['PCOUNT']==0, 'No heap data is used in the one-record independent decode'
+assert join['probe_rows']==5 and join['status']=='verified_exposed_probe' and not join['missing_photometry_fields']
+assert all(not a['differences'] for a in join['audit'])
+# Independent Astropy decoding of each cached record validates custom offsets/endian handling.
+max_coordinate_error=0.0
+all_fields=0
+for frozen,ref in zip(plan['probe_objects'],join['full_row_refs']):
+    p=root/'data/raw'/ref['bundle'];m=verify_bundle(p)
+    assert digest((p/'manifest.json').read_bytes())==ref['manifest_sha256']
+    assert m['expected_exposed_id']==frozen['target_id']==ref['target_id']
+    row_bytes=(p/'response.bin').read_bytes()
+    table_header=hdr.copy();table_header['NAXIS2']=1
+    # Discard original checksums in this in-memory one-row audit representation.
+    for card in ['CHECKSUM','DATASUM']:
+        if card in table_header:del table_header[card]
+    fixture=primary.tostring().encode('ascii')+table_header.tostring().encode('ascii')+row_bytes+b'\0'*((-len(row_bytes))%2880)
+    with fits.open(io.BytesIO(fixture),memmap=False,checksum=False) as hdus:
+        r=hdus[1].data[0]
+        assert int(r['TARGETID'])==frozen['target_id'] and int(r['LS_ID'])==frozen['ls_id']
+        assert (int(r['RELEASE']),int(r['BRICKID']),int(r['OBJID']))==(frozen['release'],frozen['brickid'],frozen['brick_objid'])
+        assert int(HEALPix(nside=4,order='nested').lonlat_to_healpix(float(r['RA'])*u.deg,float(r['DEC'])*u.deg))==100
+        old=next(v for v in csv.DictReader(io.StringIO((root/'data/raw'/frozen['pilot_bundle']/'response.csv').read_text())) if int(v['target_id'])==frozen['target_id'])
+        for canonical,source in join['mapping'].items():
+            current=r[source.upper()]
+            previous=old[canonical]
+            if isinstance(current,(np.floating,float)):
+                expected=float(previous)
+                assert math.isclose(float(current),expected,rel_tol=5e-6,abs_tol=1e-7)
+                if canonical in {'ra_deg','dec_deg'}:
+                    error=abs(float(current)-expected)
+                    max_coordinate_error=max(max_coordinate_error,error)
+                    assert error<=1e-9, 'Stricter double-precision coordinate check'
+            elif isinstance(current,(int,np.integer)):
+                assert int(current)==int(previous)
+            else:
+                assert str(current).strip()==previous.strip()
+            all_fields+=1
+# Each navigation read contains exactly one scalar int64, never photometry/labels.
+nav={}
+for p,m in zip(requests,manifest):
+    if m['category']!='identity':continue
+    assert m['response_body_bytes']==8 and m['identity_values']==1
+    rel=m['lo']-schema['data_start']-schema['columns']['targetid']['offset']
+    assert rel%schema['row_bytes']==0
+    nav[rel//schema['row_bytes']]=struct.unpack('>q',(p/'response.bin').read_bytes())[0]
+ordered=sorted(nav.items())
+assert len(nav)==61 and all(a[1]<b[1] for a,b in zip(ordered,ordered[1:]))
+for obj in join['full_row_refs']:
+    index=obj['row_index'];ident=obj['target_id']
+    assert nav[index]==ident and nav[index-1]<ident<nav[index+1]
+# Replay the exact binary-search branch decisions from cached identity bytes.
+for frozen,ref in zip(plan['probe_objects'],join['full_row_refs']):
+    lo=0;hi=schema['rows'];ident=frozen['target_id']
+    while lo<hi:
+        mid=(lo+hi)//2
+        assert mid in nav, 'Saved evidence must cover every replayed lookup'
+        if nav[mid]<ident:lo=mid+1
+        else:hi=mid
+    assert lo==ref['row_index'] and nav[lo]==ident
+before=json.loads((ev/'preservation_before.json').read_text())
+assert all((root/k).is_file() and digest((root/k).read_bytes())==v for k,v in before['files'].items())
+for parent in plan['parent_outcomes']:
+    p=root/'data/raw'/parent['bundle'];verify_bundle(p)
+    assert digest((p/'manifest.json').read_bytes())==parent['manifest_sha256']
+exposure=json.loads((root/'data/processed/phase02-physics-v2/development_exposure.json').read_text())
+reserved=set(exposure['excluded_from_future_final_test_pixels'])
+assert len(reserved)==37
+original=json.loads((root/'configs/phase03_acquisition.json').read_text())
+assert not reserved.intersection(original['pixels'])
+assert not (root/'data/raw/phase03-frame-v2').exists()
+assert not (root/'data/benchmarks/phase03-benchmark-v1').exists()
+assert digest((root/'RedshiftLab_Master_Project_Plan.md').read_bytes())==before['master_sha256']=='e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88'
+assert (root/'RedshiftLab_Master_Project_Plan.md').read_bytes()==Path('/Users/mihirpandya/Downloads/RedshiftLab_Master_Project_Plan.md').read_bytes()
+print(json.dumps({'status':'verified_supplement_schema_and_five_exposed_joins','http_attempts':80,'header_requests':14,'identity_requests':61,'full_rows':5,'compared_values':all_fields,'max_coordinate_difference_deg':max_coordinate_error,'downloaded_body_bytes':sum(m['response_body_bytes'] for m in manifest),'object_total_bytes':manifest[0]['total_object_bytes'],'historical_files_preserved':len(before['files']),'source_partition_navigation_executed':False,'fresh_rows':0,'actual_role_counts':None,'final_test_manifest':None},indent=2))

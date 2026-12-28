@@ -1,0 +1,283 @@
+{
+  "acquisition": {
+    "actual_rows": 10000,
+    "complete_cap": true,
+    "requested_rows": 10000,
+    "status": "success"
+  },
+  "ambiguous_rows_quarantined": 678,
+  "baseline_rows": 8020,
+  "development_redshift_histogram": {
+    "counts": [
+      71,
+      452,
+      541,
+      652,
+      758,
+      689,
+      461,
+      363,
+      208,
+      133,
+      90,
+      93,
+      87,
+      85,
+      87,
+      103,
+      137,
+      109,
+      77,
+      58,
+      34,
+      15,
+      13,
+      4,
+      5,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "edges": [
+      0.001,
+      0.050966666666666674,
+      0.10093333333333335,
+      0.15090000000000003,
+      0.2008666666666667,
+      0.25083333333333335,
+      0.30080000000000007,
+      0.3507666666666667,
+      0.4007333333333334,
+      0.45070000000000005,
+      0.5006666666666667,
+      0.5506333333333334,
+      0.6006000000000001,
+      0.6505666666666667,
+      0.7005333333333335,
+      0.7505000000000001,
+      0.8004666666666668,
+      0.8504333333333335,
+      0.9004000000000001,
+      0.9503666666666668,
+      1.0003333333333333,
+      1.0503,
+      1.1002666666666667,
+      1.1502333333333334,
+      1.2002000000000002,
+      1.2501666666666666,
+      1.3001333333333334,
+      1.3501,
+      1.4000666666666668,
+      1.4500333333333335,
+      1.5
+    ]
+  },
+  "duplicate_brick_key_groups": 7,
+  "duplicate_ls_id_groups": 7,
+  "duplicate_policy": "All ambiguous imaging keys quarantined; no arbitrary first match",
+  "feature_sets": {
+    "F0": {
+      "all_finite": true,
+      "all_missing_features": [],
+      "columns": 9,
+      "dtype": "float32",
+      "fit_role": "pilot_development",
+      "rows": 5327,
+      "softening_fallback_bands": []
+    },
+    "F1": {
+      "all_finite": true,
+      "all_missing_features": [],
+      "columns": 15,
+      "dtype": "float32",
+      "fit_role": "pilot_development",
+      "rows": 5327,
+      "softening_fallback_bands": []
+    },
+    "F2": {
+      "all_finite": true,
+      "all_missing_features": [],
+      "columns": 28,
+      "dtype": "float32",
+      "fit_role": "pilot_development",
+      "rows": 5327,
+      "softening_fallback_bands": []
+    }
+  },
+  "inclusion_probabilities": "unknown; no survey prevalence or representativeness claim",
+  "matched_rows": 10000,
+  "measurement_counts": {
+    "g": {
+      "invalid_or_masked": 673,
+      "negative_raw_flux": 9,
+      "nonpositive_valid_flux": 9,
+      "reference_invalid_or_masked": 0
+    },
+    "r": {
+      "invalid_or_masked": 670,
+      "negative_raw_flux": 0,
+      "nonpositive_valid_flux": 0,
+      "reference_invalid_or_masked": 0
+    },
+    "w1": {
+      "invalid_or_masked": 1006,
+      "negative_raw_flux": 341,
+      "nonpositive_valid_flux": 319,
+      "reference_invalid_or_masked": 170
+    },
+    "w2": {
+      "invalid_or_masked": 841,
+      "negative_raw_flux": 724,
+      "nonpositive_valid_flux": 711,
+      "reference_invalid_or_masked": 81
+    },
+    "z": {
+      "invalid_or_masked": 674,
+      "negative_raw_flux": 6,
+      "nonpositive_valid_flux": 6,
+      "reference_invalid_or_masked": 0
+    }
+  },
+  "membership_counts": {
+    "bgs": 4542,
+    "bgs_lrg_overlap": 312,
+    "elg": 1567,
+    "elg_only_quality_unavailable": 1563,
+    "lrg": 1315,
+    "lrg_elg_overlap": 1,
+    "neither_bgs_nor_lrg": 4455
+  },
+  "negative_flux_policy": "Retained when measurement valid; no positive-flux row cut",
+  "objtype_limitation": "OBJTYPE absent in Data Lab zpix; GALAXY/primary/quality proxy only",
+  "overlapping_rejection_counts": {
+    "ambiguous_imaging_identity": 678,
+    "bad_source_flags": 772,
+    "invalid_coordinates": 0,
+    "invalid_imaging_identity": 666,
+    "invalid_optical_measurement": 679,
+    "missing_optical_observations": 673,
+    "outside_redshift_support": 451,
+    "permissive_mask_rejected": 348,
+    "unknown_dr9_release": 666,
+    "unmatched_photometry": 0
+  },
+  "permissive_mask_bits": [
+    1,
+    10,
+    12,
+    13
+  ],
+  "photometric_system_counts": {
+    "N": 3465,
+    "S": 5869,
+    "unknown": 666
+  },
+  "program_counts": {
+    "bright": 5069,
+    "dark": 4931
+  },
+  "quality_scope": "Pilot DR1 BGS bright/faint or LRG reference; ELG-only QA unavailable",
+  "quality_sensitivity_baseline_counts": {
+    "deltachi2_gt15": 7947,
+    "deltachi2_gt40": 7647,
+    "deltachi2_gt9": 8020,
+    "published_class_specific": 5327
+  },
+  "raw_rows": 10000,
+  "reference_membership_counts": {
+    "is_bgs": 4345,
+    "is_elg": 4,
+    "is_lrg": 1290
+  },
+  "reference_photometric_system_counts": {
+    "N": 1899,
+    "S": 3428
+  },
+  "reference_program_counts": {
+    "bright": 4193,
+    "dark": 1134
+  },
+  "reference_rows": 5327,
+  "scientific_status": "Engineering/selection diagnostics on exposed pilot only; no models",
+  "selection_flow": [
+    {
+      "remaining": 10000,
+      "removed_at_step": 0,
+      "step": "raw_source_rows"
+    },
+    {
+      "remaining": 10000,
+      "removed_at_step": 0,
+      "step": "unmatched_photometry"
+    },
+    {
+      "remaining": 9334,
+      "removed_at_step": 666,
+      "step": "invalid_imaging_identity"
+    },
+    {
+      "remaining": 9322,
+      "removed_at_step": 12,
+      "step": "ambiguous_imaging_identity"
+    },
+    {
+      "remaining": 9322,
+      "removed_at_step": 0,
+      "step": "unknown_dr9_release"
+    },
+    {
+      "remaining": 9322,
+      "removed_at_step": 0,
+      "step": "invalid_coordinates"
+    },
+    {
+      "remaining": 8660,
+      "removed_at_step": 662,
+      "step": "bad_source_flags"
+    },
+    {
+      "remaining": 8335,
+      "removed_at_step": 325,
+      "step": "outside_redshift_support"
+    },
+    {
+      "remaining": 8330,
+      "removed_at_step": 5,
+      "step": "missing_optical_observations"
+    },
+    {
+      "remaining": 8326,
+      "removed_at_step": 4,
+      "step": "invalid_optical_measurement"
+    },
+    {
+      "remaining": 8020,
+      "removed_at_step": 306,
+      "step": "permissive_mask_rejected"
+    },
+    {
+      "remaining": 5327,
+      "removed_at_step": 2693,
+      "step": "published_bgs_lrg_quality"
+    }
+  ],
+  "strict_mask_bits": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+  ],
+  "strict_reference_rows": 4964,
+  "unique_targets": 10000,
+  "unmatched_rows": 0
+}

@@ -1,0 +1,34 @@
+{
+  "all_checks_passed": true,
+  "checks": {
+    "feature_columns_exclude_identity_labels_positions": true,
+    "reference_brick_keys_unique": true,
+    "reference_has_no_invalid_imaging_id": true,
+    "reference_imaging_ids_unique": true,
+    "reference_target_ids_unique": true
+  },
+  "input_manifest_sha256": "af18f6dcc2ac93089c5c1ee9a351075e2e4953086e7a49d7c11011cb756b94de",
+  "positive_duplicate_brick_groups": 1,
+  "positive_imaging_identity_rows": 2520,
+  "raw_duplicate_count_interpretation": "The pipeline conservatively flags all repeated keys, including 230 zero-ID placeholders. Its 232 ambiguous rows are those 230 invalid-imaging rows plus 2 rows sharing one positive imaging identity. These reasons overlap by design; they are not 232 distinct duplicated galaxies.",
+  "raw_release_counts": {
+    "0": 230,
+    "9010": 1564,
+    "9011": 946,
+    "9012": 10
+  },
+  "raw_rows": 2750,
+  "reference_negative_flux_counts": {
+    "g": 1,
+    "r": 0,
+    "w1": 4,
+    "w2": 6,
+    "z": 0
+  },
+  "reference_rows": 1353,
+  "source_vs_imaging_healpix64_mismatches_all": 0,
+  "source_vs_imaging_nside8_mismatches_valid_imaging": 0,
+  "valid_positive_duplicate_ls_groups": 1,
+  "valid_positive_duplicate_ls_rows": 2,
+  "zero_ls_id_rows": 230
+}

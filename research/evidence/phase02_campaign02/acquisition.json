@@ -1,0 +1,61 @@
+{
+  "bound_checks": {
+    "new_failures_within_cap": true,
+    "new_logical_strata_within_cap": true,
+    "new_rows_at_cap": true,
+    "response_bytes_within_cap": true,
+    "wall_time_within_cap": true
+  },
+  "campaign_seconds": 527.5173678750289,
+  "campaign_start_manifest_sha256": "bd277c00bf504999b72537e0776048fcebb49baf232e2e413a92328477db0067",
+  "data_artifact_logical_bytes": 13672431,
+  "failed_invocation_attempts_note": "Retryable HTTP502/timeouts used retry=1 (at most two transport attempts per invocation). Counts of successful attempts come from response metadata; no complete failed-body retention beyond excerpts is claimed.",
+  "free_disk_bytes": 113868800000,
+  "historical_initial_log_only_failure": 1,
+  "historical_persisted_failed_invocations": 20,
+  "log": {
+    "path": "artifacts/phase02_campaign02/acquisition.log",
+    "sha256": "92059642e699ed2ebfba46cd941d56260a5a2070a9617caffdb0287c74e798fa"
+  },
+  "logical_response_bytes_including_parent": 4024915,
+  "new_failed_invocations": 2,
+  "new_failure_records": [
+    {
+      "bundle": "phase02-pilot-v2-e000",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "manifest_sha256": "0dbe4640c0049dd5fcbfe1108c266e0659005219fb7c2a71b7df46e0a6b7264e"
+    },
+    {
+      "bundle": "phase02-pilot-v2-e001",
+      "error": "Bounded service request failed: HTTP 502 from official query service: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.28.0</center>\r\n</body>\r\n</html>\r\n",
+      "manifest_sha256": "1d69744529f95f7780fbc55b44aa4f23566444ad42302b86d462d8fdbd622d5b"
+    }
+  ],
+  "new_logical_batches": 49,
+  "new_response_bytes": 2921761,
+  "new_source_rows": 7250,
+  "new_successful_response_seconds_sum": 498.4196874569752,
+  "new_successful_transport_attempts": 50,
+  "nonempty_new_batches": 30,
+  "observed_failed_source_invocations_across_campaigns": 23,
+  "outcome": {
+    "batch_count": 70,
+    "bundle": "/Users/mihirpandya/Documents/ChatGPT/Projects/RedshiftLab/data/raw/phase02-pilot-v2",
+    "campaign_id": "phase02-pilot-v2",
+    "complete_cap": true,
+    "deadline_unix": 1798195583.019088,
+    "elapsed_seconds_this_process": 527.5173678750289,
+    "new_failed_invocations": 2,
+    "new_source_rows": 7250,
+    "new_successful_logical_batches": 49,
+    "parent_bundle": "phase02-pilot-v1",
+    "parent_manifest_sha256": "0587d8f333529c0438149916a9db019da9279659198e92336814f8e9415fc50b",
+    "row_count": 10000,
+    "status": "success"
+  },
+  "raw_index_manifest_sha256": "c5b5b1a967a1f1c20c584dec7e62846b617ddb25c96cba548573c52592cf8797",
+  "recorded_utc": "2026-12-25T10:12:26.657494+00:00",
+  "reused_source_rows": 2750,
+  "total_logical_batches": 70,
+  "total_source_rows": 10000
+}

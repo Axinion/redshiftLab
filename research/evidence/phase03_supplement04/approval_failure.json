@@ -1,0 +1,14 @@
+{
+  "action": "Create and execute the source metadata partition/index verification script through exec_command with require_escalated",
+  "automatic_review_outcome": "review_failed_usage_limit",
+  "budget_reset": false,
+  "campaign_deadline_utc": "2026-12-26T19:30:04.703601+00:00",
+  "deadline_elapsed_before_user_continue_was_processed": true,
+  "execution_status": "not_executed",
+  "network_invocations_caused": 0,
+  "no_approval_bypass_attempted": true,
+  "recorded_utc": "2026-12-26T19:48:37.350799+00:00",
+  "script_file_created": false,
+  "source_metadata_rows_read": 0,
+  "stated_reason": "Automatic approval review failed: usage limit reached; action was not executed because automatic approval review could not be completed. This is a review failure, not a determination that the action is unsafe."
+}

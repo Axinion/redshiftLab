@@ -1,0 +1,8 @@
+{
+  "correction": "Check only source-distribution root data/artifacts/.venv prefixes.",
+  "error_type": "AssertionError",
+  "failing_predicate": "not any('/'+f+'/' in n for n in t.getnames() for f in ('data','artifacts','.venv'))",
+  "reason": "Overbroad test matched the legitimate src/redshiftlab/data Python package. Build and source-byte comparisons passed. No dataset or source was altered.",
+  "status": "failed_check_then_corrected",
+  "utc": "2026-12-28T09:18:49.294916+00:00"
+}

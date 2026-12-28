@@ -1,0 +1,14 @@
+{
+  "retrieved_date": "2026-12-25",
+  "source_url": "https://github.com/desihub/desitarget/blob/main/py/desitarget/data/targetmask.yaml",
+  "github_blob_sha": "526cf3e6ea49c8f48be081d2947b533a1306d6b0",
+  "encoding": "utf-8",
+  "used_definitions": [
+    "    - [LRG,         0, \"LRG\",                    {obsconditions: DARK}]",
+    "    - [ELG,         1, \"ELG\",                    {obsconditions: DARK}]",
+    "    - [QSO,         2, \"QSO\",                    {obsconditions: DARK}]",
+    "    - [BGS_ANY,             60, \"Any BGS bit is set\",                                {obsconditions: IGNORE}]",
+    "    - [BGS_FAINT,           0, \"BGS faint targets\",                     {obsconditions: BRIGHT}]",
+    "    - [BGS_BRIGHT,          1, \"BGS bright targets\",                    {obsconditions: BRIGHT}]"
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "checks": [
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "check",
+        "src",
+        "tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.03682199999457225,
+      "output": "All checks passed!\n",
+      "peak_child_rss_bytes_cumulative": 17022976
+    },
+    {
+      "command": [
+        ".venv/bin/ruff",
+        "format",
+        "--check",
+        "src",
+        "tests"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.009226583002600819,
+      "output": "27 files already formatted\n",
+      "peak_child_rss_bytes_cumulative": 17268736
+    },
+    {
+      "command": [
+        ".venv/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "--junitxml=artifacts/phase02/pytest.xml"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 14.7213255839888,
+      "output": "........................................................................ [ 93%]\n.....                                                                    [100%]\n77 passed in 14.42s\n",
+      "peak_child_rss_bytes_cumulative": 248053760
+    },
+    {
+      "command": [
+        "uv",
+        "sync",
+        "--locked",
+        "--offline"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.07489741704193875,
+      "output": "Resolved 32 packages in 13ms\nChecked 31 packages in 5ms\n",
+      "peak_child_rss_bytes_cumulative": 248053760
+    },
+    {
+      "command": [
+        "uv",
+        "build",
+        "--offline",
+        "--out-dir",
+        "artifacts/phase02/dist"
+      ],
+      "exit_code": 0,
+      "elapsed_seconds": 0.6666395000065677,
+      "output": "Building source distribution...\nBuilding wheel from source distribution...\nSuccessfully built artifacts/phase02/dist/redshiftlab-0.1.0.tar.gz\nSuccessfully built artifacts/phase02/dist/redshiftlab-0.1.0-py3-none-any.whl\n",
+      "peak_child_rss_bytes_cumulative": 248053760
+    }
+  ],
+  "all_passed": true,
+  "measurement_note": "Darwin ru_maxrss is bytes; cumulative maximum across child processes, not per-command isolated RSS"
+}

@@ -1,0 +1,19 @@
+{
+  "elapsed_seconds": 0.5372247910127044,
+  "original_processed_snapshot_reproduction": {
+    "kind": "physics_pilot",
+    "reference_rows": 1353,
+    "row_count": 2750,
+    "scope": "Offline raw/query/join/physics/QA/feature reproduction",
+    "status": "verified"
+  },
+  "recorded_utc": "2026-12-25T10:13:03.547232+00:00",
+  "scope": "Final-code offline reproduction of original processed snapshot; package inventory only",
+  "wheel": "artifacts/phase02_campaign02/dist/redshiftlab-0.1.0-py3-none-any.whl",
+  "wheel_code_matches_final_source": {
+    "redshiftlab/data/campaign.py": true,
+    "redshiftlab/data/pilot.py": true,
+    "redshiftlab/pipeline.py": true
+  },
+  "wheel_sha256": "63cbb2040a71971d543800d2c4697fabe9828d8caeeb169faa9cbf7b8045ba4c"
+}
