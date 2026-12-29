@@ -1,0 +1,40 @@
+{
+  "calibration_performed": false,
+  "cap_reselected": false,
+  "config": "configs/phase07_v2.json",
+  "deferred": [
+    "severe/support-gap fitted comparisons",
+    "natural South-to-North",
+    "tomography",
+    "relative-error floor",
+    "full lensing kernel/shear",
+    "parameter inference",
+    "final test"
+  ],
+  "density_stacks": 36,
+  "estimators": 93,
+  "final_test_state": "closed",
+  "labels_used": [
+    "validation"
+  ],
+  "numerics_manifest_sha256": "19f7b29f77f66d9a728644e7be2f50db791910329fdb3e061f894002056b58ea",
+  "phase": "07",
+  "phase06_comparison_manifest_sha256": "1250c5ee1df29955b25a272208399c442ab174adda1c67b53df0ab8d13dad329",
+  "phase08_started": false,
+  "point_histograms": 57,
+  "population_weights": "uniform",
+  "primary_bins": 150,
+  "primary_lens_step": 0.01,
+  "protocol": "research/phase07_protocol.md",
+  "refinements": [
+    300,
+    600
+  ],
+  "run": "artifacts/phase07-population-v2",
+  "run_manifest_sha256": "457c2f83a8629f5e9212d6e3fb72e29c892784e86289a98085b29f18f9e87c02",
+  "scope": "Validation development; not a cosmological measurement",
+  "sky_blocks": 8,
+  "status": "acceptance_passed_awaiting_review",
+  "training_performed": false,
+  "validation_objects": 9017
+}

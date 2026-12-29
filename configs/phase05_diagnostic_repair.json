@@ -1,0 +1,11 @@
+{
+  "kind": "diagnostic_roundoff_replay",
+  "max_campaign_artifact_bytes": 250000000,
+  "original_deadline_utc": "2026-12-29T02:54:42.700526+00:00",
+  "original_start_utc": "2026-12-29T00:54:42.700526+00:00",
+  "parent": "artifacts/phase05-density-v1",
+  "parent_manifest_sha256": "b25ca9feffc7e0a826c850f48a0dc1b9c9ed4557c4b8fcac64f7d293f0621596",
+  "phase": "05",
+  "run_id": "phase05-density-v2",
+  "version": 1
+}

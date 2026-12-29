@@ -1,0 +1,18 @@
+{
+  "campaign": "phase08-final-v1",
+  "config": "configs/phase08.json",
+  "gate_evidence": "research/evidence/phase08/final_validation.json",
+  "gate_scope": "authorized completed comparisons only; severe/gap/natural transfer remain deferred",
+  "individual_records": 72,
+  "phase": "08",
+  "phase09_started": false,
+  "population_estimators": 93,
+  "protocol": "research/phase08_protocol.md",
+  "run_manifest_sha256": "f0a0e67de9ca40d484577cdd81151c921711d0de0268d83f6616071ab16350d7",
+  "source_tree_sha256": "5e5c28ae4fba13b1c6cf92c1b48474b96ba4aed2650f60a000178c2870cfed1f",
+  "status": "scientific_checks_passed",
+  "test_objects": 9374,
+  "test_sky_blocks": 8,
+  "test_state": "exposed once in registered locked final campaign; no scientific tuning",
+  "training_performed": false
+}

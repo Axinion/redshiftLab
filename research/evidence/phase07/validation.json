@@ -1,0 +1,64 @@
+{
+  "cohorts": 9,
+  "created_utc": "2026-12-29T07:10:38.129559+00:00",
+  "empty_estimator_cohorts": 279,
+  "estimators": 93,
+  "final_test_state": "closed",
+  "historical_files_checked": 71428,
+  "historical_mismatches": [],
+  "labels_used": [
+    "validation"
+  ],
+  "lock_unchanged": true,
+  "master_unchanged": true,
+  "max_lens_refinement_integral_change": 3.003005626642241e-05,
+  "max_mass_sum_error": 1.1102230246251565e-15,
+  "max_quadrature8_16_error": 1.6209256159527285e-14,
+  "max_reference_grid_direct_g_difference": 0.000370381046538526,
+  "max_source_refinement_g_change": 0.00825486584286101,
+  "numerics_manifest_sha256": "a56647d362a3168c613748fe42da0131dee9f0d67e3cca05e1f76cb54cee47b1",
+  "paired_records": 480,
+  "phase": "07",
+  "phase06_comparison_manifest_sha256": "1250c5ee1df29955b25a272208399c442ab174adda1c67b53df0ab8d13dad329",
+  "phase08_started": false,
+  "phase_artifact_bytes": 33529741,
+  "replay": {
+    "current_source_tree_sha256": "e5f667388b69f6ae47a1f6c8c165494a20b880bcf2eae1f25223d2088567f444",
+    "estimators_replayed": 93,
+    "exact_source_snapshot": true,
+    "final_test_state": "closed",
+    "kind": "phase07_population_run",
+    "labels_used": [
+      "validation"
+    ],
+    "profile_only": false,
+    "recorded_source_tree_sha256": "e5f667388b69f6ae47a1f6c8c165494a20b880bcf2eae1f25223d2088567f444",
+    "status": "verified",
+    "training_performed": false
+  },
+  "representations": {
+    "density_stack": 36,
+    "point_histogram": 57
+  },
+  "run_manifest_sha256": "f9e38b5f623e2324881f4e28ec2b51df2190640e8b13393246d31b3424aa096e",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": "91f04f054bbf734a53c5f5fc13a081fe27d2df7d",
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 561872896,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "e5f667388b69f6ae47a1f6c8c165494a20b880bcf2eae1f25223d2088567f444"
+  },
+  "scope": "Validation acceptance; no hypothesis confirmation or cosmological measurement",
+  "source_matches_prospective_freeze": true,
+  "status": "passed",
+  "storage": {
+    "allocated_file_bytes": 3682996224,
+    "logical_bytes": 3439504270
+  }
+}

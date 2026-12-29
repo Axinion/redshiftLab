@@ -1,0 +1,17 @@
+{
+  "B3_scaled_seconds": 58.61139923650772,
+  "assumptions": "2x linear CPU scaling plus verification allowance; engineering estimate, enforcement remains active during full run. Profile scores never tune design.",
+  "budget_RSS_bytes": 4000000000,
+  "budget_seconds": 7200,
+  "conservative_projected_stage_seconds": 884.2939888547693,
+  "created_utc": "2026-12-29T03:12:33.330248+00:00",
+  "max_epoch_linear_MDN_seconds": 202.2912958263159,
+  "profile_elapsed_seconds": 61.07004308397882,
+  "profile_peak_rss_bytes": 251035648,
+  "ratio_scaled_seconds": 60.70927782257159,
+  "status": "passed",
+  "working_storage": {
+    "allocated_file_bytes": 3472523264,
+    "logical_bytes": 3230742148
+  }
+}

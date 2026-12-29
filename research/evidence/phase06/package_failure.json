@@ -1,0 +1,9 @@
+{
+  "cause": "--no-build-isolation selected the project runtime environment, which does not contain hatchling. The build-system already declares hatchling==1.33.0.",
+  "created_utc": "2026-12-29T03:26:18.602229+00:00",
+  "failed_log": "artifacts/phase06/build.log",
+  "kind": "local_packaging_invocation_failure",
+  "resolution": "Use the normal isolated offline build with the already cached declared backend; retain original log/output directory. No scientific refit, dependency specification/lock change or network download.",
+  "retry_log": "artifacts/phase06/build-v2.log",
+  "scope": "Packaging verification only"
+}

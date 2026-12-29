@@ -129,3 +129,68 @@ Replay requires all pinned parent outcomes/checkpoints and range reservations/re
 ## Phase04 implemented development path
 
 Frozen benchmark → existing train/validation role loaders and closed-read audit → selected-source-only PhotometryPreprocessor → B0/B1/B2/B3 bounded candidates → validation selection → JSON/NPZ state and validation predictions → offline numerical replay/aggregate report. models/baselines.py owns numerical adapters and serialization; models/experiment.py owns plan/roles/budgets/campaign/replay; evaluation/baselines.py owns named point, quantile and paired block development metrics. sklearn/threadpoolctl were already locked dependencies; no new installation. IDs/groups are alignment/diagnostics only. Test/callibration/adaptation outcomes stay closed. See [Phase04 handoff](phase04.md) for actual implemented scope and pinned numerical contracts.
+
+
+## Phase05 implemented probability path
+
+Frozen role loaders → selected-training-only PhotometryPreprocessor → models/density.py truncated-mixture MLP → native likelihood/CDF/quantiles and normalized bin masses → evaluation/density.py exact within-bin CRPS, named NLL/PIT/quantile diagnostics → models/probabilistic.py candidate/group/grid/closed-role campaign and replay. probability.py handles explicitly bounded CDF roundoff with masks. The one-observation original PIT omission is archived; v2 reuses every trained state and has a hash-bound v1 parent. No calibration/ratio/population/cosmology component is enabled. [Probability conventions](probability.md) and [Phase05 handoff](phase05.md) describe implemented behavior and real gate evidence.
+
+
+## Phase06 implemented calibration and mitigation path
+
+```mermaid
+flowchart TD
+  A[Frozen selected training X and z] --> B[Source-only preprocessing]
+  C[Adaptation X only] --> D[Three whole-block classifier / Platt / held-out rotations]
+  B --> D
+  D --> E[Out-of-fold source ratios and raw/cap5/cap20 weights]
+  E --> F[Weighted P1 fits and validation cap selection]
+  B --> G[Moderate-source B3 quantile fits]
+  F --> H[Immutable predictor and comparison-policy freeze]
+  G --> H
+  H --> I[Scoped calibration-label grant]
+  I --> J[B2 residual and B3 global/group CQR thresholds]
+  J --> K[Immutable threshold freeze]
+  K --> L[Validation assessment and numeric replay]
+  L --> M[Final comparison freeze / Phase06 stop]
+```
+
+`calibration/ratios.py` owns class-prior-corrected numeric classifiers, independent logistic probability calibration, fold maps, ratios and weight summaries. `models/density.py` supports globally normalized sample weights. `calibration/intervals.py` owns corrected ranks and interval states, including honest unbounded ranks and explicit sparse-group fallback. `calibration/access.py` owns purpose-scoped label grants and read auditing. `calibration/workflow.py`, `mitigation.py`, `fit.py` and `reproduce.py` own bounded plans, seals, Stage A/Stage B and no-predictor-refit replay. No new package, acquisition route or service is introduced. Source snapshots and exact historical fitted files remain immutable; compatibility replay reports newer source identity explicitly. See [method conventions](calibration.md). Final-test and adaptation redshifts stay closed.
+
+
+## Phase07 implemented population and geometry path
+
+```mermaid
+flowchart TD
+  A[Frozen comparison/model hashes] --> B[Validation-only access guard]
+  B --> C[Identical IDs, sky blocks, cohorts and uniform evaluation weights]
+  C --> D[Reference histogram / point histogram / valid density stack]
+  D --> E[Exact piecewise-uniform population metrics]
+  D --> F[Fixed flat-cosmology foreground-aware bin quadrature]
+  F --> G[Source/lens-grid convergence and direct-reference checks]
+  E --> H[Paired whole-block statistics and seed-mean metrics]
+  G --> H
+  H --> I[Numeric replay / figures / immutable numerical freeze / Phase07 stop]
+```
+
+`cosmology/population.py` owns mass contracts, histograms/stacks, exact within-bin W1 and block sufficient statistics. `cosmology/geometry.py` owns the unitful Astropy reference and dimensionless kernels/curve integration. `diagnostics.py` owns paired assessment summaries; `inputs.py` owns pinned existing comparisons and inference-only inputs; `access.py` forbids nonvalidation value reads; `workflow.py` owns bounded execution, freeze and replay. No model/calibrator training or new data/service/dependency is introduced. [Conventions](population_geometry.md) distinguish point histograms, densities, intervals, geometric proxy and their numerical/uncertainty limits.
+
+
+Phase07 provenance correction: a Phase06-specific seal helper supplies phase06 unless its caller overrides the metadata. Phase07 now explicitly supplies phase07, checks full/profile tags in integration tests and rejects mismatched replay. Original v1 remains archived; corrected v2 scientific arrays/metrics equal v1. The same explicit override is required for the review manifest and any later caller. See research/phase07_metadata_repair.md; no estimator/numerical comparison changed.
+
+
+## Phase08 implemented locked final path
+
+```mermaid
+flowchart TD
+  A[Pinned models/comparisons/numerics] --> B[Synthetic tests and validation-only resource profile]
+  B --> C[Immutable source/protocol/preflight and campaign opening]
+  C --> D[Scoped test covariates, inference only, no-fit guard]
+  D --> E[Seal 57 model and 15 calibrated outputs]
+  E --> F[Prediction freeze verifies before one test-label read]
+  F --> G[Sealed outcomes and fixed individual/population analysis]
+  G --> H[Paired sky-block uncertainty, all seeds/cohorts and failures]
+  H --> I[Exact cache replay, preservation/package audit, Phase08 stop]
+```
+
+`evaluation/final_access.py` isolates identity verification and prospective X/Y grants; default role loaders remain unchanged. `final_inputs.py` pins the accepted matrix, numerical plan and cohorts. `final_metrics.py` preserves nonlinear resampling and extended-real likelihood/interval status. `final_summary.py` averages per-seed metrics and paired contrasts. `final_workflow.py` forbids fits, seals predictions before labels and replays cached outcomes; it reuses unchanged Phase07 population/geometry methods. `final_report.py` renders the prespecified local tables/plots. No service, data source or dependency is added. The holdout is now exposed; further development must preserve that fact.

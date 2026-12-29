@@ -1,0 +1,66 @@
+{
+  "clean_directory_wheel": {
+    "import": true,
+    "no_files_created": true,
+    "phase08_report_rejected": true,
+    "population_dry_run": true,
+    "test_rejected": true
+  },
+  "commit_or_push_performed": false,
+  "created_utc": "2026-12-29T07:29:15.496604+00:00",
+  "final_test_state": "closed",
+  "format": "passed",
+  "historical_files_checked": 71428,
+  "historical_mismatches": [],
+  "lint": "passed",
+  "lock_unchanged": true,
+  "master_unchanged": true,
+  "offline_tests": {
+    "log": "artifacts/phase07/tests-repair-final.log",
+    "passed": 136
+  },
+  "package_private_data_or_artifacts": false,
+  "packages": {
+    "artifacts/phase07/dist-v2/redshiftlab-0.1.0-py3-none-any.whl": {
+      "bytes": 144058,
+      "sha256": "331acdfc1cee75d8fa1c364dda55e0351a4f56758fd8b9d79832b75579766f93"
+    },
+    "artifacts/phase07/dist-v2/redshiftlab-0.1.0.tar.gz": {
+      "bytes": 544980,
+      "sha256": "dc3a8fdc07925c4c2884202432cfca25773161892546591627aee192c4454588"
+    }
+  },
+  "phase": "07",
+  "phase06_comparison_unchanged": true,
+  "phase08_started": false,
+  "phase_artifact_bytes_before_final_seal": 68811287,
+  "phase_evidence_bytes": 12296540,
+  "retained_failures": [
+    "phase07-wide-bin-check-failure",
+    "phase07-phase-tag-failure"
+  ],
+  "review_manifest_sha256": "b67f6fcaa3821ee500315a500e4c568d6c02b6e6181031ca2e2a37213ed70a66",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": "91f04f054bbf734a53c5f5fc13a081fe27d2df7d",
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 207601664,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "f6976535a8e1d5791f6d1efb1dc93d980c7b72f64055b4c710c8392d53d91aeb"
+  },
+  "scientific_arrays_equal_to_v1": 15057,
+  "sdist_files_byte_matched": 299,
+  "source_matches_repair_freeze": true,
+  "status": "passed",
+  "storage_before_final_seal": {
+    "allocated_file_bytes": 3719426048,
+    "logical_bytes": 3474797523
+  },
+  "validation_v2_sha256": "ac571038ca84a16cdfe9c2d36d20dd670b150462098a22e36fe715c59e20656f",
+  "wheel_source_files_byte_matched": 47
+}

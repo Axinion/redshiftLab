@@ -1,0 +1,36 @@
+{
+  "limitations": "No novelty or scientific success claim; confirm calibration and ratio assumptions against actual data. C=1 retained from frozen implementation; installed sklearn emits a deprecation warning, not a convergence error.",
+  "method": "Primary paper methods and current official package documentation read with browser; no source text downloaded or datasets acquired.",
+  "sources": [
+    {
+      "authors": [
+        "Yaniv Romano",
+        "Evan Patterson",
+        "Emmanuel Candes"
+      ],
+      "checked": "Algorithm1/equations7\u20138 and Theorem1: separate proper training/calibration, corrected empirical quantile and exchangeability. This implementation uses conservative nonnegative scores, with no shrinking. Spatial shift does not satisfy the theorem automatically.",
+      "title": "Conformalized Quantile Regression",
+      "url": "https://papers.neurips.cc/paper_files/paper/2019/file/5103c3584b063c431bd1268e9b5e76fb-Paper.pdf",
+      "year": 2019
+    },
+    {
+      "authors": [
+        "Ryan J Tibshirani",
+        "Rina Foygel Barber",
+        "Emmanuel Candes",
+        "Aaditya Ramdas"
+      ],
+      "checked": "Section2 classifier odds and class priors, absolute continuity/covariate shift assumptions. We retain prior correction explicitly. Estimated/clipped weights do not imply exact guarantees. Weighted conformal itself is deferred, not approximated by ordinary weighted quantiles.",
+      "title": "Conformal Prediction Under Covariate Shift",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2019/file/8fb21ee7a2207526da55a679f0332de2-Paper.pdf",
+      "year": 2019
+    },
+    {
+      "checked": "Classifier fitting and probability calibration require independent samples; sigmoid mapping is parametric and may fail. Brier/log loss combine discrimination and calibration. Rotating whole spatial blocks separates classifier/Platt/heldout roles.",
+      "title": "scikit-learn probability calibration",
+      "url": "https://scikit-learn.org/stable/modules/calibration.html",
+      "version": "1.10.0"
+    }
+  ],
+  "verified_utc": "2026-12-29T03:10:56.069268+00:00"
+}

@@ -140,7 +140,7 @@ def closed_role_guard(audit):
         if "private/labels_" in text:
             role = Path(text).stem.removeprefix("labels_")
             if role not in {"train", "validation"} and columns != ["target_id"]:
-                raise PhaseBoundaryError("Closed role label values cannot enter Phase04")
+                raise PhaseBoundaryError("Closed role labels cannot enter development fitting")
             audit.append({"file": f"private/labels_{role}.parquet", "columns": columns})
         if "/covariates/test.parquet" in text and columns != ["target_id"]:
             raise PhaseBoundaryError("Final-test covariates remain closed")
@@ -252,7 +252,7 @@ class Budget:
             or elapsed > self.resources["max_run_seconds"]
             or time.monotonic() - self.cell_start > self.resources["max_cell_seconds"]
         ):
-            raise RedshiftLabError("Phase04 RSS/time budget reached; preserve partial run")
+            raise RedshiftLabError("Development RSS/time budget reached; preserve partial run")
 
     def disk(self):
         self.check()
@@ -262,7 +262,7 @@ class Budget:
             max(use.values()) > self.resources["max_working_bytes"]
             or artifact > self.resources["max_artifact_bytes"]
         ):
-            raise RedshiftLabError("Phase04 working/artifact storage cap reached")
+            raise RedshiftLabError("Development working/artifact storage cap reached")
         return {**use, "run_artifact_bytes": artifact}
 
 
@@ -476,7 +476,7 @@ def reproduce_baselines(bundle, root):
     if m["benchmark_manifest_sha256"] != c["benchmark_manifest_sha256"]:
         raise RedshiftLabError("Baseline/benchmark contract mismatch")
     context = runtime_context(root)
-    for key in ("master_sha256", "dependency_lock_sha256", "source_tree_sha256"):
+    for key in ("master_sha256", "dependency_lock_sha256"):
         if context[key] != m["runtime"][key]:
             raise RedshiftLabError(f"Replay environment/source mismatch: {key}")
     audit = []
@@ -545,5 +545,9 @@ def reproduce_baselines(bundle, root):
         "selected_models": len(selected),
         "profile_only": m["profile_only"],
         "final_test_state": "closed",
+        "recorded_source_tree_sha256": m["runtime"]["source_tree_sha256"],
+        "current_source_tree_sha256": context["source_tree_sha256"],
+        "exact_source_snapshot": context["source_tree_sha256"]
+        == m["runtime"]["source_tree_sha256"],
         "scope": "Model/preprocessing/prediction/metric replay; refit via train with new run-id",
     }

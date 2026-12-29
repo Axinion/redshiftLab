@@ -1,0 +1,13 @@
+{
+  "acceptance_manifest_sha256": "0389700c8186ce67281c605ef0936d204e6fa80c9e54df50113e523f29a7b4b9",
+  "created_utc": "2026-12-29T03:29:21.210229+00:00",
+  "final_test_state": "closed",
+  "phase07_started": false,
+  "phase_artifact_bytes": 176439434,
+  "phase_evidence_bytes": 12262068,
+  "status": "passed",
+  "storage": {
+    "allocated_file_bytes": 3648589824,
+    "logical_bytes": 3405974529
+  }
+}

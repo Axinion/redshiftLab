@@ -1,0 +1,7 @@
+{
+  "kind": "synthetic_wide_bin_quadrature_check",
+  "observed_max_order8_order16_difference": 1.15896285e-08,
+  "resolution": "Retain the broad-bin discrepancy; verify broad bins using16/32 and separately verify8/16 on the actual150-bin production grid. No science data, method choice, threshold or outcome was changed.",
+  "scope": "Engineering test used bins as wide as0.8 redshift, whereas production uses width<=.01. Finite8-point Gauss quadrature has no universal1e-10 guarantee for arbitrary bins.",
+  "utc": "2026-12-29T06:59:09.473919+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "access_history": [
+    "initial restricted-network git fetch failed DNS resolution",
+    "network-enabled native git fetch succeeded with existing configuration; remote main matched local HEAD"
+  ],
+  "branch": "main",
+  "created_utc": "2026-12-29T08:58:26.269071+00:00",
+  "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+  "format": "passed",
+  "historical_scientific_manifests_rewritten": false,
+  "ignored_local_archive": [
+    "data/",
+    "artifacts/",
+    ".venv/",
+    ".cache/",
+    "research/evidence/**/preservation_before.json"
+  ],
+  "lint": "passed",
+  "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+  "phase09_authorized": false,
+  "post_export_changes": "README publication clarification and this preflight only; source/tests/config bytes unchanged",
+  "repository": "https://github.com/Axinion/redshiftLab",
+  "scientific_state": "Phase08 gate passed for frozen completed comparisons; final holdout exposed; severe/gap/natural transfer deferred",
+  "scope": "source/protocols/synthetic tests/handoffs/compact evidence through Phase08",
+  "secret_pattern_findings": [],
+  "source_matches_phase08_acceptance": true,
+  "source_only_export_tests": {
+    "elapsed_seconds": 40.99,
+    "existing_locked_environment_reused": true,
+    "log_sha256": "11eb21a478bf9733649f9c3eae414734b2a11afb4e252f3c7604e2e550539c19",
+    "passed": 138,
+    "survey_data_or_artifact_archives_present": false,
+    "warnings": 21
+  },
+  "source_tree_sha256": "5e5c28ae4fba13b1c6cf92c1b48474b96ba4aed2650f60a000178c2870cfed1f",
+  "staged_bytes_matched_working_files_at_export": true,
+  "status": "ready_for_commit_and_push",
+  "tested_export_bytes": 3283683,
+  "tested_export_files": 322,
+  "tested_export_tree": "fab0a3322e7bc76fa15a2cfdb0cecac36cf5d6a2",
+  "transport": "native Git HTTPS; existing authentication; no force push"
+}

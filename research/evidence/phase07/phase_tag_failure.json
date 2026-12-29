@@ -1,0 +1,13 @@
+{
+  "affected": [
+    "artifacts/phase07-profile-v1/manifest.json",
+    "artifacts/phase07-population-v1/manifest.json"
+  ],
+  "bounds": "Preserve both generations within200MB new phase outputs,4GB RSS,5GB working and original7200-second cumulative execution allowance.",
+  "created_utc": "2026-12-29T07:19:01.385288+00:00",
+  "error": "Shared Phase06 seal helper supplied phase06 unless explicitly overridden; the Phase07 kind/config and numerical results are correct, manifest phase tag is wrong.",
+  "final_test_state": "closed",
+  "kind": "phase07_provenance_phase_tag_failure",
+  "preservation": "All originals, first acceptance/report/package and e5f667... source freeze remain intact.",
+  "repair": "Explicit phase07 override, regression assertion, new v2 run IDs/config/freeze; recompute diagnostics without any model/ratio/calibrator fit, compare all scientific arrays/metrics against v1. Reuse unchanged inputs/models/caps/numerical conventions."
+}

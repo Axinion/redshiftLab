@@ -1,0 +1,12 @@
+{
+  "corrected_diagnostics": "artifacts/phase05-density-v2",
+  "corrected_manifest_sha256": "96178f1ad900c0f9f9b548f6414514b8b783b73b0c61e15bab50fe3b2030d3b6",
+  "diagnostic_parent_manifest_sha256": "b25ca9feffc7e0a826c850f48a0dc1b9c9ed4557c4b8fcac64f7d293f0621596",
+  "diagnostic_repair_training_performed": false,
+  "final_test_state": "closed",
+  "original_fit": "artifacts/phase05-density-v1",
+  "phase": "05",
+  "phase06_authorized": false,
+  "plan": "configs/phase05.json",
+  "status": "validation_complete_review_pending"
+}

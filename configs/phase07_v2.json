@@ -1,0 +1,71 @@
+{
+  "baseline": "artifacts/phase04-baselines-v1",
+  "baseline_manifest_sha256": "042e83cc13504bdb414d6f434e42aeae8a33a10a38479298eb6ab99db1ebaf20",
+  "benchmark": "data/benchmarks/phase03-benchmark-v1",
+  "benchmark_manifest_sha256": "f3aacc36f8f5dae5341fa60cfd2dc7961cfd67034c78383fa0a3844240d316af",
+  "bins": [
+    150,
+    300,
+    600
+  ],
+  "bootstrap_replicates": 200,
+  "bootstrap_seed": 271828,
+  "calibration": "artifacts/phase06-calibration-v1",
+  "calibration_manifest_sha256": "c3bd4d32a5a071ee5d9efa5f51015e86aaa2a701262c23f7cd772cae5a7cd305",
+  "comparison_freeze": "data/raw/phase06-calibration-v1-comparison",
+  "comparison_freeze_manifest_sha256": "1250c5ee1df29955b25a272208399c442ab174adda1c67b53df0ab8d13dad329",
+  "cosmology": {
+    "H0_km_s_Mpc": 70.0,
+    "Om0": 0.3,
+    "Tcmb0_K": 0.0
+  },
+  "density_reference": "artifacts/phase05-density-v2",
+  "density_reference_manifest_sha256": "96178f1ad900c0f9f9b548f6414514b8b783b73b0c61e15bab50fe3b2030d3b6",
+  "feature_sets": [
+    "F1",
+    "F0"
+  ],
+  "lens_grid": {
+    "maximum": 0.8,
+    "minimum": 0.05,
+    "primary_step": 0.01,
+    "steps": [
+      0.01,
+      0.005,
+      0.0025
+    ]
+  },
+  "mass_tolerance": 1e-12,
+  "phase": "07",
+  "population_weights": "uniform",
+  "predictors": "artifacts/phase06-predictors-v1",
+  "predictors_manifest_sha256": "f6914c6310bc2663462a7a51df40f1a005dd313ab72ba628efae7ec278d9cff1",
+  "primary_bins": 150,
+  "quadrature_orders": [
+    8,
+    16
+  ],
+  "quadrature_tolerance": 1e-10,
+  "relative_error": "deferred",
+  "resources": {
+    "max_artifact_bytes": 200000000,
+    "max_cell_seconds": 1800,
+    "max_process_rss_bytes": 4000000000,
+    "max_run_seconds": 7200,
+    "max_working_bytes": 5000000000,
+    "threads": 1
+  },
+  "role": "validation",
+  "run_id": "phase07-population-v2",
+  "seeds": [
+    17,
+    43,
+    101
+  ],
+  "support": [
+    0.001,
+    1.5
+  ],
+  "tomography": "deferred",
+  "version": 1
+}

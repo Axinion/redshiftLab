@@ -1,0 +1,36 @@
+{
+  "created_utc": "2026-12-29T03:21:30.034321+00:00",
+  "final_test_state": "closed",
+  "freeze_lineage": {
+    "phase06-calibration-v1-comparison": {
+      "created_utc": "2026-12-29T03:19:55.122636+00:00",
+      "kind": "phase06_comparison_freeze",
+      "manifest_sha256": "1250c5ee1df29955b25a272208399c442ab174adda1c67b53df0ab8d13dad329"
+    },
+    "phase06-calibration-v1-thresholds": {
+      "created_utc": "2026-12-29T03:19:22.862505+00:00",
+      "kind": "phase06_threshold_freeze",
+      "manifest_sha256": "07ac199bb0a7fa80eda18e040c6341968fa1ad7492458cde2e2ffe5cc5427795"
+    },
+    "phase06-predictors-v1-freeze": {
+      "created_utc": "2026-12-29T03:15:57.899345+00:00",
+      "kind": "phase06_predictor_freeze",
+      "manifest_sha256": "ff3ac24bf16a4dd3d74b27fc118a11b2308f21b3302f30ba3efc6432cf464d4c"
+    },
+    "phase06-profile-v1-freeze": {
+      "created_utc": "2026-12-29T03:12:00.491573+00:00",
+      "kind": "phase06_predictor_freeze",
+      "manifest_sha256": "cbc80e3082f3373edc674112bced03889da1e2b6012dce9951326984b69e2022"
+    },
+    "phase06-prospective-freeze": {
+      "created_utc": "2026-12-29T03:10:56.241608+00:00",
+      "kind": "phase06_prospective_freeze",
+      "manifest_sha256": "056c31cf513b6661b9077769dd445a99cf8068a029c58f2d5d52d7e7fe9c526d"
+    }
+  },
+  "phase07_started": false,
+  "storage": {
+    "allocated_file_bytes": 3646451712,
+    "logical_bytes": 3404030796
+  }
+}

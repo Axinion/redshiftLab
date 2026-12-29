@@ -11,3 +11,9 @@ The original project lived as an untracked folder inside a shared Git workspace.
 The scientific acceptance manifests retain their original pre-Git source hashes and commit metadata. They are historical evidence and are not rewritten to invent a retrospective commit association. Subsequent run manifests can identify the new Git history normally.
 
 The source-only export passed all120 offline tests in56.77s without the ignored research archive. Lint/format and staged-byte checks also pass. Git attributes preserve the master and synthetic CSV byte streams. The [publication preflight](../research/evidence/github_publication/preflight.json) records these checks and the retained access/tooling failures.
+
+## Authorized checkpoint through Phase08
+
+After the Phase08 acceptance gate, the researcher explicitly requested another commit and push to the existing repository. This checkpoint covers the accumulated Phase05–08 probabilistic models, calibration and selection mitigation, population/geometry diagnostics, locked final evaluation, synthetic tests, protocols, handoffs and compact evidence. The source-only scope above continues to apply. It does not authorize Phase09 or a dataset/model release.
+
+The final holdout was exposed once in the registered Phase08 campaign; all frozen comparisons, deferred experiments and failure histories remain as recorded at acceptance. Version control does not retroactively change scientific manifests, their original dirty-commit metadata or their source hashes. Real-data replay continues to require the local research archive. Publication verification for this checkpoint is recorded in research/evidence/github_phase08/preflight.json; the earlier Phase04 publication evidence remains historical.

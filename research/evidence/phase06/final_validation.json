@@ -1,0 +1,60 @@
+{
+  "adaptation_redshifts": "closed",
+  "commit_or_push_performed": false,
+  "created_utc": "2026-12-29T03:29:19.725220+00:00",
+  "final_test_state": "closed",
+  "format": "passed",
+  "historical_files_checked": 71064,
+  "historical_mismatches": [],
+  "lint": "passed",
+  "lock_unchanged": true,
+  "master_unchanged": true,
+  "offline_tests": {
+    "log": "artifacts/phase06/tests-before-fit.log",
+    "passed": 131
+  },
+  "package_private_data_or_artifacts": false,
+  "packages": {
+    "artifacts/phase06/dist-ready/redshiftlab-0.1.0-py3-none-any.whl": {
+      "bytes": 127084,
+      "sha256": "65913321f5400fdcbbd6086c9d0247b6678a4144351b9d01afb0bf8975fb019f"
+    },
+    "artifacts/phase06/dist-ready/redshiftlab-0.1.0.tar.gz": {
+      "bytes": 491641,
+      "sha256": "1bafc8abacb9c1d8cc3f454c24bcd4f9b5c229e0639feea11e043dcfd06e167e"
+    }
+  },
+  "phase": "06",
+  "phase07_started": false,
+  "phase_artifact_bytes_before_final_seal": 176364647,
+  "phase_evidence_bytes": 12262068,
+  "retained_packaging_failure": "data/raw/phase06-package-check-failure",
+  "review_manifest_sha256": "385f3bcff204656415d1ea2cce3b201dd43c19113808f6aa28a8dd695e21a9d6",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": "91f04f054bbf734a53c5f5fc13a081fe27d2df7d",
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 215351296,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "a815c30336ff46645015122131f9f5d14bd4e4882a5e429d6e13051a24d6fa7d"
+  },
+  "scientific_acceptance_sha256": "e31f9a57605c72ddfa6d0d8babd4e16c81d6751dad41b7025325861a063b6e7a",
+  "sdist_archived_files_byte_matched": 269,
+  "status": "passed",
+  "storage_before_final_seal": {
+    "allocated_file_bytes": 3648479232,
+    "logical_bytes": 3405899742
+  },
+  "wheel_from_clean_directory": {
+    "calibration_dry_run": true,
+    "final_test_rejected": true,
+    "import_from_wheel": true,
+    "no_files_created": true
+  },
+  "wheel_source_files_byte_matched": 40
+}

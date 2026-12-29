@@ -1,4 +1,4 @@
-"""Bounded scientific workflow through Phase04; later phases remain disabled."""
+"""Bounded scientific workflow through the locked Phase08 campaign."""
 
 import argparse
 import json
@@ -30,8 +30,6 @@ from redshiftlab.provenance import (
 )
 
 LATER_COMMANDS = {
-    "calibrate": "06",
-    "population": "07",
     "report": "08",
     "export-web": "09",
 }
@@ -39,7 +37,7 @@ LATER_COMMANDS = {
 
 def parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
-        description="RedshiftLab — bounded scientific workflow (Phases 01–04)"
+        description="RedshiftLab — bounded scientific workflow (Phases 01–08)"
     )
     p.add_argument("--version", action="version", version=__version__)
     sub = p.add_subparsers(dest="command", required=True)
@@ -87,6 +85,24 @@ def parser() -> argparse.ArgumentParser:
     q.add_argument("--project-root", type=Path, default=Path.cwd())
     q.add_argument("--execute", action="store_true")
     q.add_argument("--dry-run", action="store_true")
+    q = sub.add_parser("final-run", help="Phase08 locked final campaign or validation profile")
+    q.add_argument("--config", type=Path, default=Path("configs/phase08.json"))
+    q.add_argument("--project-root", type=Path, default=Path.cwd())
+    q.add_argument("--profile", action="store_true")
+    q.add_argument("--execute", action="store_true")
+    q.add_argument("--dry-run", action="store_true")
+    q = sub.add_parser(
+        "final-preflight", help="Freeze passed tests/source/protocol/profile before opening"
+    )
+    q.add_argument("--config", type=Path, default=Path("configs/phase08.json"))
+    q.add_argument("--project-root", type=Path, default=Path.cwd())
+    q.add_argument("--tests", type=Path, required=True)
+    q = sub.add_parser(
+        "final-replay",
+        help="Replay sealed Phase08 predictions and observations; no new label reads",
+    )
+    q.add_argument("--bundle", type=Path, required=True)
+    q.add_argument("--project-root", type=Path, default=Path.cwd())
     q = sub.add_parser("frame-fetch", help="Phase 03 bounded unexposed split frame")
     q.add_argument("--config", type=Path, default=Path("configs/core.yaml"))
     q.add_argument("--plan", type=Path, required=True)
@@ -112,14 +128,28 @@ def parser() -> argparse.ArgumentParser:
     q.add_argument("--project-root", type=Path, default=Path.cwd())
     q.add_argument("--execute", action="store_true")
     q.add_argument("--dry-run", action="store_true")
-    q = sub.add_parser("train", help="Phase04 baselines on train/validation only")
+    q = sub.add_parser(
+        "population", help="Phase07 validation-only population/geometric diagnostics"
+    )
+    q.add_argument("--config", type=Path, default=Path("configs/phase07_v2.json"))
+    q.add_argument("--project-root", type=Path, default=Path.cwd())
+    q.add_argument("--run-id")
+    q.add_argument("--profile", action="store_true")
+    q.add_argument("--execute", action="store_true")
+    q.add_argument("--dry-run", action="store_true")
+    q = sub.add_parser("calibrate", help="Phase06 thresholds after verified predictor freeze")
+    q.add_argument("--config", type=Path, default=Path("configs/phase06.json"))
+    q.add_argument("--project-root", type=Path, default=Path.cwd())
+    q.add_argument("--execute", action="store_true")
+    q.add_argument("--dry-run", action="store_true")
+    q = sub.add_parser("train", help="Phase04–06 models; final test stays closed")
     q.add_argument("--config", type=Path, default=Path("configs/phase04.json"))
     q.add_argument("--project-root", type=Path, default=Path.cwd())
     q.add_argument("--run-id", help="New immutable run identity for explicit refits")
     q.add_argument("--profile", action="store_true", help="1000/256 engineering profile only")
     q.add_argument("--execute", action="store_true")
     q.add_argument("--dry-run", action="store_true")
-    q = sub.add_parser("evaluate", help="Phase04 validation replay; final test remains closed")
+    q = sub.add_parser("evaluate", help="Phase04–06 validation replay; final test remains closed")
     q.add_argument("--bundle", required=True, type=Path)
     q.add_argument("--project-root", type=Path, default=Path.cwd())
     q.add_argument("--role", choices=("validation", "test"), default="validation")
@@ -136,16 +166,60 @@ def _print(value: dict, *, error: bool = False) -> None:
 
 
 def run(args: argparse.Namespace) -> dict:
+    if args.command == "final-run":
+        from redshiftlab.evaluation.final_workflow import run_final
+
+        if args.execute and args.dry_run:
+            raise RedshiftLabError("Choose --execute or --dry-run")
+        return run_final(args.config, args.project_root, execute=args.execute, profile=args.profile)
+    if args.command == "final-preflight":
+        from redshiftlab.evaluation.final_workflow import preflight
+
+        return {
+            "status": "frozen",
+            "bundle": str(preflight(args.config, args.project_root, args.tests)),
+            "final_test_state": "closed",
+        }
+    if args.command == "final-replay":
+        from redshiftlab.evaluation.final_workflow import replay_final
+
+        return replay_final(args.bundle, args.project_root)
+    if args.command == "population":
+        from redshiftlab.cosmology.workflow import run_population
+
+        if args.execute and args.dry_run:
+            raise RedshiftLabError("Choose --execute or --dry-run")
+        return run_population(
+            args.config,
+            args.project_root,
+            execute=args.execute,
+            profile=args.profile,
+            run_id=args.run_id,
+        )
+    if args.command == "calibrate":
+        from redshiftlab.calibration.fit import run_calibration
+
+        if args.execute and args.dry_run:
+            raise RedshiftLabError("Choose --execute or --dry-run")
+        return run_calibration(args.config, args.project_root, execute=args.execute)
     if args.command in LATER_COMMANDS:
         raise PhaseBoundaryError(
             f"{args.command} is not implemented; requires Phase {LATER_COMMANDS[args.command]}"
         )
     if args.command == "train":
         from redshiftlab.models.experiment import run_baselines
+        from redshiftlab.models.probabilistic import run_probabilistic
 
         if args.execute and args.dry_run:
             raise RedshiftLabError("Choose --execute or --dry-run")
-        return run_baselines(
+        phase = json.loads(read_bounded(args.config, 65536)).get("phase")
+        if phase == "06":
+            from redshiftlab.calibration.mitigation import run_predictors
+
+            operation = run_predictors
+        else:
+            operation = run_probabilistic if phase == "05" else run_baselines
+        return operation(
             args.config,
             args.project_root,
             execute=args.execute,
@@ -154,10 +228,31 @@ def run(args: argparse.Namespace) -> dict:
         )
     if args.command == "evaluate":
         from redshiftlab.models.experiment import reproduce_baselines
+        from redshiftlab.models.probabilistic import reproduce_probabilistic
 
         if args.role != "validation":
             raise PhaseBoundaryError("Final test remains closed until Phase08")
-        return reproduce_baselines(args.bundle, args.project_root)
+        kind = json.loads(read_bounded(args.bundle / "manifest.json", 1_000_000)).get("kind")
+        if kind == "phase07_population_run":
+            from redshiftlab.cosmology.workflow import reproduce_population
+
+            return reproduce_population(args.bundle, args.project_root)
+        if kind in {"phase06_predictor_run", "phase06_calibration_run"}:
+            from redshiftlab.calibration.reproduce import (
+                reproduce_calibration,
+                reproduce_predictors,
+            )
+
+            operation = (
+                reproduce_predictors if kind == "phase06_predictor_run" else reproduce_calibration
+            )
+            return operation(args.bundle, args.project_root)
+        operation = (
+            reproduce_probabilistic
+            if kind == "probabilistic_validation_run"
+            else reproduce_baselines
+        )
+        return operation(args.bundle, args.project_root)
     if args.command == "official-fetch":
         from redshiftlab.data.fits_frame import fetch_official_frame
 
@@ -218,7 +313,25 @@ def run(args: argparse.Namespace) -> dict:
             raise RedshiftLabError("Choose --execute or --dry-run")
         return prepare(args.input, args.project_root, args.run_id, execute=args.execute)
     if args.command == "reproduce":
-        kind = json.loads(read_bounded(args.bundle / "manifest.json", 65536)).get("kind")
+        kind = json.loads(read_bounded(args.bundle / "manifest.json", 1_000_000)).get("kind")
+        if kind == "phase07_population_run":
+            from redshiftlab.cosmology.workflow import reproduce_population
+
+            return reproduce_population(args.bundle, args.bundle.resolve().parents[1])
+        if kind in {"phase06_predictor_run", "phase06_calibration_run"}:
+            from redshiftlab.calibration.reproduce import (
+                reproduce_calibration,
+                reproduce_predictors,
+            )
+
+            operation = (
+                reproduce_predictors if kind == "phase06_predictor_run" else reproduce_calibration
+            )
+            return operation(args.bundle, args.bundle.resolve().parents[1])
+        if kind == "probabilistic_validation_run":
+            from redshiftlab.models.probabilistic import reproduce_probabilistic
+
+            return reproduce_probabilistic(args.bundle, args.bundle.resolve().parents[1])
         if kind == "baseline_validation_run":
             from redshiftlab.models.experiment import reproduce_baselines
 

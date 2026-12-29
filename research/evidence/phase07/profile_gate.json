@@ -1,0 +1,22 @@
+{
+  "budget_seconds": 7200,
+  "conservative_full_run_projection_seconds": 4943.336208637831,
+  "created_utc": "2026-12-29T07:06:42.340975+00:00",
+  "final_test_state": "closed",
+  "max_memory_design_note": "One estimator at a time; at most three9017x600-or-smaller mass matrices per representation, per-block/replicate statistics, one CPU thread. Active4GB RSS cap remains enforced.",
+  "method": "2x measured loop time scaled by93/16 estimators,9017/256 rows and five occupied cohorts, plus static input time and600s family-summary allowance. Bootstrap costs do not scale with N, so this is deliberately conservative.",
+  "profile_elapsed_seconds": 27.868988333037123,
+  "profile_estimators": 16,
+  "profile_peak_rss_bytes": 309657600,
+  "profile_rows": 256,
+  "profile_scores_used_for_tuning": false,
+  "status": "passed",
+  "timing": {
+    "case_progress_scope": "statistics only; loop timing includes inference",
+    "estimator_loop_seconds": 2.1103169169509783,
+    "family_summary_seconds": 3.7909485399723053e-06,
+    "input_verification_and_load_seconds": 22.121231790981255,
+    "numerical_setup_seconds": 0.7274999580113217,
+    "profile_bootstrap_replicates": 200
+  }
+}

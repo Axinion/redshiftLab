@@ -1,0 +1,10 @@
+{
+  "acceptance_manifest_sha256": "37513224c4d6edb0f02760a012164ced5bc438b8c2764df08c087664d32df7c3",
+  "phase09_started": false,
+  "status": "passed",
+  "storage": {
+    "allocated_file_bytes": 4177838080,
+    "logical_bytes": 3931261721
+  },
+  "utc": "2026-12-29T08:43:01.202544+00:00"
+}

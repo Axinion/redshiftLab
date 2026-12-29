@@ -1,0 +1,9 @@
+{
+  "checked_records": 21,
+  "empty_intervals": 0,
+  "invalid_endpoints": 0,
+  "nonnested_row_record_instances": 895,
+  "scope": "Post-fit interval geometry inspection, no threshold adjustment",
+  "source": "artifacts/phase06-review-v1/interval_audit.json",
+  "status": "documented_limitation"
+}

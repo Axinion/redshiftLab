@@ -98,3 +98,8 @@ The source-only follow-up now verifies live source header identity, the consulte
 ## Campaign05 native acquisition contract — 2026-12-28 UTC
 
 The bounded production adapter uses the already-verified official DR1/iron/v1 source and Ironv1.1 observed-targets photometry supplement. Each range requires HTTP206, exact Content-Range and byte length, pinned source/same-shard ETag; headers and response bytes are saved before canonicalization. All used source partitions receive monotonic composite-order checks; all visited photometry pages receive strict TARGETID checks, with edge neighbors and cross-page uniqueness checks. No nearest match, imputed catalog field or full global table download is allowed. Live source now supplies master OBJTYPE=TGT before the original source cap. Missing supplement keys remain explicit LEFT JOIN nulls for fixed later QA. Canonical photometry units and PHOTSYS release mapping retain the previously verified official definitions. Used-range verification cannot prove ordering, completeness or uniqueness of unvisited global records. The final handoff will distinguish actual campaign counts from this contract.
+
+
+## Phase07 fixed-geometry source verification
+
+D10 is now exercised with installed Astropy8.0.3: explicit Tcmb0=0 K resolves zero photon/neutrino densities, flatness and Ode0=.7. Hogg sections4–6/equations15/18/19 verify comoving and angular-distance conventions. The primary Malz2021 record/selected definitions preserve the arbitrary-stacking caution. [Reading limits and actual API checks](evidence/phase07/sources.json) distinguish metadata, selected methods and code tests from full-paper replication. No new catalog acquisition.

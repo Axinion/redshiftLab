@@ -1,6 +1,6 @@
 # RedshiftLab research protocol
 
-Latest status: Phase04 baseline development is complete; see [prospective phase protocol](phase04_protocol.md) and [handoff](../docs/phase04.md). Historical prospective statements below are retained. Final-test labels remain closed; Phase05 needs separate authorization.
+Latest status: Phase07 acceptance checks pass; see [handoff](../docs/phase07.md) and [prospective protocol](phase07_protocol.md). Frozen comparisons, splits and final-test closure remain binding. Stop for review; Phase08 needs separate explicit authorization.
 
 **Version 0.1 — 2026-12-25 — approved by the researcher at Phase 01 authorization.** This remains a prospective protocol, not an external preregistration or a report of results. Pilot-dependent defaults still require their specified verification/freeze gates. Phase03 has now frozen a final-test identity manifest with labels closed; current evidence and the secondary-direction limitation are recorded in the phase tracker. See the [phase tracker](phase_tracker.md) for actual acquisition/implementation status. The [unaltered master](../RedshiftLab_Master_Project_Plan.md) is authoritative. See [decisions](decisions.md), [literature](literature_matrix.md), and [sources](source_register.md) for evidence and open checks.
 
@@ -184,3 +184,18 @@ Before scaling, record wall time, peak RSS where measurable, disk, row/feature c
 Phase 00 is ready for review when the question is narrowed against verified prior art, sources and their limits are recorded, the protocol/architecture/guardrails are durable, and unresolved choices have owners/deadlines. The final acceptance condition is researcher review. Phase 01 requires a separate prompt even after acceptance. This protocol contains no scientific findings and makes no claim of passing later-phase tests.
 
 Phase03 campaign05 transport-only amendment (2026-12-28): `phase03_fits05_compressed.json` and immutable `phase03-fits05-compressed-amendment` preserve the4000-row TGT prefix and all parent requests/failures. Lossless gzip/HTTPSkeepalive use no new dependencies; cumulative raw8GiB/archive3GiB/24000attempt caps replace the original physical3GiB/12000 limits, while5GB work storage and the original02:33:09–04:33:09UTC deadline remain fixed. Pilot exclusions, sampling/order/caps, source/QA, role/selection protocols and blinded-label restrictions remain unchanged. Unknown interrupted transfer charged conservatively1MiB. This is acquisition engineering, not permission for Phase04 or fresh outcome inspection.
+
+
+Latest Phase05 status: the explicitly authorized density/validation stage is complete; see research/phase05_protocol.md and docs/phase05.md. The one-observation CDF roundoff correction is prospective, bounded and no-refit, with old failures preserved. Historical prospective text above remains historical. Final test stays closed and Phase06 needs separate authorization.
+
+
+Latest Phase06 authorization: the researcher approved Phase05 and requested calibration and selection mitigation only. Follow research/phase06_protocol.md and configs/phase06.json. Calibration labels require the sealed predictor grant, thresholds freeze before assessment, and comparisons freeze before any final-test access. No automatic Phase07.
+
+
+Latest gate: Phase06 acceptance is complete. The predictor, threshold and final comparison freezes are sealed. See docs/phase06.md for measured results, limitations, exact replay and deferred cells. Historical authorization/stop statements above remain historical. No Phase07 authorization or final-test opening follows automatically.
+
+
+Latest gate: Phase07 normalized population/geometric diagnostics and validation-only convergence/replay are complete. Original Phase06 comparisons and new numerical choices are frozen. No model/cap/calibration changes or final-test opening occurred. See docs/phase07.md for measured results and finite-grid/uncertainty limitations. Stop; no Phase08 authorization.
+
+
+Corrected Phase07 gate: final provenance review caught an inherited phase tag in v1. The documented v2 metadata correction preserves all initial artifacts and changes no science choice; all scientific arrays/metrics match exactly. Current acceptance is research/evidence/phase07/validation_v2.json and current run config is configs/phase07_v2.json, with the original scientific protocol plus research/phase07_metadata_repair.md. Final-test data remain closed; stop for review, no Phase08 authorization.

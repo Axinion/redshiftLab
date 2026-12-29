@@ -1,0 +1,19 @@
+{
+  "affected_candidate_counts": [
+    {
+      "components": 3,
+      "continuous_histogram": 9016,
+      "expected": 9017,
+      "feature_set": "F0",
+      "randomized_histogram": 9016,
+      "seed": 101
+    }
+  ],
+  "cause": "Floating CDF accumulation can exceed1 by a few ulps in saturated tails; np.histogram excludes those values. Densities/CRPS/model states remain valid.",
+  "created_utc": "2026-12-29T01:03:36.495809+00:00",
+  "failure": "PIT histogram accounting assertion",
+  "original_campaign_start": "2026-12-29T00:54:42.700526+00:00",
+  "original_deadline": "2026-12-29T02:54:42.700526+00:00",
+  "repair": "Reject deviations beyond1e-12; project only roundoff-sized CDF deviations to[0,1], record masks/counts. Recompute diagnostics in a new descendant run, with no refit/reselection or split/label-policy changes.",
+  "status": "retained_acceptance_failure"
+}

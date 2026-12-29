@@ -124,3 +124,81 @@ At the researcher’s explicit request, Codex inspected the empty Axinion/redshi
 ### GitHub publication access correction
 
 The initial integration write returned403 Resource not accessible by integration. No remote file/commit was created by it. Contrary to the earlier restricted-network result, network-enabled gh auth status verified the existing Axinion keyring session. The earlier stale-login inference was incorrect. Use native Git push with the authorized existing session; no credentials are read into outputs/files. Source-only export tests passed120/120 in56.77s; code and raw scientific archives remain unchanged. A single-call upload-payload read was truncated by the tool and failed JSON parsing before any remote mutation; bounded chunk reads reconstructed the reviewed payload. Native Git is now the publishing transport, so no API payload is submitted.
+
+
+## Phase05 start
+
+Researcher explicitly approved Phase04 and authorized Phase05 only. Codex reread the master/context, preserved old files, verified SciPy numerical conventions and primary MDN source, and implemented a NumPy analytic-gradient truncated-mixture network plus density diagnostics. Independent finite differences, scipy.stats.truncnorm comparisons, CRPS quadrature/limits, deterministic refits and synthetic bimodal learning passed before any real P1 fit. No new dependencies/data or closed-role outcomes were used.
+
+
+## Phase05 CDF roundoff correction, before diagnostic replay
+
+The first acceptance check found one omitted PIT observation in the nonselected F0/seed101/three-component candidate: floating accumulation produced a CDF just above1. Preserve phase05-density-v1, its models/checkpoints, original report/package, failed validation recipe/log and phase05-pit-roundoff-failure. This is a numerical diagnostic failure, not a refit or scientific-selection revision. Apply a declared1e-12 unit-range tolerance: larger violations raise, smaller deviations project to[0,1] with exported masks/counts. Do not rescale masses, smooth zero-density bins or alter labels/CRPS/quantiles.
+
+configs/phase05_diagnostic_repair.json authorizes a no-refit descendant phase05-density-v2 within the original00:54:42.700526–02:54:42.700526UTC campaign on2026-12-29. The250MB artifact cap now counts both retained generations together. Every original trained parameter/checkpoint/fit-ID byte and selected component count must match; all non-PIT scientific metrics must reproduce exactly. Synthetic saturated-tail and beyond-tolerance checks pass, and the integration test forbids fit during the repair. Preserve the original source and source identity rather than relabeling it as the corrected code. Phase06 and final-test access remain unauthorized.
+
+
+## Phase05 completion and retained numerical failure
+
+Codex executed twelve real bounded density candidates, kept six selected states, all epochs/checkpoints and validation-only diagnostics. The acceptance accounting caught one omitted PIT histogram observation in a nonselected candidate. It preserved the original bundle/source/recipe/log, added an explicit1e-12 range tolerance with masks, tested the failure and beyond-tolerance rejection, and replayed diagnostics in a new descendant without calling fit or changing model selection/CRPS/NLL/quantiles. Both generations and the original clock are preserved. All126 tests, exact69898-file preservation, six density and24 legacy-baseline numerical replays pass. A second real fit was not run. Actual validation findings, model constraints, subgroup/selection limitations and uncalibrated coverage are recorded; no hypothesis confirmation or Phase06 work is claimed.
+
+
+## Phase06 authorized implementation in progress
+
+User approved Phase05 and requested Phase06 only. Codex read the master and existing context; implemented scoped access/freeze workflow, numeric domain ratios, globally normalized weighted MDN gradients, residual/global/group CQR, bounded orchestration and offline replay. Synthetic checks precede survey fitting. Preserve all earlier outputs, source states, failures and exclusions; no external data, test access, installation or publication. Human scientific interpretation remains required at the gate.
+
+
+## Phase06 completed assistance and human review gate
+
+Codex executed only the authorized bounded profile/predictor/calibration workflow, retained all variants/negative outcomes and generated method notes, CSV/figures, interval geometry and reproducibility evidence.131 tests and exact71064-file preservation pass; accepted earlier models replay with explicitly reported historical/current source identities. Actual predictor/threshold/final freeze ordering is audited. New source treea815c30336ff46645015122131f9f5d14bd4e4882a5e429d6e13051a24d6fa7d sits on dirty base91f04f054bbf734a53c5f5fc13a081fe27d2df7d; no commit/push occurred. Researcher must review negative weighting results, shifted/nonnested calibration intervals, the three-block ratio limitation and deferred comparisons before authorizing Phase07. No scientific novelty, successful debiasing, unconditional validity, final-test findings or independent human validation is claimed.
+
+
+Phase06 packaging verification retained a local invocation failure: --no-build-isolation used the runtime .venv without hatchling, although the backend is already correctly declared/pinned. Use the standard isolated offline build with the cached backend instead; preserve artifacts/phase06/build.log and data/raw/phase06-package-check-failure. No model/data/lock change, scientific refit or external download is involved.
+
+
+## Phase07 explicit authorization and prospective scope
+
+The researcher approved Phase06 and requested validation-only population reconstruction and fixed-cosmology geometric sensitivity. Follow research/phase07_protocol.md and configs/phase07.json. Reuse frozen models, selected caps and calibrators without fitting or reselection. Primary150-bin piecewise-uniform masses,300/600 sensitivity, identical populations/weights and fixed radiation-free H0=70,Om0=.3 cosmology. Calibration/test/adaptation/training redshift values stay closed, as do test covariates. Stop at Phase07 gate; no Phase08 or publication.
+
+
+Phase07 implementation adds exact mass/CDF population metrics, flat-distance quadrature, paired block statistics and inference-only validation integration. Synthetic checks cover weights, perfect/bias shapes, sign crossings, analytic delta sources, foreground zero, independent distance integral, angular-distance ratio, radiation/units and no-refit replay. A broad-bin fixed-order test discrepancy is preserved, with production-grid and higher-order checks distinguished. No final-test access, new acquisition or model/calibration fitting.
+
+
+Phase07 post-run resource reconciliation: the original conservative projection assumed five nonempty cohorts; the frozen registry actually has six (missing-WISE is nonempty). Preserve the original gate and record profile_gate_reconciliation.json. Scaling with six remains below7200s; measured full execution97.27s is below both forecasts. No science design, model, cap or numerical grid changed.
+
+
+## Phase07 completed assistance and review gate
+
+Codex implemented population/geometry APIs and inference-only CLI,136-test mathematical/synthetic verification,93-estimator validation diagnostics, block/seed-aware uncertainty, paired metrics, figures, finite-grid bounds and numerical freeze. All71428 historical files and original comparisons are preserved. It disclosed broad-bin fixed-order error, point histogram quantization, wide weighting intervals and the six-cohort forecast reconciliation. It did not fit models/ratios/calibrators, reselect caps, open final-test data, acquire data, change runtime dependencies, publish or claim a cosmological/scientific discovery. User interpretation remains required at the Phase07 gate.
+
+
+## Phase07 final phase-tag provenance correction
+
+The final provenance audit found that the Phase07 run inherited phase06 from a shared seal helper despite its correct phase07 kind/config. Initial acceptance omitted that phase-field assertion. Preserve v1 profile/run/report/package, first acceptance, e5f667... source freeze and phase07-phase-tag-failure. Fix the explicit phase override and regression assertion; use configs/phase07_v2.json and a new source freeze. Recompute the same diagnostics without fitting, require every scientific metric/array to match v1, and retain both generations within the original200MB/7200s cumulative bound. Test remains closed. Earlier gate-passed statements describe the retained initial checkpoint; final gate waits for corrected provenance.
+
+
+### Corrected Phase07 final gate
+
+v2 completed94.00s/701857792bytes RSS after corrected profile27.82s/317849600bytes. All136 tests,93-estimator replay and71428-file preservation pass. All15,057 scientific arrays and metric JSONs match v1 exactly, with corrected phase07 tags. No refits, new choices, dependency/data changes or final test. Source SHA256f6976535a8e1d5791f6d1efb1dc93d980c7b72f64055b4c710c8392d53d91aeb; see validation_v2.json and the new numerical freeze. Original v1, its first acceptance/report/package/source and both failure histories remain unchanged. Cumulative wall clock at corrected scientific acceptance was1258.72s from the original freeze, below7200s; final package/storage evidence is separate. Stop at corrected Phase07 acceptance; no Phase08 or publication.
+
+
+## Phase08 explicit authorization
+
+The researcher approved Phase07 and requested the locked final evaluation/analysis, preserving frozen comparisons and failure history. This supersedes historical Phase08 stops. Freeze the Phase08 implementation/analysis protocol and pass synthetic/validation checks before final-test value access. Seal all primary predictions before a scoped test-redshift read. Reuse every frozen model/cap/calibrator/numerical choice; no fitting, reselection, new cohorts/models or acquisition. One registered campaign allows deterministic integrity replay, not iterative test-driven development. Carry severe/gap/natural-direction deferrals explicitly. Stop at Phase08 acceptance; no Phase09, publication or Git push.
+
+
+Phase08 pre-opening engineering history: retain the first access-guard stop and the second profile's failed storage projection. No final values were opened. The guard now permits test target_id-only design verification, and the corrected sky plot excludes invalid-position/excluded roles. The third bounded profile uses exact row-array counts plus fixed-cohort storage, retained output allowance, 25MB report headroom and unchanged hard caps. All science fits/comparisons/numerical conventions remain fixed; 138 offline tests pass before final registration. See research/phase08_protocol.md and the two immutable pre-opening failure/review bundles.
+
+
+## Phase08 locked final assessment
+
+Phase08 locked evaluation checks pass for the frozen completed comparisons: 9,374 test objects / eight sky blocks, 57 models + 15 calibrated intervals, 93 population estimators, 138 offline tests and exact numerical replay. All 72,470 historical files/master/lock and the frozen comparisons are preserved. The final holdout was opened once after prediction freeze and is now exposed; no test-driven changes or new fits occurred. Weighting shows calibration/CRPS trade-offs; severe/gap/natural-transfer fits remain deferred. Stop at Phase08 review; no Phase09, commit, push or publication. See docs/phase08.md and research/evidence/phase08.
+
+The Phase08 pre-opening access and resource/plot failures are preserved. Scientific production source remained unchanged after test exposure; exact replay used cached outcomes only. Paired uncertainty is conditional on eight skies (North: two); seeds are not independent skies. B1 zero observed-bin mass remains infinite NLL. CQR coverage/width and selected-weighting CRPS/population trade-offs do not establish universal debiasing or coverage. No independent human validation, novelty, survey representativeness or cosmological measurement is claimed.
+
+
+Phase08 packaging-only tooling note: the initial python -m hatchling build invocation failed because Hatchling is not installed in the science environment. Preserve artifacts/phase08/build.log and data/raw/phase08-package-invocation-history. Reused the existing locally cached Hatchling1.33.0/pathspec/trove_classifiers through the build process sys.path, with no package installation, network or production-source change. Both source distribution and wheel were built for byte/smoke checks; nothing was published.
+
+## GitHub checkpoint authorization after Phase08
+
+The researcher explicitly requested committing and pushing the accumulated work to the existing GitHub repository. Codex is checking the source-only staged snapshot and its offline tests before publication. Scientific acceptance manifests, frozen comparisons, source hashes and failure history are preserved; no new experiment, final-test access or Phase09 work is part of this checkpoint. A restricted-network fetch failed DNS resolution; the network-enabled native Git fetch succeeded using the existing authentication configuration, with no credential changes. Checkpoint verification is recorded separately in research/evidence/github_phase08/preflight.json.

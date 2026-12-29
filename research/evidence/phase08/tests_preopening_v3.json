@@ -1,0 +1,15 @@
+{
+  "command": "one-thread offline .venv/bin/python -m pytest -q",
+  "format_note": "Only equivalent adjacent-string line wrapping followed test execution; same Python AST/behavior",
+  "passed": 138,
+  "retained_preopening_failures": [
+    "data/raw/phase08-preopening-access-failure",
+    "data/raw/phase08-preopening-resource-review"
+  ],
+  "source_tree_sha256": "5e5c28ae4fba13b1c6cf92c1b48474b96ba4aed2650f60a000178c2870cfed1f",
+  "status": "passed",
+  "test_log": "artifacts/phase08/tests-preopening-v3.log",
+  "test_log_sha256": "930219f979748734202b156d9702e16478b439a5d9911a46373a63bb293f6b5d",
+  "test_values_opened": false,
+  "utc": "2026-12-29T08:31:04.805429+00:00"
+}

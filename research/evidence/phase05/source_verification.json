@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-29T00:53:23.235455+00:00",
+  "implementation_difference": "bounded centers/scales and explicit truncation are the declared RedshiftLab model, not a claim of reproducing Bishops application",
+  "retained_access_failure": {
+    "outcome": "initial web open inaccessible; Microsoft primary record/PDF used",
+    "url": "https://research.aston.ac.uk/en/publications/mixture-density-networks/"
+  },
+  "sources": [
+    {
+      "scope": "Bishop1994 technical report: neural conditional mixture likelihood; no historical numerical replication claimed",
+      "url": "https://www.microsoft.com/en-us/research/publication/mixture-density-networks/"
+    },
+    {
+      "scope": "standardized truncation endpoints and independent distribution oracle",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.truncnorm.html"
+    },
+    {
+      "scope": "stable log-mixture aggregation",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.logsumexp.html"
+    }
+  ]
+}

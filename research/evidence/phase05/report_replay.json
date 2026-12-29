@@ -1,0 +1,5 @@
+{
+  "aggregate_csv_json_png_byte_identical": true,
+  "scope": "Saved validation score/mass artifacts and fixed identity groups only; no raw/closed label reads",
+  "status": "passed"
+}

@@ -1,0 +1,69 @@
+{
+  "baseline": "artifacts/phase04-baselines-v1",
+  "baseline_manifest_sha256": "042e83cc13504bdb414d6f434e42aeae8a33a10a38479298eb6ab99db1ebaf20",
+  "batch_rows": 256,
+  "benchmark": "data/benchmarks/phase03-benchmark-v1",
+  "benchmark_manifest_sha256": "f3aacc36f8f5dae5341fa60cfd2dc7961cfd67034c78383fa0a3844240d316af",
+  "bins": 150,
+  "bootstrap_replicates": 200,
+  "bootstrap_seed": 271828,
+  "component_candidates": [
+    3,
+    5
+  ],
+  "feature_sets": [
+    "F1",
+    "F0"
+  ],
+  "gradient_norm": 5.0,
+  "hidden": [
+    64,
+    64
+  ],
+  "l2": 1e-05,
+  "learning_rate": 0.001,
+  "max_epochs": 80,
+  "min_delta": 0.0001,
+  "patience": 10,
+  "phase": "05",
+  "pit_seed": 314159,
+  "prediction_batch_rows": 256,
+  "quantiles": [
+    0.025,
+    0.05,
+    0.16,
+    0.5,
+    0.84,
+    0.95,
+    0.975
+  ],
+  "refinement_bins": [
+    300,
+    600
+  ],
+  "resources": {
+    "max_artifact_bytes": 250000000,
+    "max_cell_seconds": 1800,
+    "max_process_rss_bytes": 4000000000,
+    "max_run_seconds": 7200,
+    "max_working_bytes": 5000000000,
+    "threads": 1
+  },
+  "run_id": "phase05-density-v2",
+  "scale_bounds": [
+    0.005,
+    0.5
+  ],
+  "seeds": [
+    17,
+    43,
+    101
+  ],
+  "source_condition": "moderate",
+  "source_membership": "matched_control",
+  "support": [
+    0.001,
+    1.5
+  ],
+  "version": 1
+}

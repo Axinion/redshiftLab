@@ -1,0 +1,13 @@
+{
+  "created_utc": "2026-12-29T00:54:42.700526+00:00",
+  "gate": "proceed",
+  "max_campaign_seconds": 7200,
+  "no_scientific_setting_changed_from_profile_scores": true,
+  "peak_rss_bytes": 260292608,
+  "profile_fit_seconds": 0.028788709081709385,
+  "profile_inference_seconds": 0.014556041918694973,
+  "profile_wall_seconds": 51.18278604198713,
+  "projection_formula": "fit *80/5 epochs *25 row allowance *12 candidates + inference *36 validation allowance *12 + profile wall +120s margin",
+  "projection_limits": "CPU scaling/checkpoint and group/grid diagnostics may differ; periodic original caps enforced",
+  "projection_seconds_not_measured": 315.6567997430684
+}

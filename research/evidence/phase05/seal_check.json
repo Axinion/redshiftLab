@@ -1,0 +1,16 @@
+{
+  "acceptance_bundle": "data/raw/phase05-acceptance",
+  "acceptance_manifest_sha256": "659037b5e734da0eb8b2885daa3cf0f19d88752363d3c5250900fd559c43b5f9",
+  "created_utc": "2026-12-29T01:16:55.869482+00:00",
+  "cumulative_phase_artifact_bytes": 197231337,
+  "final_test_state": "closed",
+  "master_unchanged": true,
+  "phase05_committed_or_pushed": false,
+  "phase06_started": false,
+  "post_seal_storage": {
+    "allocated_file_bytes": 3474141184,
+    "logical_bytes": 3229535095
+  },
+  "source_unchanged_since_corrected_run": true,
+  "status": "passed"
+}

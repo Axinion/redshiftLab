@@ -1,8 +1,8 @@
 # Phase tracker
 
-Updated: **2026-12-28 UTC**. Governing source: [master v1.0](../RedshiftLab_Master_Project_Plan.md). Current protocol: [approved prospective v0.1](protocol.md).
+Updated: **2026-12-29 UTC**. Governing source: [master v1.0](../RedshiftLab_Master_Project_Plan.md). Current protocol: [approved prospective v0.1](protocol.md).
 
-**Current status: Phase04 acceptance checks pass and the phase is stopped for researcher review.42 candidate records/24 selected B0–B3 artifacts across F1/F0 and three seeds reproduce on9017 validation objects/eight blocks;120 tests pass. All69,726 inventoried historical files/master/lock remain unchanged. Test/calibration/adaptation labels stay closed. South→North remains deferred. No Phase05 authorization.**
+**Current status: Phase08 locked evaluation checks pass for the frozen completed comparisons: 9,374 test objects / eight sky blocks, 57 models + 15 calibrated intervals, 93 population estimators, 138 offline tests and exact numerical replay. All 72,470 historical files/master/lock and the frozen comparisons are preserved. The final holdout was opened once after prediction freeze and is now exposed; no test-driven changes or new fits occurred. Weighting shows calibration/CRPS trade-offs; severe/gap/natural-transfer fits remain deferred. Stop at Phase08 review; no Phase09, commit, push or publication. See docs/phase08.md and research/evidence/phase08.**
 
 ## Phase 00 approval / Phase 01 start
 
@@ -216,3 +216,57 @@ User: “move to next task” following the completed Phase03 gate. Advance to P
 ## Phase04 completed gate and stop — 2026-12-28 UTC
 
 The [handoff](../docs/phase04.md) records the frozen plan, resource profile, actual B0–B3/method replication, all candidate settings, validation point and quantile findings, per-seed/block summaries, safe numeric artifacts and replay. All120 offline tests, locked sync/build/source-byte checks, exact historical preservation and real24-model replay pass. Full campaign194.06s/255705088bytes peak RSS. F1 mean normalized RMSE: B0.159616,B1.057968,B2.049808,B3.051786; uncalibrated B3 mean90% coverage.878230. These are development findings only; no final test, new science sample, calibration, ratio, P1 or cosmology work. The retained package-inspection assertion was corrected without changing science outputs. Stop at Phase04 acceptance; researcher review pending and Phase05 unauthorized.
+
+
+## Phase04 approval / Phase05 start
+
+The researcher explicitly approved Phase04 and authorized Phase05 probabilistic inference and validation diagnostics only. Frozen benchmark and closed final test remain unchanged. See research/phase05_protocol.md/configs/phase05.json. Stop at Phase05 acceptance; no Phase06 authorization.
+
+
+## Phase05 completed gate and stop — 2026-12-29 UTC
+
+See [handoff](../docs/phase05.md) and [acceptance](evidence/phase05/validation.json). Original training131.45s/694910976bytes peak RSS; no-refit descendant85.17s and795.21s cumulative from original campaign start, below7200s, with both retained generations below250MB and working storage below5GB. Six selected five-component64/64 MDNs on paired F1/F0 controls produce normalized150-bin masses and named CRPS/NLL/PIT/native/grid quantiles, with300/600 sensitivity and all subgroup/block diagnostics. Validation F1 mean CRPS.027173(P1)/.040104(B1); P1 mean90% coverage.899560. These are tuning-set findings only. One CDF rounding omission in a nonselected candidate is corrected within1e-12, with masks/counts; all fitted states/CRPS/NLL/quantiles remain exact. All126 tests, exact69898-file preservation, six density replays and24 Phase04 compatibility replays pass. No test evaluation, calibration, reweighting, cosmology or new Git publication. Stop; Phase06 is unauthorized.
+
+
+## Phase05 approval / Phase06 start
+
+The researcher explicitly approved Phase05 and authorized Phase06 calibration and selection mitigation. The prospective plan is configs/phase06.json and research/phase06_protocol.md: spatially cross-fitted domain ratios,24 bounded weighted/unweighted P1 fits, three moderate-source B3 fits, then separate calibration thresholds after predictor freeze. Test/adaptation redshifts and test covariates remain closed; no new data or Phase07. Earlier stop statements are historical.
+
+
+## Phase06 completed gate and stop — 2026-12-29 UTC
+
+See [handoff](../docs/phase06.md), [acceptance evidence](evidence/phase06/validation.json) and the frozen comparison registry.131 offline tests,24 P1/15 calibrator/21 interval-record replays and prior Phase04/05 compatibility replays pass. All71,064 inventoried historical files and master/lock are byte-identical. Profile61.07s/251035648bytes peak RSS; Stage A199.90s/326844416bytes; Stage B46.51s/257867776bytes. One CPU thread, no network requests or dependency installation. Acceptance-phase outputs174502458bytes; final packaging accounting is separate.
+
+F1 moderate unweighted/weighted mean CRPS.028391/.028669; F0.034417/.035379. Cap5 wins only among weighted options, but weighting is worse in five of six cells. Moderate B3 mean90% coverage raw/global/group=.872611/.889246/.891908, with wider intervals.895 summed row/record instances have nonnested nominal levels; individual endpoints remain ordered/nonempty. This is reported, not repaired after assessment. All are development findings, not final-test/hypothesis results. Three adaptation/eight validation blocks, shared source representation and unverified exchangeability/conditional shift limit claims. Severe/gap fitted comparisons and natural direction remain deferred. Test/adaptation redshifts and test covariates stay closed. Stop at Phase06 acceptance; no Phase07 authorization.
+
+
+## Phase07 explicit authorization and prospective scope
+
+The researcher approved Phase06 and requested validation-only population reconstruction and fixed-cosmology geometric sensitivity. Follow research/phase07_protocol.md and configs/phase07.json. Reuse frozen models, selected caps and calibrators without fitting or reselection. Primary150-bin piecewise-uniform masses,300/600 sensitivity, identical populations/weights and fixed radiation-free H0=70,Om0=.3 cosmology. Calibration/test/adaptation/training redshift values stay closed, as do test covariates. Stop at Phase07 gate; no Phase08 or publication.
+
+
+## Phase07 completed gate and stop — 2026-12-29 UTC
+
+The [handoff](../docs/phase07.md), [acceptance](evidence/phase07/validation.json) and experiment registry describe93 normalized population estimators on9017 validation objects/eight blocks.136 tests and full numerical replay pass; no fitting/reselection/calibration.36 density stacks and57 point histograms produce9-cohort records,315 family/cohort summaries and480 paired contrasts. All71,428 historical files/master/lock and Phase06 comparison/calibration states are byte-identical. Profile27.87s/309657600bytes RSS; full97.27s/661782528bytes. One CPU thread, no data/network acquisition or runtime dependency changes.
+
+F1 random P1/unweighted moderate/selected weighted absolute mean-z bias=.001225/.001360/.001940; geometric integral=.000783/.000978/.000922. F0 selected weighting worsens mean bias and geometric point estimate versus unweighted; both C2 geometric intervals include zero. These are development trade-offs, not hypothesis confirmation or parameter measurement. Quadrature8/16 agrees1.62e-14; densities and point histograms have different finite-grid sensitivity. The original broad-bin discrepancy and resource-count reconciliation are retained. Numerical choices freeze in data/raw/phase07-population-v1-numerics; original Phase06 comparison hash is unchanged. Final-test data stay closed; stop at Phase07 acceptance, no Phase08 authorization.
+
+
+## Phase07 final phase-tag provenance correction
+
+The final provenance audit found that the Phase07 run inherited phase06 from a shared seal helper despite its correct phase07 kind/config. Initial acceptance omitted that phase-field assertion. Preserve v1 profile/run/report/package, first acceptance, e5f667... source freeze and phase07-phase-tag-failure. Fix the explicit phase override and regression assertion; use configs/phase07_v2.json and a new source freeze. Recompute the same diagnostics without fitting, require every scientific metric/array to match v1, and retain both generations within the original200MB/7200s cumulative bound. Test remains closed. Earlier gate-passed statements describe the retained initial checkpoint; final gate waits for corrected provenance.
+
+
+### Corrected Phase07 final gate
+
+v2 completed94.00s/701857792bytes RSS after corrected profile27.82s/317849600bytes. All136 tests,93-estimator replay and71428-file preservation pass. All15,057 scientific arrays and metric JSONs match v1 exactly, with corrected phase07 tags. No refits, new choices, dependency/data changes or final test. Source SHA256f6976535a8e1d5791f6d1efb1dc93d980c7b72f64055b4c710c8392d53d91aeb; see validation_v2.json and the new numerical freeze. Original v1, its first acceptance/report/package/source and both failure histories remain unchanged. Cumulative wall clock at corrected scientific acceptance was1258.72s from the original freeze, below7200s; final package/storage evidence is separate. Stop at corrected Phase07 acceptance; no Phase08 or publication.
+
+
+## Phase08 explicit authorization
+
+The researcher approved Phase07 and requested the locked final evaluation/analysis, preserving frozen comparisons and failure history. This supersedes historical Phase08 stops. Freeze the Phase08 implementation/analysis protocol and pass synthetic/validation checks before final-test value access. Seal all primary predictions before a scoped test-redshift read. Reuse every frozen model/cap/calibrator/numerical choice; no fitting, reselection, new cohorts/models or acquisition. One registered campaign allows deterministic integrity replay, not iterative test-driven development. Carry severe/gap/natural-direction deferrals explicitly. Stop at Phase08 acceptance; no Phase09, publication or Git push.
+
+
+## Phase08 final gate
+
+Phase08 locked evaluation checks pass for the frozen completed comparisons: 9,374 test objects / eight sky blocks, 57 models + 15 calibrated intervals, 93 population estimators, 138 offline tests and exact numerical replay. All 72,470 historical files/master/lock and the frozen comparisons are preserved. The final holdout was opened once after prediction freeze and is now exposed; no test-driven changes or new fits occurred. Weighting shows calibration/CRPS trade-offs; severe/gap/natural-transfer fits remain deferred. Stop at Phase08 review; no Phase09, commit, push or publication. See docs/phase08.md and research/evidence/phase08.

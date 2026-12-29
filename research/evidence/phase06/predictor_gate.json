@@ -1,0 +1,18 @@
+{
+  "calibration_labels": "closed_at_gate",
+  "created_utc": "2026-12-29T03:19:05.893380+00:00",
+  "predictor_freeze_manifest_sha256": "ff3ac24bf16a4dd3d74b27fc118a11b2308f21b3302f30ba3efc6432cf464d4c",
+  "predictor_manifest_sha256": "f6914c6310bc2663462a7a51df40f1a005dd313ab72ba628efae7ec278d9cff1",
+  "replay": {
+    "P1_states_replayed": 24,
+    "current_source_tree_sha256": "a815c30336ff46645015122131f9f5d14bd4e4882a5e429d6e13051a24d6fa7d",
+    "exact_source_snapshot": true,
+    "kind": "phase06_predictor_run",
+    "profile_only": false,
+    "recorded_source_tree_sha256": "a815c30336ff46645015122131f9f5d14bd4e4882a5e429d6e13051a24d6fa7d",
+    "status": "verified",
+    "test_state": "closed"
+  },
+  "status": "passed",
+  "test_state": "closed"
+}

@@ -1,0 +1,11 @@
+{
+  "command": "one-thread offline .venv/bin/python -m pytest -q",
+  "passed": 138,
+  "retained_initial_profile_failure": "data/raw/phase08-preopening-access-failure",
+  "source_tree_sha256": "46186669f25eeb99cae77b143221eff4f6d4fe13367729e32d43e00c64c3a9b2",
+  "status": "passed",
+  "test_log": "artifacts/phase08/tests-preopening-v2.log",
+  "test_log_sha256": "ab39448449b1e0d8306a645d94bba0fc72ea126a62b682835414db7879f643bd",
+  "test_values_opened": false,
+  "utc": "2026-12-29T08:28:09.698393+00:00"
+}

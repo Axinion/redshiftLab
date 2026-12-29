@@ -65,3 +65,18 @@ Additional direct source following: Lee's publication page led to L12 and its au
 ## Phase04 source check — 2026-12-28 UTC
 
 Reopened L01 v1 §§5.1/5.5 and its validation-risk definition for the frozen B1 method replication. The estimator correspondence and DESI-specific differences are in [Phase04 protocol](phase04_protocol.md). Original SDSS/DEEP2 data/results are not reproduced. [Source verification](evidence/phase04/source_verification.json) also records the sklearn API check against installed1.10.0; no new method family or dependency is added.
+
+
+## Phase05 numerical model reference
+
+Bishop(1994), Mixture Density Networks,NCRG/94/004: [Microsoft primary record](https://www.microsoft.com/en-us/research/publication/mixture-density-networks/) confirms the neural-mixture/NLL framework. The linked PDF opened but its text extraction was garbled; no full-paper inspection or original numerical reproduction is claimed. RedshiftLab’s bounded/truncated parameterization is its explicit implementation choice. [SciPy truncnorm](https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.truncnorm.html) supplies an independent numerical oracle; [logsumexp](https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.logsumexp.html) documents stable aggregation. Actual gradient/PDF/CDF/scoring correctness is checked independently in scientific tests.
+
+
+## Phase06 implementation verification
+
+Primary CQR Algorithm1/equations7–8/Theorem1 were read for corrected calibration ranks and exchangeability; the implemented nonnegative score is explicitly conservative relative to signed CQR. Tibshirani et al.2019 section2 verifies the domain-odds/prior identity, not an exact guarantee for estimated/clipped weights. Current scikit-learn1.10 probability-calibration documentation verifies independent calibration samples and warns that Brier/log loss mix discrimination and calibration. [Source check and reading limits](evidence/phase06/sources.json) records URLs, portions read, implementation choices and caveats. No new method or paper replication result is asserted.
+
+
+## Phase07 selected-method verification
+
+Hogg astro-ph/9905116v4 sections4–6 and the installed/official Astropy8.0.3 API fix distance units, flat two-redshift ratio and radiation convention. L10 metadata/definitions/conclusion were rechecked: arbitrary posterior stacks have no general population-recovery guarantee; the pipeline does not implement hierarchical inference or assert that every target-consistent conditional stack must fail. [Phase07 sources/reading limits](evidence/phase07/sources.json) records the checks. These support numerical integration, not novelty or survey-level cosmological accuracy.

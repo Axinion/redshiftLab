@@ -1,0 +1,74 @@
+{
+  "aggregate_replay": "CSV/JSON/PNG byte-identical",
+  "baseline_compatibility_replay": {
+    "current_source_tree_sha256": "54c6afd5c48caf5b2101ade27218ec86a430f3ed1507531bab767562bcb7a8ae",
+    "exact_source_snapshot": false,
+    "final_test_state": "closed",
+    "kind": "baseline_validation_run",
+    "profile_only": false,
+    "recorded_source_tree_sha256": "5ac0d09ffc3a7028ac235698515e404550fa19bab009963e0ec5e4a06a59ca1e",
+    "scope": "Model/preprocessing/prediction/metric replay; refit via train with new run-id",
+    "selected_models": 24,
+    "status": "verified"
+  },
+  "created_utc": "2026-12-29T01:14:09.650818+00:00",
+  "cumulative_phase_artifact_bytes_final": 197231337,
+  "density_replay": {
+    "final_test_state": "closed",
+    "kind": "probabilistic_validation_run",
+    "profile_only": false,
+    "scope": "Model/preprocessing/mass/score/quantile/group/resolution replay; no refit",
+    "selected_models": 6,
+    "status": "verified"
+  },
+  "final_packages": {
+    "redshiftlab-0.1.0-py3-none-any.whl": {
+      "bytes": 101386,
+      "sha256": "ed521e0ec26c05901c573deaa7b32965125b7e3e739e04dd83a9998f5b74a226"
+    },
+    "redshiftlab-0.1.0.tar.gz": {
+      "bytes": 430222,
+      "sha256": "fe4ccc8128090fa3b04e573ac3781d31d05a44e5c6321f5873563de22a7983a0"
+    }
+  },
+  "final_storage_before_seal": {
+    "allocated_file_bytes": 3473694720,
+    "logical_bytes": 3229184045
+  },
+  "final_test_state": "closed",
+  "finalized_utc": "2026-12-29T01:15:45.849837+00:00",
+  "format": "passed",
+  "historical_files_preserved": 69898,
+  "lint": "passed",
+  "offline_build": "passed; corrected package source/master/handoff/fixture bytes match",
+  "offline_sync": "passed; no dependencies installed",
+  "package_no_data_artifacts_env": true,
+  "package_versions": {
+    "numpy": "2.5.5",
+    "pyarrow": "27.0.0",
+    "scikit-learn": "1.10.0",
+    "scipy": "1.18.1",
+    "threadpoolctl": "3.8.0"
+  },
+  "phase06_started": false,
+  "retained_failure": "one nonselected-candidate CDF histogram omission; no-refit bounded correction",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": "91f04f054bbf734a53c5f5fc13a081fe27d2df7d",
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 102154240,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "54c6afd5c48caf5b2101ade27218ec86a430f3ed1507531bab767562bcb7a8ae"
+  },
+  "source_matches_corrected_run": true,
+  "tests": {
+    "elapsed_seconds": 26.64,
+    "log": "artifacts/phase05/tests-final-v2.log",
+    "passed": 126
+  }
+}

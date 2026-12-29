@@ -1,0 +1,8 @@
+{
+  "Bishop_record_verified": true,
+  "SciPy_docs": "normalization parameter convention and logsumexp API inspected",
+  "checked_utc": "2026-12-29T00:53:44.571801+00:00",
+  "independent_validation": "full-network finite differences, scipy.stats.truncnorm and quadrature tests passed",
+  "primary_pdf_opened": true,
+  "primary_pdf_text_extraction": "garbled; no full-text-reading or original-result replication claim"
+}

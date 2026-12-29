@@ -1,0 +1,68 @@
+{
+  "actual_nonempty_cohorts": 6,
+  "budget_seconds": 7200,
+  "created_utc": "2026-12-29T07:14:27.845751+00:00",
+  "effect": "Original cohort-count assumption was one low; corrected projection remains below cap, and measured execution is below both projections. No scientific choice or outcome changed; original gate is preserved.",
+  "groups": [
+    {
+      "blocks": 8,
+      "cohort": "all",
+      "rows": 9017,
+      "status": "validation_development"
+    },
+    {
+      "blocks": 0,
+      "cohort": "magnitude_group:invalid_r",
+      "rows": 0,
+      "status": "empty"
+    },
+    {
+      "blocks": 8,
+      "cohort": "magnitude_group:r_bright",
+      "rows": 4437,
+      "status": "validation_development"
+    },
+    {
+      "blocks": 8,
+      "cohort": "magnitude_group:r_faint",
+      "rows": 4580,
+      "status": "validation_development"
+    },
+    {
+      "blocks": 8,
+      "cohort": "missing_wise:False",
+      "rows": 8823,
+      "status": "validation_development"
+    },
+    {
+      "blocks": 8,
+      "cohort": "missing_wise:True",
+      "rows": 194,
+      "status": "validation_development"
+    },
+    {
+      "blocks": 0,
+      "cohort": "photsys:N",
+      "rows": 0,
+      "status": "empty"
+    },
+    {
+      "blocks": 8,
+      "cohort": "photsys:S",
+      "rows": 9017,
+      "status": "validation_development"
+    },
+    {
+      "blocks": 0,
+      "cohort": "photsys:unknown",
+      "rows": 0,
+      "status": "empty"
+    }
+  ],
+  "measured_full_run_seconds": 97.26609129097778,
+  "original_assumed_nonempty_cohorts": 5,
+  "original_gate": "research/evidence/phase07/profile_gate.json",
+  "original_projection_seconds": 4943.336208637831,
+  "revised_conservative_projection_seconds": 5807.433704015599,
+  "status": "passed"
+}

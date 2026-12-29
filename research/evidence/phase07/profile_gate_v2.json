@@ -1,0 +1,12 @@
+{
+  "arrays_equal_to_original_profile": 423,
+  "created_utc": "2026-12-29T07:21:54.512352+00:00",
+  "elapsed_seconds": 27.819031874998473,
+  "final_test_state": "closed",
+  "original_resource_gate": "research/evidence/phase07/profile_gate.json",
+  "peak_rss_bytes": 317849600,
+  "profile_phase": "07",
+  "reconciled_gate": "research/evidence/phase07/profile_gate_reconciliation.json",
+  "scientific_changes": false,
+  "status": "passed"
+}
