@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "phase": "10",
+  "candidate_id": "redshiftlab-0.1.0-rc1",
+  "package_version": "0.1.0",
+  "author": "Mihir Pandya",
+  "code_license": "MIT",
+  "source_run": "artifacts/phase08-final-v1",
+  "source_run_manifest_sha256": "f0a0e67de9ca40d484577cdd81151c921711d0de0268d83f6616071ab16350d7",
+  "explorer_acceptance": "data/raw/phase09-acceptance-v1",
+  "explorer_acceptance_manifest_sha256": "5aca52b326318ae97863f1ee23cf0cf76591bbf3758049b200f393d5438a41cf",
+  "aggregate_export": "web/public/research/phase09-v2",
+  "aggregate_manifest_sha256": "8b4a8ebeef2195a5a943730f54187cf85ba66a536c5d85fc88544e4499c6855d",
+  "science_source_checkpoint": "e818d620b9983f7fd976c3710df1f7abfc7b44bd",
+  "science_source_sha256": "5e5c28ae4fba13b1c6cf92c1b48474b96ba4aed2650f60a000178c2870cfed1f",
+  "resources": {
+    "threads": 1,
+    "max_process_rss_bytes": 4000000000,
+    "max_working_bytes": 5000000000,
+    "max_new_artifact_bytes": 200000000,
+    "max_archive_bytes": 80000000,
+    "max_replay_seconds": 7200
+  },
+  "scientific_fitting": false,
+  "new_catalog_value_reads": false,
+  "public_publication": false,
+  "doi_reservation": false,
+  "outreach_sending": false
+}

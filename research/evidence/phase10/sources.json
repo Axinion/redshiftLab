@@ -1,0 +1,204 @@
+{
+  "access_failures": [
+    {
+      "outcome": "Redirected to SciX landing page; no usable native ADS metadata.",
+      "resolution": "Official DESI page, arXiv2503.14745 and primary publisher record/search metadata.",
+      "url": "https://ui.adsabs.harvard.edu/abs/2026AJ....171..285D/abstract"
+    },
+    {
+      "outcome": "Direct tool open failed.",
+      "resolution": "Matching publisher search record and accessible author-hosted PDF first-page metadata; no full new reading claim.",
+      "url": "https://iopscience.iop.org/article/10.3847/1538-4357/ad6d5a"
+    },
+    {
+      "outcome": "Initial open succeeded; later find request failed.",
+      "resolution": "Matching primary publisher metadata for ac7c74; actual installed8.0.3 recorded separately.",
+      "url": "https://docs.astropy.org/en/stable/credits.html"
+    }
+  ],
+  "external_publication_performed": false,
+  "full_acknowledgments_inserted": false,
+  "literature": [
+    {
+      "number": 1,
+      "reading_limit": "Selected methods previously documented; primary metadata rechecked in Phase10.",
+      "title": "Photo-z Estimation: An Example of Nonparametric Conditional Density Estimation under Selection Bias",
+      "url": "https://arxiv.org/abs/1604.01339",
+      "year_or_cited_revision": 2016
+    },
+    {
+      "number": 2,
+      "reading_limit": "Selected methods previously documented; primary metadata rechecked in Phase10.",
+      "title": "A Unified Framework for Constructing, Tuning and Assessing Photometric Redshift Density Estimates in a Selection Bias Setting",
+      "url": "https://arxiv.org/abs/1703.09242",
+      "year_or_cited_revision": 2017
+    },
+    {
+      "number": 3,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Evaluation of probabilistic photometric redshift estimation approaches for The Rubin Observatory Legacy Survey of Space and Time (LSST)",
+      "url": "https://arxiv.org/abs/2001.03621",
+      "year_or_cited_revision": 2020
+    },
+    {
+      "number": 4,
+      "reading_limit": "Selected methods previously documented; primary metadata rechecked in Phase10.",
+      "title": "Conformalized Quantile Regression",
+      "url": "https://arxiv.org/abs/1905.03222",
+      "year_or_cited_revision": 2019
+    },
+    {
+      "number": 5,
+      "reading_limit": "Selected methods previously documented; primary metadata rechecked in Phase10.",
+      "title": "Conformal Prediction Under Covariate Shift",
+      "url": "https://arxiv.org/abs/1904.06019",
+      "year_or_cited_revision": 2019
+    },
+    {
+      "number": 6,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Redshift Prediction with Images for Cosmology Using a Bayesian Convolutional Neural Network with Conformal Predictions",
+      "url": "https://iopscience.iop.org/article/10.3847/1538-4357/ad6d5a",
+      "year_or_cited_revision": 2024
+    },
+    {
+      "number": 7,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Improving Generalization and Uncertainty Quantification of Photometric Redshift Models",
+      "url": "https://arxiv.org/abs/2601.17222",
+      "year_or_cited_revision": 2026
+    },
+    {
+      "number": 8,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Towards Instance-Wise Calibration: Local Amortized Diagnostics and Reshaping of Conditional Densities (LADaR)",
+      "url": "https://arxiv.org/abs/2205.14568",
+      "year_or_cited_revision": 2025
+    },
+    {
+      "number": 9,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Hierarchical modeling and statistical calibration for photometric redshifts",
+      "url": "https://arxiv.org/abs/1807.01391",
+      "year_or_cited_revision": 2019
+    },
+    {
+      "number": 10,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "DESI Complete Calibration of the Color-Redshift Relation (DC3R2): Results from early DESI data",
+      "url": "https://arxiv.org/abs/2309.13109",
+      "year_or_cited_revision": 2024
+    },
+    {
+      "number": 11,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Deep Spectroscopy with DESI for Photometric Redshift Training and Calibration",
+      "url": "https://arxiv.org/abs/2604.06143",
+      "year_or_cited_revision": 2026
+    },
+    {
+      "number": 12,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Data Release 1 of the Dark Energy Spectroscopic Instrument",
+      "url": "https://arxiv.org/abs/2503.14745",
+      "year_or_cited_revision": 2026
+    },
+    {
+      "number": 13,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Overview of the DESI Legacy Imaging Surveys",
+      "url": "https://arxiv.org/abs/1804.08657",
+      "year_or_cited_revision": 2019
+    },
+    {
+      "number": 14,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Impact and mitigation of spectroscopic systematics on DESI DR1 clustering measurements",
+      "url": "https://arxiv.org/abs/2405.17208",
+      "year_or_cited_revision": 2025
+    },
+    {
+      "number": 15,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "Mixture Density Networks",
+      "url": "https://www.microsoft.com/en-us/research/publication/mixture-density-networks/",
+      "year_or_cited_revision": 1994
+    },
+    {
+      "number": 16,
+      "reading_limit": "Selected methods previously documented; primary metadata rechecked in Phase10.",
+      "title": "How not to obtain the redshift distribution from probabilistic redshift estimates: Under what conditions is it not inappropriate to estimate the redshift distribution N(z) by stacking photo-z PDFs?",
+      "url": "https://arxiv.org/abs/2101.04675",
+      "year_or_cited_revision": 2021
+    },
+    {
+      "number": 17,
+      "reading_limit": "Selected methods previously documented; primary metadata rechecked in Phase10.",
+      "title": "Distance measures in cosmology",
+      "url": "https://arxiv.org/abs/astro-ph/9905116",
+      "year_or_cited_revision": 1999
+    },
+    {
+      "number": 18,
+      "reading_limit": "Metadata/abstract or relevant primary-record excerpts only; no full-paper reproduction.",
+      "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+      "url": "https://iopscience.iop.org/article/10.3847/1538-4357/ac7c74",
+      "year_or_cited_revision": 2022
+    }
+  ],
+  "method": "Official survey/CFF/archival/tooling sources and primary bibliographic records rechecked; no new survey data or scientific experiment.",
+  "new_scientific_claims_or_novelty_assertions": false,
+  "official_sources": [
+    {
+      "boundary": "Paraphrase/links only; mandatory full statement insertion remains open.",
+      "checked": "CC BY4.0, release citation, transformation notice and full acknowledgment requirements.",
+      "url": "https://data.desi.lbl.gov/doc/acknowledgments/"
+    },
+    {
+      "boundary": "No blanket catalog permission or full acknowledgment compliance claimed.",
+      "checked": "Scientific-publication credits and distinct image/layer conditions.",
+      "url": "https://www.legacysurvey.org/acknowledgment/"
+    },
+    {
+      "checked": "Pinned DR1 and official2026 release-paper link.",
+      "url": "https://data.desi.lbl.gov/doc/releases/dr1/"
+    },
+    {
+      "checked": "Publisher metadata/search result verifies AJ171,285,2026 and DOI; arXiv original2025/revision2026 distinguished.",
+      "url": "https://iopscience.iop.org/article/10.3847/1538-3881/ae4c43"
+    },
+    {
+      "checked": "CFF format and citation metadata purpose; omit unassigned DOI/date.",
+      "url": "https://citation-file-format.github.io/"
+    },
+    {
+      "boundary": "Mutable branch identity recorded; fetched content hash frozen for validation.",
+      "checked": "Official schema fetched with read-only GitHub connector; blob4d467315e1c8eee9d5a9948aef0fa99b0352bc3d, cached SHA256e121a2844dd09233abbc9198ca26c5321316ca2b3ef2f0c57a2ad780d60169a4.",
+      "url": "https://github.com/citation-file-format/citation-file-format/blob/main/schema.json"
+    },
+    {
+      "boundary": "No API deposit, remote draft, DOI reservation or publication occurred.",
+      "checked": "Draft/reservation/publication distinction, metadata and actual publication date.",
+      "url": "https://help.zenodo.org/docs/deposit/create-new-upload/"
+    },
+    {
+      "checked": "Version4.26.0, Python compatibility and MIT metadata before isolated tooling install.",
+      "url": "https://pypi.org/project/jsonschema/"
+    }
+  ],
+  "phase": "10",
+  "search_limits": [
+    "Focused update, not systematic/exhaustive novelty search.",
+    "Irrelevant news/video/secondary discovery results not used as scientific evidence.",
+    "No actual submission; venue-specific policy/fee/AI rules must be checked at submission."
+  ],
+  "search_log": [
+    "\"Data Release 1 of the Dark Energy Spectroscopic Instrument\" 2026 doi arxiv",
+    "DESI photometric redshift selection shift calibration importance weighting population redshift 2026",
+    "site.help.zenodo.org publish new upload reserve DOI draft software release",
+    "site:info.arxiv.org generative AI policy submit endorsement",
+    "\"Astropy Project\" \"ac7c74\" 2022",
+    "\"Redshift Prediction with Images\" \"ad6d5a\" Jones"
+  ],
+  "verified_utc": "2026-12-31T05:57:20.604752+00:00"
+}

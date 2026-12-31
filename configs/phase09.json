@@ -1,0 +1,49 @@
+{
+  "acceptance": "data/raw/phase08-acceptance-v1",
+  "acceptance_manifest_sha256": "37513224c4d6edb0f02760a012164ced5bc438b8c2764df08c087664d32df7c3",
+  "allow_scientific_fitting": false,
+  "benchmark": "data/benchmarks/phase03-benchmark-v1",
+  "benchmark_manifest_sha256": "f3aacc36f8f5dae5341fa60cfd2dc7961cfd67034c78383fa0a3844240d316af",
+  "comparison_freeze": "data/raw/phase06-calibration-v1-comparison",
+  "comparison_freeze_manifest_sha256": "1250c5ee1df29955b25a272208399c442ab174adda1c67b53df0ab8d13dad329",
+  "evidence_kind": "measured_locked",
+  "feature_sets": [
+    "F1",
+    "F0"
+  ],
+  "numerical_freeze": "data/raw/phase07-population-v2-numerics",
+  "numerical_freeze_manifest_sha256": "19f7b29f77f66d9a728644e7be2f50db791910329fdb3e061f894002056b58ea",
+  "object_examples": false,
+  "pages": [
+    "overview",
+    "survey",
+    "benchmark",
+    "calibration",
+    "shift",
+    "population",
+    "reproducibility"
+  ],
+  "phase": "09",
+  "predictors": "artifacts/phase06-predictors-v1",
+  "predictors_manifest_sha256": "f6914c6310bc2663462a7a51df40f1a005dd313ab72ba628efae7ec278d9cff1",
+  "public_directory": "web/public/research/phase09-v2",
+  "resources": {
+    "max_export_bytes": 24000000,
+    "max_file_bytes": 3000000,
+    "max_initial_data_bytes": 500000,
+    "max_new_artifact_bytes": 150000000,
+    "max_process_rss_bytes": 4000000000,
+    "max_working_bytes": 5000000000
+  },
+  "review": "artifacts/phase08-review-v1",
+  "review_manifest_sha256": "0bec715eb7ebea34dd1bb1bb3bef8712f888827c1ebfcad3d4886c4a013f6d13",
+  "run_id": "phase09-explorer-v2",
+  "seeds": [
+    17,
+    43,
+    101
+  ],
+  "source_run": "artifacts/phase08-final-v1",
+  "source_run_manifest_sha256": "f0a0e67de9ca40d484577cdd81151c921711d0de0268d83f6616071ab16350d7",
+  "version": 1
+}

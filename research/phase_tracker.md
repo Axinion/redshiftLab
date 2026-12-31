@@ -1,8 +1,8 @@
 # Phase tracker
 
-Updated: **2026-12-29 UTC**. Governing source: [master v1.0](../RedshiftLab_Master_Project_Plan.md). Current protocol: [approved prospective v0.1](protocol.md).
+Updated: **2026-12-31 UTC**. Governing source: [master v1.0](../RedshiftLab_Master_Project_Plan.md). Current protocol: [approved prospective v0.1](protocol.md).
 
-**Current status: Phase08 locked evaluation checks pass for the frozen completed comparisons: 9,374 test objects / eight sky blocks, 57 models + 15 calibrated intervals, 93 population estimators, 138 offline tests and exact numerical replay. All 72,470 historical files/master/lock and the frozen comparisons are preserved. The final holdout was opened once after prediction freeze and is now exposed; no test-driven changes or new fits occurred. Weighting shows calibration/CRPS trade-offs; severe/gap/natural-transfer fits remain deferred. Stop at Phase08 review; no Phase09, commit, push or publication. See docs/phase08.md and research/evidence/phase08.**
+**Current status: Phase10 local manuscript and MIT release candidate prepared for author review. Automated checks pass:167 source-only Python tests, four frontend tests, exact original-source cached replay of57 models/72 records/93 population estimators, byte-identical clean static/PDF/manuscript rebuilds, CFF schema validation and exact frozen aggregate agreement. Frozen results, deferred comparisons and failure history remain preserved. Public-release readiness remains conditional on full official survey acknowledgments, human scientific review and manuscript distribution/submission rights. Stop at the Phase10 review gate; no public posting, DOI, Git publication, submission, deployment or outreach sending has occurred.**
 
 ## Phase 00 approval / Phase 01 start
 
@@ -270,3 +270,24 @@ The researcher approved Phase07 and requested the locked final evaluation/analys
 ## Phase08 final gate
 
 Phase08 locked evaluation checks pass for the frozen completed comparisons: 9,374 test objects / eight sky blocks, 57 models + 15 calibrated intervals, 93 population estimators, 138 offline tests and exact numerical replay. All 72,470 historical files/master/lock and the frozen comparisons are preserved. The final holdout was opened once after prediction freeze and is now exposed; no test-driven changes or new fits occurred. Weighting shows calibration/CRPS trade-offs; severe/gap/natural-transfer fits remain deferred. Stop at Phase08 review; no Phase09, commit, push or publication. See docs/phase08.md and research/evidence/phase08.
+
+
+## Phase09 explicit authorization and completed gate — 2026-12-31 UTC
+
+The researcher approved Phase08 and explicitly requested Phase09, preserving frozen results, deferred comparisons and failures. This supersedes historical Phase09 stops. Phase09 checks pass: the seven-view static explorer preserves frozen Phase08 results, deferred comparisons and failure history. All 148 Python tests, four frontend tests, 28 browser page audits and eight interaction checks pass; deterministic export replay and exact aggregate agreement pass. All 73,506 historical files were checked; prior data/artifacts/master/lock are byte-identical and CLI dispatch is the sole prior source change. No new catalog-value access, scientific fitting, deployment or Git publication occurred. The final holdout remains exposed. Stop at Phase09 acceptance; await separate Phase10 authorization. See docs/phase09.md and research/evidence/phase09/final_validation.json.
+
+The measured v2 aggregate export is 17,483,464 bytes / 52 files; initial JSON is 178,477 bytes. Exact source checks retain all nine cohorts, original infinities and paired uncertainty. No object examples were exported. Original v1, guard stops and all browser/tooling failure generations remain local. See the handoff for scope, real-source hashes, commands, changed-file groups, resource bounds and release limitations.
+
+
+## Phase10 explicit authorization and local preparation gate — 2026-12-31 UTC
+
+The researcher approved Phase09 and authorized manuscript/release preparation, preserving frozen results, deferred comparisons and failures. They supplied author name Mihir Pandya and explicitly selected MIT; affiliation/ORCID are omitted. Phase10 local manuscript and MIT release candidate prepared for author review. Automated checks pass:167 source-only Python tests, four frontend tests, exact original-source cached replay of57 models/72 records/93 population estimators, byte-identical clean static/PDF/manuscript rebuilds, CFF schema validation and exact frozen aggregate agreement. Frozen results, deferred comparisons and failure history remain preserved. Public-release readiness remains conditional on full official survey acknowledgments, human scientific review and manuscript distribution/submission rights. Stop at the Phase10 review gate; no public posting, DOI, Git publication, submission, deployment or outreach sending has occurred.
+
+The selected manuscript is16 pages with18 primary references,55 scalar trace records and31,077 exact aggregate metric/paired CSV rows. Source-only testing found and fixed an omitted synthetic-origin.txt packaging fixture; all old science/test source remains unchanged. The exact cached replay uses the original scientific source checkpoint, not a retrospective release hash. See final_validation.json for the review seal, current package/checksum identities, preservation/resource results and open human/publication requirements.
+
+
+## GitHub checkpoint authorization through Phase10
+
+The researcher explicitly requested committing and pushing Phase09 and Phase10 work to the existing GitHub repository, keeping local data/model artifacts excluded and preserving all frozen results and failure history. This supersedes historical Git stops for this source checkpoint only; it authorizes no new science, dataset/model release, DOI, journal/preprint submission, deployment or outreach sending.
+
+The checkpoint retains the Phase10 author-review status, all frozen comparisons/source identities and local failure generations. Publication preflight is separate from the scientific gates. It verifies staged bytes, synthetic/frontend tests and exclusions without refitting, new catalog access or modifying sealed results. Generated output/ is now ignored alongside data/artifacts/caches; original manuscript source and bounded aggregate figures remain review documentation.

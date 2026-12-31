@@ -1,0 +1,34 @@
+{
+  "catalog_value_reads": 0,
+  "commit_or_push_performed": false,
+  "config": "configs/phase09.json",
+  "deferred_comparisons": [
+    "severe fitted comparisons",
+    "support-gap fitted comparisons",
+    "natural South-to-North transfer"
+  ],
+  "deployment_performed": false,
+  "evidence_kind": "measured_locked",
+  "frozen_comparisons_preserved": true,
+  "gate_evidence": "research/evidence/phase09/final_validation.json",
+  "handoff": "docs/phase09.md",
+  "object_examples_exported": 0,
+  "pages": [
+    "overview",
+    "survey",
+    "benchmark",
+    "calibration",
+    "shift",
+    "population",
+    "reproducibility"
+  ],
+  "phase": "09",
+  "phase10_started": false,
+  "protocol": "research/phase09_protocol.md",
+  "public_export": "web/public/research/phase09-v2",
+  "public_manifest_sha256": "8b4a8ebeef2195a5a943730f54187cf85ba66a536c5d85fc88544e4499c6855d",
+  "scientific_fits": 0,
+  "source_science_manifest_sha256": "f0a0e67de9ca40d484577cdd81151c921711d0de0268d83f6616071ab16350d7",
+  "status": "local_explorer_checks_passed",
+  "test_state": "already exposed in Phase08; no new catalog access or scientific tuning"
+}

@@ -1,0 +1,61 @@
+{
+  "events": [
+    {
+      "event": "Initial manuscript projection stopped on null uncertainty in an empty cohort.",
+      "evidence": "artifacts/phase10/manuscript-build-v1.stderr",
+      "resolution": "Retain partialv1; project explicit empty values/statuses, no fake zero. Successfulv2/v3/v4 descendants retain all records."
+    },
+    {
+      "event": "PDF1 used ReportLab invariant default epoch2000 and a sparse final page.",
+      "evidence": "artifacts/phase10/pdf-info-v1.txt and pdf-review-v1",
+      "resolution": "Normalize metadata to actual2026-12-31 candidate day; retain earlier renders. Reference/table caption layout finalized at16 pages with no orphan reference page. FinalPDFv3 and stable delivery copy agree."
+    },
+    {
+      "event": "Initial package build resolved virtualenv executable symlink to system Python, losing Hatchling.",
+      "evidence": "artifacts/phase10/candidate-build-v1.stderr",
+      "resolution": "Preserve venv executable path; retained failed candidate-v1 and successful later generations."
+    },
+    {
+      "event": "First clean source-only suite failed: synthetic_origin.txt excluded by source suffix allowlist.",
+      "evidence": "artifacts/phase10/clean-source-tests-v2.log",
+      "resolution": "Allow reviewed .txt files and add regression assertion; candidate-v3 source-only167 tests pass. No old source/test changed."
+    },
+    {
+      "event": "CFF validator absent from bundled/scientific environments.",
+      "evidence": "artifacts/phase10/schema-validator-install.log",
+      "resolution": "Verify and install jsonschema4.26.0 only in isolated packaging env; preserve scientific locks. Official schema blob/hash recorded."
+    },
+    {
+      "event": "Primary source access limits and discovery-only results.",
+      "evidence": "research/evidence/phase10/sources.json",
+      "resolution": "Record ADS redirect, publisher open failure and later Astropy find failure; use matching official/primary records. No fabricated source access or full-paper reproduction."
+    },
+    {
+      "event": "Rounded historical prose can differ at late digits from precise frozen JSON.",
+      "evidence": "paper/claim_ledger.json",
+      "resolution": "Use traced frozen JSON for manuscript numbers; preserve old prose/manifests and results unchanged."
+    },
+    {
+      "event": "Routine formatting, working-directory and patch-context corrections.",
+      "evidence": "tool transcript; final lint/byte checks",
+      "resolution": "Correct only new Phase10 tooling; no old scientific module, data or finding modified."
+    }
+  ],
+  "history_deleted": false,
+  "phase": "10",
+  "public_publication_performed": false,
+  "retained_predecessors": [
+    "artifacts/phase10/manuscript-v1",
+    "artifacts/phase10/manuscript-v2",
+    "artifacts/phase10/manuscript-v3",
+    "artifacts/phase10/manuscript-v4",
+    "output/pdf/redshiftlab-manuscript-v1.pdf",
+    "output/pdf/redshiftlab-manuscript-v2.pdf",
+    "output/pdf/redshiftlab-manuscript-v3.pdf",
+    "artifacts/phase10/candidate-v1",
+    "artifacts/phase10/candidate-v2",
+    "artifacts/phase10/candidate-v3"
+  ],
+  "scientific_results_modified": false,
+  "utc": "2026-12-31T06:02:02.195921+00:00"
+}

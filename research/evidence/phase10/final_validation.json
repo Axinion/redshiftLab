@@ -1,0 +1,123 @@
+{
+  "acceptance": "data/raw/phase10-acceptance-v1",
+  "acceptance_manifest_sha256": "19fd6f037802e515f026b8928ca8269e0e30b04616e673c1a3085cee7255c499",
+  "all_measured_resource_caps_passed": true,
+  "cache_accounting": "Separate hardlinked/cached dependencies and extracted review sources; not unique physical allocation.",
+  "citation_schema": "official CFF1.2.0 / Draft7",
+  "clean_static_build_byte_identical": true,
+  "code_license": "MIT",
+  "declared_prior_file_changes": [
+    "pyproject.toml"
+  ],
+  "doi_reserved_or_assigned": false,
+  "exact_csv_rows": {
+    "benchmark_all_metrics.csv": 13622,
+    "benchmark_all_paired.csv": 4795,
+    "population_all_metrics.csv": 12100,
+    "population_all_paired.csv": 560
+  },
+  "existing_deprecation_warnings": 21,
+  "final_holdout_state": "exposed once in Phase08; no new original catalog access or tuning",
+  "fresh_dependency_and_audit_cache_logical_bytes": 683763461,
+  "frontend_domain_tests": 4,
+  "frozen_results_deferred_comparisons_pilot_exclusions_failures_preserved": true,
+  "full_official_acknowledgments_inserted": false,
+  "gate_scope": "local preparation and automated technical audit; author review remains open",
+  "git_mutations": false,
+  "historical_data_artifact_source_mismatches": [],
+  "historical_files_checked": 74289,
+  "independent_human_scientific_validation": false,
+  "manuscript_publication_rights_selected": false,
+  "master_and_scientific_frontend_locks_unchanged": true,
+  "max_observed_scientific_replay_python_rss_bytes": 500137984,
+  "packages": {
+    "artifacts/phase10/candidate-v4/dist/redshiftlab-0.1.0-py3-none-any.whl": {
+      "bytes": 178480,
+      "sha256": "d8d9c2e7bd122278a93b3c871b3cd1a1f7faf4d74e30773667129f54117cbd32"
+    },
+    "artifacts/phase10/candidate-v4/dist/redshiftlab-0.1.0.tar.gz": {
+      "bytes": 1630007,
+      "sha256": "7d4314b3200eea375dc730dfce063f1649e49bd051fb3bb97014296b961ab8d7"
+    },
+    "artifacts/phase10/redshiftlab-0.1.0-review-candidate.zip": {
+      "bytes": 7581407,
+      "sha256": "3ff2aba997640af8f9f9a941fe18dca8adbb3dc52aa7df045dee9c5ee1471b91"
+    },
+    "output/pdf/redshiftlab-manuscript.pdf": {
+      "bytes": 1089672,
+      "sha256": "d2c2ac83148cf88bf8f6800403f0437c1f7037b27cda7e516b41e1a602b25b90"
+    }
+  },
+  "pdf_and_manuscript_rebuild_byte_identical": true,
+  "pdf_pages": 16,
+  "phase": "10",
+  "phase_artifact_bytes_after_seal": 72264719,
+  "public_publication_performed": false,
+  "public_release_ready": false,
+  "pyproject_changes_metadata_only": [
+    "authors",
+    "license",
+    "license-files",
+    "description",
+    "urls"
+  ],
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": "e818d620b9983f7fd976c3710df1f7abfc7b44bd",
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 236339200,
+    "pyproject_sha256": "43c2dbd7da1b32a3f52ae41da889a6d765e1122bc96eeb2053441e71241ea211",
+    "python": "3.12.9",
+    "source_tree_sha256": "bce7715cdf266c46a079c1d60571ee4a3b62a2ebe710ff440bf628f5dcf9c65a"
+  },
+  "scalar_records_verified": 55,
+  "scientific_cached_replay": {
+    "elapsed_seconds": 115.12275929190218,
+    "historical_archive_writes": 0,
+    "original_catalog_value_reads": 0,
+    "process_peak_rss_bytes": 500137984,
+    "replay": {
+      "additional_test_value_reads": 0,
+      "exact_source_snapshot": true,
+      "models_replayed": 57,
+      "phase": "08",
+      "population_estimators_replayed": 93,
+      "profile_only": false,
+      "records_replayed": 72,
+      "status": "verified",
+      "training_performed": false
+    },
+    "scientific_fits": 0,
+    "source_context": {
+      "backend": "cpu",
+      "code_commit": "e818d620b9983f7fd976c3710df1f7abfc7b44bd",
+      "code_dirty": false,
+      "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+      "machine": "arm64",
+      "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "process_peak_rss_bytes": 204488704,
+      "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+      "python": "3.12.9",
+      "source_tree_sha256": "5e5c28ae4fba13b1c6cf92c1b48474b96ba4aed2650f60a000178c2870cfed1f"
+    },
+    "status": "passed"
+  },
+  "source_only_python_tests": 167,
+  "status": "technical_checks_passed_author_review_required",
+  "stop_at_phase10_gate": true,
+  "storage_after_seal": {
+    "allocated_file_bytes": 4305899520,
+    "logical_bytes": 4058186098
+  },
+  "submission_deployment_outreach_sending": false,
+  "unmeasured_resource_fields": [
+    "whole-session simultaneous process RSS",
+    "node build peak RSS"
+  ],
+  "utc": "2026-12-31T06:08:34.179974+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "phase": "10",
+  "status": "passed",
+  "pdf": "output/pdf/redshiftlab-manuscript-v3.pdf",
+  "sha256": "d2c2ac83148cf88bf8f6800403f0437c1f7037b27cda7e516b41e1a602b25b90",
+  "bytes": 1089672,
+  "pages": 16,
+  "author": "Mihir Pandya",
+  "source_markdown_sha256": "643ce5d9164f24db62feed5b724712b607af9b47184f0072c8e9d0aedb94d746",
+  "visible_claim_tokens_checked": 54,
+  "pdf_rebuild_byte_identical": true,
+  "metadata_epoch_utc": "2026-12-31T00:00:00+00:00",
+  "epoch_meaning": "Normalized candidate preparation day, not publication date.",
+  "black_square_or_unresolved_tokens": false,
+  "all_pages_rendered": true,
+  "visual_review": "All sixteen page layouts reviewed through rendered PNG contact sheet; primary table and reference page inspected at full size.",
+  "rendered_pages": "artifacts/phase10/pdf-review-v3",
+  "pypdf_version": "6.21.4",
+  "reportlab_version": "4.4.10",
+  "tagged_pdf": false,
+  "limitations": "No claim of PDF accessibility certification or journal format compliance."
+}

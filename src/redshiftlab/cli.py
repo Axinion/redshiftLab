@@ -1,4 +1,4 @@
-"""Bounded scientific workflow through the locked Phase08 campaign."""
+"""Bounded scientific workflow and the read-only Phase09 explorer."""
 
 import argparse
 import json
@@ -29,15 +29,12 @@ from redshiftlab.provenance import (
     verify_bundle,
 )
 
-LATER_COMMANDS = {
-    "report": "08",
-    "export-web": "09",
-}
+LATER_COMMANDS = {}
 
 
 def parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
-        description="RedshiftLab — bounded scientific workflow (Phases 01–08)"
+        description="RedshiftLab — bounded scientific workflow (Phases 01–09)"
     )
     p.add_argument("--version", action="version", version=__version__)
     sub = p.add_subparsers(dest="command", required=True)
@@ -103,6 +100,22 @@ def parser() -> argparse.ArgumentParser:
     )
     q.add_argument("--bundle", type=Path, required=True)
     q.add_argument("--project-root", type=Path, default=Path.cwd())
+    q = sub.add_parser("export-web", help="Phase09 immutable aggregate-only explorer export")
+    q.add_argument("--config", type=Path, default=Path("configs/phase09.json"))
+    q.add_argument("--project-root", type=Path, default=Path.cwd())
+    q.add_argument("--execute", action="store_true")
+    q.add_argument("--dry-run", action="store_true")
+    q.add_argument("--profile", action="store_true")
+    q.add_argument(
+        "--replay",
+        action="store_true",
+        help="Rebuild aggregate projections and compare bytes without overwriting",
+    )
+    q = sub.add_parser(
+        "report", help="Locate the verified frozen Phase08 report without recomputing"
+    )
+    q.add_argument("--config", type=Path, default=Path("configs/phase09.json"))
+    q.add_argument("--project-root", type=Path, default=Path.cwd())
     q = sub.add_parser("frame-fetch", help="Phase 03 bounded unexposed split frame")
     q.add_argument("--config", type=Path, default=Path("configs/core.yaml"))
     q.add_argument("--plan", type=Path, required=True)
@@ -166,6 +179,33 @@ def _print(value: dict, *, error: bool = False) -> None:
 
 
 def run(args: argparse.Namespace) -> dict:
+    if args.command == "export-web":
+        from redshiftlab.reporting.export import execute_export
+
+        if args.execute and args.dry_run:
+            raise RedshiftLabError("Choose --execute or --dry-run")
+        if args.replay and (not args.execute or args.profile):
+            raise RedshiftLabError("Aggregate replay needs --execute and excludes --profile")
+        return execute_export(
+            args.config,
+            args.project_root,
+            execute=args.execute,
+            profile=args.profile,
+            replay=args.replay,
+        )
+    if args.command == "report":
+        from redshiftlab.reporting.export import FrozenInputs, load_plan
+
+        c = load_plan(args.config)
+        inputs = FrozenInputs(args.project_root, c)
+        inputs.bytes("source_run", "report/README.md")
+        return {
+            "status": "verified",
+            "report": str(args.project_root / c["source_run"] / "report/README.md"),
+            "phase": "09",
+            "scientific_computation": False,
+            "catalog_value_reads": 0,
+        }
     if args.command == "final-run":
         from redshiftlab.evaluation.final_workflow import run_final
 
@@ -314,6 +354,10 @@ def run(args: argparse.Namespace) -> dict:
         return prepare(args.input, args.project_root, args.run_id, execute=args.execute)
     if args.command == "reproduce":
         kind = json.loads(read_bounded(args.bundle / "manifest.json", 1_000_000)).get("kind")
+        if kind == "phase09_aggregate_export":
+            from redshiftlab.reporting.export import verify_export
+
+            return verify_export(args.bundle)
         if kind == "phase07_population_run":
             from redshiftlab.cosmology.workflow import reproduce_population
 

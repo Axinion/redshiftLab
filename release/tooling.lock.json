@@ -1,0 +1,24 @@
+{
+  "purpose": "isolated build/CFF validation tooling, outside scientific lock",
+  "packages": {
+    "trove-classifiers": "2026.9.21.13",
+    "jsonschema-specifications": "2025.9.1",
+    "tomlkit": "0.15.3",
+    "jsonschema": "4.26.0",
+    "packaging": "26.4",
+    "pluggy": "1.7.0",
+    "rpds-py": "2026.12.2",
+    "referencing": "0.37.0",
+    "attrs": "26.1.0",
+    "pathspec": "1.1.1",
+    "hatchling": "1.33.0",
+    "typing_extensions": "4.16.0"
+  },
+  "pdf_runtime": "Codex bundled runtime26.1221.11919",
+  "pdf_packages": {
+    "reportlab": "4.4.10",
+    "pypdf": "6.21.4"
+  },
+  "pdf_source_date_epoch": 1798675200,
+  "scientific_dependencies_changed": false
+}

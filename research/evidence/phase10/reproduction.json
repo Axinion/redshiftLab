@@ -1,0 +1,61 @@
+{
+  "clean_frontend": {
+    "aggregate_export_attached_after_source_only_python_tests": true,
+    "domain_tests": 4,
+    "full_build_byte_identical_to_phase09": true,
+    "network_installation": "npm ci --offline --ignore-scripts using existing cache",
+    "original_root_web_outputs_unchanged": true,
+    "production_build": "passed"
+  },
+  "fresh_external_acquisition_or_retraining": false,
+  "independent_human_reproduction_or_scientific_review": false,
+  "manuscript_projection_replay_byte_identical": true,
+  "pdf_replay_byte_identical": true,
+  "phase": "10",
+  "scientific_cached_replay": {
+    "elapsed_seconds": 115.12275929190218,
+    "historical_archive_writes": 0,
+    "original_catalog_value_reads": 0,
+    "process_peak_rss_bytes": 500137984,
+    "replay": {
+      "additional_test_value_reads": 0,
+      "exact_source_snapshot": true,
+      "models_replayed": 57,
+      "phase": "08",
+      "population_estimators_replayed": 93,
+      "profile_only": false,
+      "records_replayed": 72,
+      "status": "verified",
+      "training_performed": false
+    },
+    "scientific_fits": 0,
+    "source_context": {
+      "backend": "cpu",
+      "code_commit": "e818d620b9983f7fd976c3710df1f7abfc7b44bd",
+      "code_dirty": false,
+      "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+      "machine": "arm64",
+      "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "process_peak_rss_bytes": 204488704,
+      "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+      "python": "3.12.9",
+      "source_tree_sha256": "5e5c28ae4fba13b1c6cf92c1b48474b96ba4aed2650f60a000178c2870cfed1f"
+    },
+    "status": "passed"
+  },
+  "scope": "Automated source-only clean-environment correctness plus exact original-source cached scientific replay; no independent human or external observational validation.",
+  "source_candidate_tested": "artifacts/phase10/candidate-v3",
+  "source_only_tests": {
+    "elapsed_seconds": 37.9,
+    "environment": "fresh offline lock/cache install, no workspace editable installation",
+    "installed_wheel_used": true,
+    "log": "artifacts/phase10/clean-source-tests-v3.log",
+    "passed": 167,
+    "source_log_sha256": "0ce576f090ef55ec531585391743450003370e3cee79446b8c9ebf0edfa1010c",
+    "survey_data_or_model_archives_present": false,
+    "warnings": 21
+  },
+  "status": "passed",
+  "utc": "2026-12-31T05:57:20.606859+00:00"
+}

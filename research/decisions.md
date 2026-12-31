@@ -334,3 +334,28 @@ The Phase08 pre-opening access and resource/plot failures are preserved. Scienti
 
 
 Phase08 packaging-only tooling note: the initial python -m hatchling build invocation failed because Hatchling is not installed in the science environment. Preserve artifacts/phase08/build.log and data/raw/phase08-package-invocation-history. Reused the existing locally cached Hatchling1.33.0/pathspec/trove_classifiers through the build process sys.path, with no package installation, network or production-source change. Both source distribution and wheel were built for byte/smoke checks; nothing was published.
+
+
+## Phase09 aggregate-only presentation and acceptance
+
+Explicit researcher approval authorized the optional seven-page static explorer, not new experiments or release. Use field-allowlisted frozen aggregates, bounded curve arrays and original figures, with zero object examples and no original catalog/role-value reads. All scientific fits, caps, comparisons, cohorts and numerical choices are immutable. Exact saved statuses include empty cohorts and infinite NLL. The UI averages saved g vectors only for presentation and uses saved nonlinear seed-mean metrics/paired bands. Preserve the already exposed holdout and severe/support-gap/natural-transfer deferrals.
+
+The successful F1/all profile informed a documented export planning change from16MB to24MB to retain all837 population per-seed/cohort records, within unchanged150MB phase and5GB data/artifact caps. Keep successful v1; immutable v2 adds direct overview curves/grids for bounded lazy initial loading. Guard stops involved metadata under a predictions directory and an ambiguous aggregate raw_quantiles field; only explicit metadata paths and a renamed five-number summary are allowed. Actual prediction/ratio arrays remain denied.
+
+React/TypeScript/Vite dependencies are exact and separate from unchanged Python/uv locks; native SVG avoids a large plotting runtime. No public deployment or third-party survey images. Official attribution pages were verified; project licensing, formal citation/DOI, full release acknowledgments and independent reproduction remain Phase10. Browser checks use installed isolated Chrome, not the user's profile. Preserve initial a11y/heading/mobile-label problems, selector-label fixes, route-focus correction and harness timing/native-select findings. Typeahead passes the native keyboard test; failed arrow-key automation is retained. Final source/index/build identities remain separate from the unchanged original science source. The master Downloads copy is absent at final validation; verify the repository copy against the recorded pre-phase hash.
+
+
+## Phase10 local release candidate and truthful review gate
+
+Explicit user approval authorizes manuscript/release preparation, not posting/submission/deposit. User confirmed Mihir Pandya and MIT; do not infer affiliation/ORCID. Keep package0.1.0 and unchanged scientific dependency locks, with a separate local candidate identity and exact archive hashes. pyproject changes are metadata only. All old scientific source, results, freezes, pilot exclusions and failures stay byte-identical.
+
+Use exact frozen JSON as manuscript authority; preserve older rounded prose without treating it as numerical input. The narrowed title and hypothesis discussion state the executed controlled matrix and unperformed severe/gap/natural-transfer fits. Generate exact tables/claims from aggregates and reuse original figure bytes. Full survey statements are linked/paraphrased but not represented as complete mandatory acknowledgments. Do not post a candidate until author insertion/review and manuscript-rights decisions are complete.
+
+Independent-process clean replay restores the original source checkpoint and reuses sealed exposed caches/frozen inference inputs with no-fit/read/write/network guards. It is independent of the editable workspace installation, not a separate person or an external acquisition/retraining campaign. State both facts. All167 source-only tests and four frontend tests pass after retaining/fixing the omitted text fixture in the explicit source allowlist. PDF/manuscript/static outputs rebuild byte-identically. Public release/DOI/venue/outreach actions remain unperformed; finish at the review gate, not a fabricated published or independently human-validated release.
+
+
+## Phase09–10 source-only Git publication
+
+The researcher explicitly requested committing and pushing Phase09 and Phase10 work to the existing GitHub repository, keeping local data/model artifacts excluded and preserving all frozen results and failure history. This supersedes historical Git stops for this source checkpoint only; it authorizes no new science, dataset/model release, DOI, journal/preprint submission, deployment or outreach sending.
+
+The checkpoint retains the Phase10 author-review status, all frozen comparisons/source identities and local failure generations. Publication preflight is separate from the scientific gates. It verifies staged bytes, synthetic/frontend tests and exclusions without refitting, new catalog access or modifying sealed results. Generated output/ is now ignored alongside data/artifacts/caches; original manuscript source and bounded aggregate figures remain review documentation.

@@ -82,9 +82,9 @@ def test_large_profile_and_later_commands_refused():
     result = invoke("population")
     assert result.returncode == 0
     assert json.loads(result.stdout)["status"] == "dry_run"
-    result = invoke("report")
-    assert result.returncode == 2
-    assert "requires Phase 08" in json.loads(result.stderr)["message"]
+    result = invoke("export-web")
+    assert result.returncode == 0
+    assert json.loads(result.stdout)["status"] == "dry_run"
     result = invoke("evaluate", "--bundle", "unopened", "--role", "test")
     assert result.returncode == 2
     assert "closed until Phase08" in json.loads(result.stderr)["message"]

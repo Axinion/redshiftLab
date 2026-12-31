@@ -1,0 +1,3 @@
+# Manuscript and source-data rights
+
+Copyright 2026 Mihir Pandya. The original software and software documentation use the researcher-approved root MIT license. This manuscript draft is reserved for author review; no journal publication license or preprint distribution license has been selected. The root MIT notice does not relicense third-party survey data, quotations, cited articles, third-party package assets or required survey acknowledgment statements. Original figures reproduce RedshiftLab's aggregate analysis; their survey-derived context and attribution obligations remain explicit. No survey catalog, model-state archive or object-level example is released with the source candidate.

@@ -194,3 +194,26 @@ flowchart TD
 ```
 
 `evaluation/final_access.py` isolates identity verification and prospective X/Y grants; default role loaders remain unchanged. `final_inputs.py` pins the accepted matrix, numerical plan and cohorts. `final_metrics.py` preserves nonlinear resampling and extended-real likelihood/interval status. `final_summary.py` averages per-seed metrics and paired contrasts. `final_workflow.py` forbids fits, seals predictions before labels and replays cached outcomes; it reuses unchanged Phase07 population/geometry methods. `final_report.py` renders the prespecified local tables/plots. No service, data source or dependency is added. The holdout is now exposed; further development must preserve that fact.
+
+
+## Phase09 implemented static presentation path
+
+```mermaid
+flowchart TD
+  A[Pinned accepted Phase08 aggregates and prior freezes] --> B[Allowlisted projection and immutable JSON manifest]
+  B --> C[SHA256 checked lazy cohort and feature packets]
+  C --> D[Seven static React and TypeScript views]
+  D --> E[Accessible SVG charts and exact tables]
+  D --> F[Saved figure, report and config downloads]
+  B --> G[Exhaustive source equality and deterministic replay]
+  E --> H[Chromium keyboard, theme, responsive and axe checks]
+  G --> I[Local build, source archive and Phase09 seal]
+  H --> I
+```
+
+`reporting/export.py` owns pinned input manifests, path/field guards, status-preserving aggregate projection, immutable exports and no-rescore replay. CLI export-web defaults to dry-run; report locates an existing verified report; reproduce verifies the public export. No fitting/access defaults changed. `web/src/data.ts` checks packet bytes/hash/evidence/provenance before rendering. Hash routes and fixed selectors choose saved records; native SVG and exact tables supply accessible alternatives. Synthetic packets stay visibly labeled and cannot be mixed with measured evidence. Vite copies only current v2 into a relative-path standalone build with third-party license notices. No backend, raw values, object examples or runtime external API is involved. See [handoff](phase09.md) for boundaries and missing outputs.
+
+
+## Phase10 presentation/release audit path
+
+Frozen Phase09 aggregates and Phase08 gates feed scripts/phase10_manuscript.py, producing a traced text/table projection and original figure copies. The independent CSV/pointer checker and bundled PDF renderer validate the presentation without scientific fitting. scripts/phase10_release.py stages only reviewed source/docs/tests/metadata, builds pinned Hatchling wheel/sdist and byte-checks all members. Fresh offline source-only tests use the installed wheel; an isolated historical-source replay uses only sealed caches/frozen inference states under no-fit/read/write/network guards. Compact evidence, source/figure/claim hashes, checksums and local reviewer archives lead to the Phase10 author-review seal. Core src modules, result schemas, dependency locks and scientific behavior do not change. No publication/deposit backend is added.

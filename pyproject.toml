@@ -5,7 +5,10 @@ build-backend = "hatchling.build"
 [project]
 name = "redshiftlab"
 version = "0.1.0"
-description = "Selection-aware photometric redshift research scaffold"
+description = "Selection-aware photometric redshift inference and reproducible reliability diagnostics"
+authors = [{name = "Mihir Pandya"}]
+license = "MIT"
+license-files = ["LICENSE"]
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
@@ -15,6 +18,9 @@ dependencies = [
 
 [project.scripts]
 redshiftlab = "redshiftlab.cli:main"
+
+[project.urls]
+Repository = "https://github.com/Axinion/redshiftLab"
 
 [dependency-groups]
 dev = ["pytest", "ruff"]

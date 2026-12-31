@@ -1,0 +1,166 @@
+{
+  "browser_generations": [
+    {
+      "completed_interaction_checks": 0,
+      "failure": "locator.selectOption: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByLabel('Metric', { exact: true })\u001b[22m\n",
+      "page_audits": 28,
+      "path": "artifacts/phase09/browser-acceptance-v1/results.json",
+      "status": "failed"
+    },
+    {
+      "completed_interaction_checks": 4,
+      "failure": "Expected values to be strictly equal:\n\n'BODY' !== 'H1'\n",
+      "page_audits": 28,
+      "path": "artifacts/phase09/browser-acceptance-v2/results.json",
+      "status": "failed"
+    },
+    {
+      "completed_interaction_checks": 4,
+      "failure": "Expected values to be strictly equal:\n\n'BODY' !== 'H1'\n",
+      "page_audits": 28,
+      "path": "artifacts/phase09/browser-acceptance-v3/results.json",
+      "status": "failed"
+    },
+    {
+      "completed_interaction_checks": 4,
+      "failure": "page.waitForFunction: Timeout 30000ms exceeded.",
+      "page_audits": 28,
+      "path": "artifacts/phase09/browser-acceptance-v4/results.json",
+      "status": "failed"
+    },
+    {
+      "completed_interaction_checks": 4,
+      "failure": "page.waitForFunction: Timeout 30000ms exceeded.",
+      "page_audits": 28,
+      "path": "artifacts/phase09/browser-acceptance-v5/results.json",
+      "status": "failed"
+    },
+    {
+      "completed_interaction_checks": 8,
+      "failure": null,
+      "page_audits": 28,
+      "path": "artifacts/phase09/browser-acceptance-v6/results.json",
+      "status": "passed"
+    }
+  ],
+  "events": [
+    {
+      "event": "npm metadata",
+      "evidence": [
+        "artifacts/phase09/npm-install.log",
+        "web/package-lock.json"
+      ],
+      "resolution": "Offline cache lookup missed exact metadata. Verified public registry versions and installed frontend-local packages with scripts disabled. Python unchanged."
+    },
+    {
+      "event": "profile guard 1",
+      "evidence": [
+        "artifacts/phase09/export-profile-stderr.log"
+      ],
+      "resolution": "Stopped on predictions/registry.json. Explicitly allow registry/inference timing metadata; per-object predictions remain denied."
+    },
+    {
+      "event": "profile guard 2",
+      "evidence": [
+        "artifacts/phase09/export-profile-stderr-v2.log"
+      ],
+      "resolution": "Stopped on aggregate raw_quantiles field. Rename five-number weight projection to raw_ratio_quantiles; values and per-object guards unchanged."
+    },
+    {
+      "event": "profile and full v1",
+      "evidence": [
+        "artifacts/phase09/export-profile-result-v3.json",
+        "artifacts/phase09/export-result.json",
+        "research/phase09_protocol.md"
+      ],
+      "resolution": "Successful2.355MB profile informed16MB to24MB total allowance before full export, retaining all837 population per-seed records. Other bounds unchanged. Keep successful v1."
+    },
+    {
+      "event": "immutable v2",
+      "evidence": [
+        "web/public/research/phase09-v1/manifest.json",
+        "web/public/research/phase09-v2/manifest.json"
+      ],
+      "resolution": "Direct overview curves/grids avoid fetching large population chunk at first load. Metrics and frozen inputs unchanged."
+    },
+    {
+      "event": "sandbox tooling",
+      "evidence": [
+        "artifacts/phase09/preview.log",
+        "artifacts/phase09/preview-v2.log",
+        "tool transcript"
+      ],
+      "resolution": "Preview bind failed EPERM and Chrome launch failed SIGABRT. Auto-reviewed escalation allowed localhost preview and isolated Chrome. No approval rejection or deployment."
+    },
+    {
+      "event": "initial UI inspection",
+      "evidence": [
+        "artifacts/phase09/browser-inspection-v1/inspection.json"
+      ],
+      "resolution": "Corrected accessible-name/visible-label mismatch, heading order, mobile headline overflow. Exact table alternatives remain."
+    },
+    {
+      "event": "browser v1",
+      "evidence": [
+        "artifacts/phase09/browser-acceptance-v1/results.json"
+      ],
+      "resolution": "Native select label included option text; assign visible field names to selectors."
+    },
+    {
+      "event": "browser v2-v3",
+      "evidence": [
+        "artifacts/phase09/browser-acceptance-v2/results.json",
+        "artifacts/phase09/browser-acceptance-v3/results.json",
+        "artifacts/phase09/focus-debug-v1.json"
+      ],
+      "resolution": "Route-focus assertion failed. Associate focus with target page heading; wait for target mount/focus before asserting. Retain lazy-load timing failures and trace."
+    },
+    {
+      "event": "browser v4-v5",
+      "evidence": [
+        "artifacts/phase09/browser-acceptance-v4/results.json",
+        "artifacts/phase09/browser-acceptance-v5/results.json",
+        "artifacts/phase09/keyboard-select-debug-v1.json"
+      ],
+      "resolution": "Mac headless arrow/End sequences do not change native select. Targeted trace verifies typeahead; acceptance checks actual keyboard choice and changed URL/data."
+    },
+    {
+      "event": "final screenshot review",
+      "evidence": [
+        "artifacts/phase09/build-v10.log",
+        "artifacts/phase09/browser-acceptance-v6/overview-mobile-dark.png"
+      ],
+      "resolution": "Expanded hero label inset to prevent clipped mobile ticks. Initial evidence banner waits for verification. No data changed."
+    },
+    {
+      "event": "original master path unavailable",
+      "evidence": [
+        "artifacts/phase09/data-validation-stderr.log",
+        "research/evidence/phase09/data_validation.json"
+      ],
+      "resolution": "First validation stopped on missing Downloads master. Check tracked preserved master against pre-phase SHA256 and record original unavailable. No replacement."
+    },
+    {
+      "event": "routine evidence/tooling",
+      "evidence": [
+        "artifacts/phase09/ruff-final-with-evidence.log",
+        "tool transcript"
+      ],
+      "resolution": "Retain working-directory, lint and evidence-index key correction transcripts. Mobile inspection entry lacks violations key; use optional key in summary. No scientific change."
+    }
+  ],
+  "final_selected_browser": "browser-acceptance-v6",
+  "final_selected_build": "artifacts/phase09/build-v10.log",
+  "history_deleted": false,
+  "initial_inspection": {
+    "cases": 8,
+    "violation_ids": [
+      "heading-order",
+      "label-content-name-mismatch"
+    ]
+  },
+  "phase": "09",
+  "phase10_started": false,
+  "scientific_changes": false,
+  "utc": "2026-12-31T04:25:03.752844+00:00"
+}

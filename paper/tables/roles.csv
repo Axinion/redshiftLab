@@ -1,0 +1,6 @@
+role,rows,blocks
+adaptation,3277,3
+calibration,5719,5
+test,9374,8
+train,32564,29
+validation,9017,8

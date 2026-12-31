@@ -1,3 +1,6 @@
 * text=auto eol=lf
 /RedshiftLab_Master_Project_Plan.md -text
 /tests/fixtures/*.csv -text whitespace=cr-at-eol
+/paper/tables/*.csv -text whitespace=cr-at-eol
+# Generated manuscript bytes are bound to the accepted local review artifact.
+/paper/manuscript.md -text whitespace=-blank-at-eol

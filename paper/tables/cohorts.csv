@@ -1,0 +1,10 @@
+id,label,rows,blocks
+all,All test objects,9374,8
+magnitude_group:r_bright,r-bright,4701,8
+magnitude_group:r_faint,r-faint,4673,8
+magnitude_group:invalid_r,Invalid r,0,0
+missing_wise:False,WISE available,9123,8
+missing_wise:True,Missing WISE,251,8
+photsys:N,Northern photometric system,2000,2
+photsys:S,Southern photometric system,7374,6
+photsys:unknown,Unknown photometric system,0,0

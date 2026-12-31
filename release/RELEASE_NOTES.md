@@ -1,0 +1,13 @@
+# RedshiftLab 0.1.0 local release candidate
+
+Author: Mihir Pandya. Code license: MIT, explicitly selected by the author. Candidate identity: `redshiftlab-0.1.0-rc1`; the package retains the existing version0.1.0. No public tag/release or archival DOI exists for this candidate. No affiliation or ORCID was supplied.
+
+The frozen completed matrix includes57 models,15 calibrated interval outputs and93 population estimators on9,374 test galaxies/eight sky blocks. Optical-only/optical-plus-WISE, all three fixed seeds, all recorded caps/calibrators and all nine cohorts remain. The density/coverage/population/geometric endpoints have different trade-offs. Weighting is not universal debiasing; calibrated intervals are not densities; geometric efficiency is not a cosmological measurement.
+
+Candidate material comprises a source distribution and wheel, editable manuscript/bibliography and reviewed PDF, exact aggregate tables with claim/figure provenance, a local aggregate reviewer supplement, locks/configurations, software/API/reproduction instructions, license/citation files and compact audit evidence. Raw survey rows, individual examples, fitted model archives, sealed row-level outcomes, credentials and preservation inventories stay in the local archive.
+
+The clean audit uses a new offline dependency environment and a source-only candidate outside the workspace editable install. A separate isolated replay uses the exact original scientific source, sealed caches and frozen inference inputs, with no original catalog-value reads, historical writes or fitting. This is automated reproduction, not independent human/observational validation or fresh survey acquisition/retraining. Detailed receipts and software/runtime identities accompany the handoff.
+
+Deferred: severe/support-gap fitted comparisons; natural South-to-North transfer; F2/image models; weighted conformal/CDF or hierarchical recalibration; tomography/relative geometric-error floors; cosmological inference. Missing SNR/color figures remain disclosed. Pilot exclusions, original access failures, numerical-check failures, both Phase07 generations, pre-opening Phase08 failures and Phase09 export/browser failures remain preserved.
+
+Before public publication: author review of scientific interpretation and claims; mandatory official survey acknowledgment insertion/verification; selection of a manuscript distribution/submission license; explicit posting/deposit authorization; actual archival metadata/date/DOI returned by the chosen service. These are open conditions, not completed tasks. See ARCHIVE_PLAN.md and docs/phase10.md. Outreach content is an unsent draft.

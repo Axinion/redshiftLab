@@ -1,0 +1,24 @@
+{
+  "phase": "10",
+  "status": "passed",
+  "evidence_kind": "measured_locked",
+  "claim_count": 55,
+  "exact_csv_rows": {
+    "benchmark_all_metrics.csv": 13622,
+    "benchmark_all_paired.csv": 4795,
+    "population_all_metrics.csv": 12100,
+    "population_all_paired.csv": 560
+  },
+  "figures_byte_identical": 11,
+  "references": 18,
+  "manuscript_sha256": "643ce5d9164f24db62feed5b724712b607af9b47184f0072c8e9d0aedb94d746",
+  "claim_ledger_sha256": "ee13eb7b141d47b15ccae4aed114f22ecd0480dcec90b638f33dec2752e6278e",
+  "aggregate_manifest_sha256": "8b4a8ebeef2195a5a943730f54187cf85ba66a536c5d85fc88544e4499c6855d",
+  "csv_values_and_intervals_exact": true,
+  "empty_and_infinite_statuses_preserved": true,
+  "scientific_fits": 0,
+  "catalog_value_reads": 0,
+  "full_official_acknowledgments_inserted": false,
+  "human_scientific_validation_recorded": false,
+  "publication_ready": false
+}

@@ -1,0 +1,63 @@
+{
+  "authorization": "User explicitly requested committing/pushing Phase09 and Phase10 with local data/model artifacts excluded and frozen results/failures preserved.",
+  "branch": "main",
+  "byte_preservation_attributes": [
+    "unchanged master",
+    "synthetic CSVs",
+    "paper count-table CSVs",
+    "accepted generated manuscript"
+  ],
+  "created_utc": "2026-12-31T06:36:06.336138+00:00",
+  "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+  "excluded_local_archive": [
+    "data/",
+    "artifacts/",
+    "output/",
+    ".venv/",
+    ".cache/",
+    "node_modules/",
+    "web/public/research/",
+    "web/dist/",
+    "research/evidence/**/preservation_before.json"
+  ],
+  "formal_release_doi_submission_deployment_outreach_performed": false,
+  "format": "passed",
+  "frontend_domain_tests": {
+    "log_sha256": "499be9bb6cc2da73e56f0a687161834953ca94c14abca0b73742778acc14e4b5",
+    "passed": 4
+  },
+  "historical_files_checked": 74148,
+  "historical_mismatches": [],
+  "historical_scientific_manifests_rewritten": false,
+  "lint": "passed",
+  "manuscript_state": "Author-review draft; full survey acknowledgments, human scientific review and manuscript publication rights remain open.",
+  "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+  "parent_commit": "e818d620b9983f7fd976c3710df1f7abfc7b44bd",
+  "post_test_index_change": "Only this publication preflight receipt is added after the tested snapshot; tested code/config/docs/source bytes remain identical.",
+  "publication_checks_history": [
+    "Remote fetch with existing authentication succeeded; local/remote main matched before changes.",
+    "Initial staging normalized count-table CSV line endings; Git attributes and index renormalization restored exact original bytes. Partial export retained locally.",
+    "Generated manuscript has original trailing spaces; file-specific Git attribute keeps its accepted bytes and scopes the whitespace-check exception."
+  ],
+  "repository": "https://github.com/Axinion/redshiftLab",
+  "scientific_fits_or_new_catalog_access": false,
+  "scientific_state": "Final holdout exposed; frozen comparisons and severe/support-gap/natural-transfer deferrals unchanged.",
+  "scope": "Phase09 explorer/export source and Phase10 author-review manuscript/release preparation, protocols, tests and compact evidence",
+  "secret_pattern_findings": [],
+  "source_only_export_tests": {
+    "elapsed_seconds": 58.33,
+    "existing_locked_environment_reused": true,
+    "log_sha256": "270516cb88d0fa651268218b0c313a3228c8fe56970b2ad19678172d3f31ad70",
+    "passed": 167,
+    "staged_source_imported": true,
+    "survey_or_model_archive_present": false,
+    "warnings": 21
+  },
+  "source_tree_sha256": "bce7715cdf266c46a079c1d60571ee4a3b62a2ebe710ff440bf628f5dcf9c65a",
+  "staged_bytes_matched_worktree": true,
+  "status": "ready_for_commit_and_push",
+  "tested_export_bytes": 5050787,
+  "tested_export_files": 414,
+  "tested_export_inventory_sha256": "ab389d5521adbdfce4e7903f62bb64f4ca58ccd574c4584aed4c1829c503fb0a",
+  "transport": "Native Git HTTPS, existing authentication, no force push"
+}

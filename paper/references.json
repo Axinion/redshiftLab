@@ -1,0 +1,182 @@
+[
+  {
+    "number": 1,
+    "key": "izbicki2016",
+    "authors": "Izbicki, R.; Lee, A. B.; Freeman, P. E.",
+    "year": 2016,
+    "title": "Photo-z Estimation: An Example of Nonparametric Conditional Density Estimation under Selection Bias",
+    "identifier": "arXiv:1604.01339v1",
+    "url": "https://arxiv.org/abs/1604.01339",
+    "note": "Inspected preprint; method replication on DESI, not original-data reproduction."
+  },
+  {
+    "number": 2,
+    "key": "freeman2017",
+    "authors": "Freeman, P. E.; Izbicki, R.; Lee, A. B.",
+    "year": 2017,
+    "title": "A Unified Framework for Constructing, Tuning and Assessing Photometric Redshift Density Estimates in a Selection Bias Setting",
+    "publication": "MNRAS 468, 4556.",
+    "doi": "10.1093/mnras/stx764",
+    "url": "https://arxiv.org/abs/1703.09242"
+  },
+  {
+    "number": 3,
+    "key": "schmidt2020",
+    "authors": "Schmidt, S. J.; Malz, A. I.; et al.",
+    "year": 2020,
+    "title": "Evaluation of probabilistic photometric redshift estimation approaches for The Rubin Observatory Legacy Survey of Space and Time (LSST)",
+    "doi": "10.1093/mnras/staa2799",
+    "url": "https://arxiv.org/abs/2001.03621",
+    "note": "Version2 revised2021; original benchmark not rerun."
+  },
+  {
+    "number": 4,
+    "key": "romano2019",
+    "authors": "Romano, Y.; Patterson, E.; Candes, E. J.",
+    "year": 2019,
+    "title": "Conformalized Quantile Regression",
+    "identifier": "arXiv:1905.03222",
+    "url": "https://arxiv.org/abs/1905.03222"
+  },
+  {
+    "number": 5,
+    "key": "tibshirani2019",
+    "authors": "Tibshirani, R. J.; Barber, R. F.; Candes, E. J.; Ramdas, A.",
+    "year": 2019,
+    "title": "Conformal Prediction Under Covariate Shift",
+    "identifier": "arXiv:1904.06019v3",
+    "url": "https://arxiv.org/abs/1904.06019",
+    "note": "Inspected revision2020; weighted conformal is not implemented here."
+  },
+  {
+    "number": 6,
+    "key": "jones2024",
+    "authors": "Jones, E.; et al.",
+    "year": 2024,
+    "title": "Redshift Prediction with Images for Cosmology Using a Bayesian Convolutional Neural Network with Conformal Predictions",
+    "publication": "ApJ 974, 159.",
+    "doi": "10.3847/1538-4357/ad6d5a",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-4357/ad6d5a"
+  },
+  {
+    "number": 7,
+    "key": "soriano2026",
+    "authors": "Soriano, J.; Do, T.; Saikrishnan, S.; Seenivasan, V.; Boscoe, B.; Singal, J.; Jones, E.",
+    "year": 2026,
+    "title": "Improving Generalization and Uncertainty Quantification of Photometric Redshift Models",
+    "identifier": "arXiv:2601.17222",
+    "url": "https://arxiv.org/abs/2601.17222"
+  },
+  {
+    "number": 8,
+    "key": "dey_ladar",
+    "authors": "Dey, B.; Zhao, D.; Andrews, B. H.; Newman, J. A.; Izbicki, R.; Lee, A. B.",
+    "year": 2025,
+    "title": "Towards Instance-Wise Calibration: Local Amortized Diagnostics and Reshaping of Conditional Densities (LADaR)",
+    "identifier": "arXiv:2205.14568v8",
+    "url": "https://arxiv.org/abs/2205.14568",
+    "note": "Preprint originally2022; cited version8 revised2025. Metadata/abstract context only."
+  },
+  {
+    "number": 9,
+    "key": "leistedt2019",
+    "authors": "Leistedt, B.; Hogg, D. W.; Wechsler, R. H.; DeRose, J.",
+    "year": 2019,
+    "title": "Hierarchical modeling and statistical calibration for photometric redshifts",
+    "doi": "10.3847/1538-4357/ab2d29",
+    "url": "https://arxiv.org/abs/1807.01391",
+    "note": "Preprint2018; hierarchical implementation not reproduced."
+  },
+  {
+    "number": 10,
+    "key": "mccullough2024",
+    "authors": "McCullough, J.; Gruen, D.; Amon, A.; et al.",
+    "year": 2024,
+    "title": "DESI Complete Calibration of the Color-Redshift Relation (DC3R2): Results from early DESI data",
+    "publication": "MNRAS 531, 2582-2602.",
+    "doi": "10.1093/mnras/stae1316",
+    "url": "https://arxiv.org/abs/2309.13109",
+    "note": "Metadata/abstract contextual comparison; no DC3R2 data acquired."
+  },
+  {
+    "number": 11,
+    "key": "dey2026",
+    "authors": "Dey, B.; Newman, J. A.; Zhang, T.; et al.",
+    "year": 2026,
+    "title": "Deep Spectroscopy with DESI for Photometric Redshift Training and Calibration",
+    "identifier": "arXiv:2604.06143",
+    "url": "https://arxiv.org/abs/2604.06143",
+    "note": "Metadata/abstract context; no spectra or DESI-Deep sample used."
+  },
+  {
+    "number": 12,
+    "key": "desi2026",
+    "authors": "DESI Collaboration; Abdul Karim, M.; et al.",
+    "year": 2026,
+    "title": "Data Release 1 of the Dark Energy Spectroscopic Instrument",
+    "publication": "AJ 171, 285.",
+    "doi": "10.3847/1538-3881/ae4c43",
+    "url": "https://arxiv.org/abs/2503.14745",
+    "note": "Original preprint2025; release documentation/publisher record verify2026 publication."
+  },
+  {
+    "number": 13,
+    "key": "dey2019",
+    "authors": "Dey, A.; Schlegel, D. J.; Lang, D.; et al.",
+    "year": 2019,
+    "title": "Overview of the DESI Legacy Imaging Surveys",
+    "doi": "10.3847/1538-3881/ab089d",
+    "url": "https://arxiv.org/abs/1804.08657"
+  },
+  {
+    "number": 14,
+    "key": "krolewski2025",
+    "authors": "Krolewski, A.; Yu, J.; Ross, A. J.; et al.",
+    "year": 2025,
+    "title": "Impact and mitigation of spectroscopic systematics on DESI DR1 clustering measurements",
+    "identifier": "arXiv:2405.17208v2",
+    "url": "https://arxiv.org/abs/2405.17208",
+    "note": "Preprint2024, cited revision2025; selected quality-cut methods checked in Phase02."
+  },
+  {
+    "number": 15,
+    "key": "bishop1994",
+    "authors": "Bishop, C.",
+    "year": 1994,
+    "title": "Mixture Density Networks",
+    "publication": "Technical report NCRG/94/004.",
+    "url": "https://www.microsoft.com/en-us/research/publication/mixture-density-networks/",
+    "note": "Primary metadata/framework, not original experiment reproduction."
+  },
+  {
+    "number": 16,
+    "key": "malz2021",
+    "authors": "Malz, A. I.",
+    "year": 2021,
+    "title": "How not to obtain the redshift distribution from probabilistic redshift estimates: Under what conditions is it not inappropriate to estimate the redshift distribution N(z) by stacking photo-z PDFs?",
+    "publication": "Physical Review D 103, 083502.",
+    "doi": "10.1103/PhysRevD.103.083502",
+    "url": "https://arxiv.org/abs/2101.04675"
+  },
+  {
+    "number": 17,
+    "key": "hogg1999",
+    "authors": "Hogg, D. W.",
+    "year": 1999,
+    "title": "Distance measures in cosmology",
+    "identifier": "astro-ph/9905116v4",
+    "url": "https://arxiv.org/abs/astro-ph/9905116",
+    "note": "Version4 revised2000; selected flat-distance definitions."
+  },
+  {
+    "number": 18,
+    "key": "astropy2022",
+    "authors": "Astropy Collaboration; Price-Whelan, A. M.; et al.",
+    "year": 2022,
+    "title": "The Astropy Project: Sustaining and Growing a Community-oriented Open-source Project and the Latest Major Release (v5.0) of the Core Package",
+    "publication": "ApJ 935, 167.",
+    "doi": "10.3847/1538-4357/ac7c74",
+    "url": "https://iopscience.iop.org/article/10.3847/1538-4357/ac7c74",
+    "note": "The actual installed core version is8.0.3, separately locked."
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "checked_utc": "2026-12-31T04:17:07.903207+00:00",
+  "limitations": [
+    "No public deployment/data-model release clearance claimed.",
+    "Root LICENSE/CITATION/DOI not created; Phase10 pending.",
+    "Full acknowledgment text is linked, not copied or claimed completed.",
+    "Existing scientific bibliography/findings unchanged."
+  ],
+  "phase": "09",
+  "registry_verification": {
+    "install_log": "artifacts/phase09/npm-install.log",
+    "lockfile": "web/package-lock.json",
+    "method": "npm view exact package version metadata using public npm registry; local npm install --ignore-scripts and lockfile",
+    "node": "26.11.1",
+    "npm": "11.20.0",
+    "packages": {
+      "@types/react": "19.2.14",
+      "@types/react-dom": "19.2.3",
+      "axe-core": "4.14.1",
+      "playwright": "1.62.1",
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "typescript": "5.9.3",
+      "vite": "8.3.4"
+    }
+  },
+  "scope": "Official attribution/build documentation and exact npm package metadata; no catalog acquisition or new scientific literature claim. Existing literature matrix preserved.",
+  "sources": [
+    {
+      "application": "Source release/attribution links and aggregate-transformation notice; full publication acknowledgment completion deferred before public deployment/release.",
+      "authority": "DESI official data documentation",
+      "url": "https://data.desi.lbl.gov/doc/acknowledgments/",
+      "verified": "CC BY 4.0; corresponding release paper, change notice and acknowledgment requirements."
+    },
+    {
+      "application": "Retain existing official data path and historical provenance.",
+      "authority": "DESI official release documentation",
+      "url": "https://data.desi.lbl.gov/doc/releases/dr1/",
+      "verified": "Pinned DR1 source reference; no newer release substituted."
+    },
+    {
+      "application": "No third-party images or object examples; do not treat image terms as blanket catalog redistribution clearance.",
+      "authority": "Legacy Surveys official documentation",
+      "url": "https://www.legacysurvey.org/acknowledgment/",
+      "verified": "Scientific publication acknowledgment requirements and separate image/layer terms."
+    },
+    {
+      "application": "Existing release/units retained; no new data.",
+      "authority": "Legacy Surveys official documentation",
+      "url": "https://www.legacysurvey.org/dr9/description/",
+      "verified": "Pinned DR9 photometric release context."
+    },
+    {
+      "application": "Existing Node26.11.1 used; no Node/Python upgrade.",
+      "authority": "Vite official documentation",
+      "url": "https://vite.dev/guide/",
+      "verified": "Node compatibility and static development/build workflow."
+    },
+    {
+      "application": "Copy only current immutable export, retain third-party dependency notices.",
+      "authority": "Vite official documentation plus installed TypeScript declarations",
+      "url": "https://vite.dev/config/build-options",
+      "verified": "Relative-base build, copyPublicDir:false and build.license:true."
+    },
+    {
+      "application": "Static components and client-side state; no backend or inference.",
+      "authority": "React official documentation",
+      "url": "https://react.dev/learn",
+      "verified": "React development reference."
+    }
+  ]
+}

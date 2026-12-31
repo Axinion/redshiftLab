@@ -1,0 +1,700 @@
+{
+  "phase": "10",
+  "evidence_kind": "measured_locked",
+  "claims": {
+    "crps_p1": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/7/metrics/crps",
+      "original": {
+        "status": "finite",
+        "value": 0.02537665370601003
+      },
+      "value": 0.02537665370601003,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.02537665"
+    },
+    "crps_b1": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/1/metrics/crps",
+      "original": {
+        "status": "finite",
+        "value": 0.03872903573638356
+      },
+      "value": 0.03872903573638356,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.03872904"
+    },
+    "crps_moderate": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/8/metrics/crps",
+      "original": {
+        "status": "finite",
+        "value": 0.026483348444177185
+      },
+      "value": 0.026483348444177185,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.02648335"
+    },
+    "crps_weighted": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/11/metrics/crps",
+      "original": {
+        "status": "finite",
+        "value": 0.02680113313103574
+      },
+      "value": 0.02680113313103574,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.02680113"
+    },
+    "coverage_raw": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/13/metrics/coverage_90",
+      "original": {
+        "status": "finite",
+        "value": 0.8753644833226656
+      },
+      "value": 0.8753644833226656,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.87536448"
+    },
+    "coverage_global": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/14/metrics/coverage_90",
+      "original": {
+        "status": "finite",
+        "value": 0.8921129364910034
+      },
+      "value": 0.8921129364910034,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.89211294"
+    },
+    "coverage_group": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/15/metrics/coverage_90",
+      "original": {
+        "status": "finite",
+        "value": 0.8962378209231208
+      },
+      "value": 0.8962378209231208,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.89623782"
+    },
+    "width_raw": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/13/metrics/mean_width_90",
+      "original": {
+        "status": "finite",
+        "value": 0.2003549322239169
+      },
+      "value": 0.2003549322239169,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.20035493"
+    },
+    "width_global": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/14/metrics/mean_width_90",
+      "original": {
+        "status": "finite",
+        "value": 0.20843828842605794
+      },
+      "value": 0.20843828842605794,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.20843829"
+    },
+    "width_group": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/aggregate/15/metrics/mean_width_90",
+      "original": {
+        "status": "finite",
+        "value": 0.21326897646764378
+      },
+      "value": 0.21326897646764378,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.21326898"
+    },
+    "crps_f0_p1": {
+      "source": "web/public/research/phase09-v2/benchmark/F0/all.json",
+      "source_sha256": "0d1b99716c5fcb0972467cadfa9ceaaf19b051c0fa7f1f4fe55c1370fa60d3d3",
+      "json_pointer": "/data/aggregate/4/metrics/crps",
+      "original": {
+        "status": "finite",
+        "value": 0.0325514938995468
+      },
+      "value": 0.0325514938995468,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.03255149"
+    },
+    "nz_p1": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/aggregate/6/metrics/absolute_mean_z_bias",
+      "original": 0.00039445518476155517,
+      "value": 0.00039445518476155517,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00039446"
+    },
+    "nz_b1": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/aggregate/2/metrics/absolute_mean_z_bias",
+      "original": 0.0007531771444365121,
+      "value": 0.0007531771444365121,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00075318"
+    },
+    "g_p1": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/aggregate/6/metrics/geometric_integrated_absolute_error",
+      "original": 0.0007438111987416505,
+      "value": 0.0007438111987416505,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00074381"
+    },
+    "g_b1": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/aggregate/2/metrics/geometric_integrated_absolute_error",
+      "original": 0.0024309455538711624,
+      "value": 0.0024309455538711624,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00243095"
+    },
+    "nz_weighted": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/aggregate/14/metrics/absolute_mean_z_bias",
+      "original": 0.0023442827540097,
+      "value": 0.0023442827540097,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00234428"
+    },
+    "nz_unweighted": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/aggregate/8/metrics/absolute_mean_z_bias",
+      "original": 0.0010380136895660936,
+      "value": 0.0010380136895660936,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00103801"
+    },
+    "shift_crps": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/10/difference",
+      "original": {
+        "status": "finite",
+        "value": 0.0011066947381671542
+      },
+      "value": 0.0011066947381671542,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00110669"
+    },
+    "shift_crps_low": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/10/uncertainty/interval/0",
+      "original": {
+        "status": "finite",
+        "value": 0.0007559854045048762
+      },
+      "value": 0.0007559854045048762,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00075599"
+    },
+    "shift_crps_high": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/10/uncertainty/interval/1",
+      "original": {
+        "status": "finite",
+        "value": 0.001376521561768321
+      },
+      "value": 0.001376521561768321,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00137652"
+    },
+    "weighted_crps": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/39/difference",
+      "original": {
+        "status": "finite",
+        "value": 0.0003177846868585542
+      },
+      "value": 0.0003177846868585542,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00031778"
+    },
+    "weighted_crps_low": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/39/uncertainty/interval/0",
+      "original": {
+        "status": "finite",
+        "value": 8.975289621259275e-05
+      },
+      "value": 8.975289621259275e-05,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00008975"
+    },
+    "weighted_crps_high": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/39/uncertainty/interval/1",
+      "original": {
+        "status": "finite",
+        "value": 0.0005789468886423118
+      },
+      "value": 0.0005789468886423118,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00057895"
+    },
+    "weighted_coverage": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/30/difference",
+      "original": {
+        "status": "finite",
+        "value": -0.006471801436597683
+      },
+      "value": -0.006471801436597683,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.00647180"
+    },
+    "weighted_coverage_low": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/30/uncertainty/interval/0",
+      "original": {
+        "status": "finite",
+        "value": -0.008891804928509932
+      },
+      "value": -0.008891804928509932,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.00889180"
+    },
+    "weighted_coverage_high": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/30/uncertainty/interval/1",
+      "original": {
+        "status": "finite",
+        "value": -0.001165602889998033
+      },
+      "value": -0.001165602889998033,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.00116560"
+    },
+    "p1_b1_crps": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/68/difference",
+      "original": {
+        "status": "finite",
+        "value": -0.01335238203037353
+      },
+      "value": -0.01335238203037353,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.01335238"
+    },
+    "p1_b1_crps_low": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/68/uncertainty/interval/0",
+      "original": {
+        "status": "finite",
+        "value": -0.013915511917693149
+      },
+      "value": -0.013915511917693149,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.01391551"
+    },
+    "p1_b1_crps_high": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/paired/68/uncertainty/interval/1",
+      "original": {
+        "status": "finite",
+        "value": -0.012844368003807017
+      },
+      "value": -0.012844368003807017,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.01284437"
+    },
+    "weighted_nz": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/paired/8/difference",
+      "original": 0.0013062690644436066,
+      "value": 0.0013062690644436066,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00130627"
+    },
+    "weighted_nz_low": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/paired/8/uncertainty/interval/0",
+      "original": -0.0005326287733506353,
+      "value": -0.0005326287733506353,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.00053263"
+    },
+    "weighted_nz_high": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/paired/8/uncertainty/interval/1",
+      "original": 0.0016422602856744934,
+      "value": 0.0016422602856744934,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00164226"
+    },
+    "weighted_g": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/paired/11/difference",
+      "original": 5.26889679745079e-05,
+      "value": 5.26889679745079e-05,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00005269"
+    },
+    "weighted_g_low": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/paired/11/uncertainty/interval/0",
+      "original": -0.0003567682500969589,
+      "value": -0.0003567682500969589,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.00035677"
+    },
+    "weighted_g_high": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/paired/11/uncertainty/interval/1",
+      "original": 0.0005692531676977434,
+      "value": 0.0005692531676977434,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00056925"
+    },
+    "p1_b1_g": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/paired/3/difference",
+      "original": -0.001687134355129512,
+      "value": -0.001687134355129512,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.00168713"
+    },
+    "p1_b1_g_low": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/paired/3/uncertainty/interval/0",
+      "original": -0.002736561323343203,
+      "value": -0.002736561323343203,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.00273656"
+    },
+    "p1_b1_g_high": {
+      "source": "web/public/research/phase09-v2/population/F1/all.json",
+      "source_sha256": "3654503f2693b09288db1cdde16b815f2074ffeea6e41204c3afddee40b8770e",
+      "json_pointer": "/data/paired/3/uncertainty/interval/1",
+      "original": -0.0004971392193828269,
+      "value": -0.0004971392193828269,
+      "status": "finite",
+      "format": ".8f",
+      "display": "-0.00049714"
+    },
+    "objects": {
+      "source": "web/public/research/phase09-v2/overview.json",
+      "source_sha256": "606643df9c654a4761f2ffaea6ac4b69b5dba72425dc307266a218c9fa28e515",
+      "json_pointer": "/data/counts/objects",
+      "original": 9374,
+      "value": 9374,
+      "status": "finite",
+      "format": "d",
+      "display": "9374"
+    },
+    "blocks": {
+      "source": "web/public/research/phase09-v2/overview.json",
+      "source_sha256": "606643df9c654a4761f2ffaea6ac4b69b5dba72425dc307266a218c9fa28e515",
+      "json_pointer": "/data/counts/blocks",
+      "original": 8,
+      "value": 8,
+      "status": "finite",
+      "format": "d",
+      "display": "8"
+    },
+    "models": {
+      "source": "web/public/research/phase09-v2/overview.json",
+      "source_sha256": "606643df9c654a4761f2ffaea6ac4b69b5dba72425dc307266a218c9fa28e515",
+      "json_pointer": "/data/counts/models",
+      "original": 57,
+      "value": 57,
+      "status": "finite",
+      "format": "d",
+      "display": "57"
+    },
+    "calibrated_outputs": {
+      "source": "web/public/research/phase09-v2/overview.json",
+      "source_sha256": "606643df9c654a4761f2ffaea6ac4b69b5dba72425dc307266a218c9fa28e515",
+      "json_pointer": "/data/counts/calibrated_outputs",
+      "original": 15,
+      "value": 15,
+      "status": "finite",
+      "format": "d",
+      "display": "15"
+    },
+    "estimators": {
+      "source": "web/public/research/phase09-v2/overview.json",
+      "source_sha256": "606643df9c654a4761f2ffaea6ac4b69b5dba72425dc307266a218c9fa28e515",
+      "json_pointer": "/data/counts/population_estimators",
+      "original": 93,
+      "value": 93,
+      "status": "finite",
+      "format": "d",
+      "display": "93"
+    },
+    "evaluation_seconds": {
+      "source": "web/public/research/phase09-v2/runtime.json",
+      "source_sha256": "e82c0b0f959af1cfafa61c6ec1dc82f8ef13a546f131d4fb113402e61462025a",
+      "json_pointer": "/data/run/elapsed_seconds",
+      "original": 124.50759970792569,
+      "value": 124.50759970792569,
+      "status": "finite",
+      "format": ".2f",
+      "display": "124.51"
+    },
+    "evaluation_rss": {
+      "source": "web/public/research/phase09-v2/runtime.json",
+      "source_sha256": "e82c0b0f959af1cfafa61c6ec1dc82f8ef13a546f131d4fb113402e61462025a",
+      "json_pointer": "/data/hardware/process_peak_rss_bytes",
+      "original": 538836992,
+      "value": 538836992,
+      "status": "finite",
+      "format": "d",
+      "display": "538836992"
+    },
+    "mass_error": {
+      "source": "data/raw/phase08-acceptance-v1/validation.json",
+      "source_sha256": "30c96fbfdf55dddf2e23698909cb84f0b0a085eafae7527a213442024dc8f0f2",
+      "source_manifest_sha256": "37513224c4d6edb0f02760a012164ced5bc438b8c2764df08c087664d32df7c3",
+      "json_pointer": "/max_mass_sum_error",
+      "original": 1.2212453270876722e-15,
+      "value": 1.2212453270876722e-15,
+      "status": "finite",
+      "format": ".3g",
+      "display": "1.22e-15"
+    },
+    "quadrature_error": {
+      "source": "data/raw/phase08-acceptance-v1/validation.json",
+      "source_sha256": "30c96fbfdf55dddf2e23698909cb84f0b0a085eafae7527a213442024dc8f0f2",
+      "source_manifest_sha256": "37513224c4d6edb0f02760a012164ced5bc438b8c2764df08c087664d32df7c3",
+      "json_pointer": "/max_quadrature8_16_error",
+      "original": 1.6209256159527285e-14,
+      "value": 1.6209256159527285e-14,
+      "status": "finite",
+      "format": ".3g",
+      "display": "1.62e-14"
+    },
+    "direct_g_error": {
+      "source": "data/raw/phase08-acceptance-v1/validation.json",
+      "source_sha256": "30c96fbfdf55dddf2e23698909cb84f0b0a085eafae7527a213442024dc8f0f2",
+      "source_manifest_sha256": "37513224c4d6edb0f02760a012164ced5bc438b8c2764df08c087664d32df7c3",
+      "json_pointer": "/max_reference_grid_direct_g_difference",
+      "original": 0.0005513303609969711,
+      "value": 0.0005513303609969711,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00055133"
+    },
+    "source_grid_change": {
+      "source": "data/raw/phase08-acceptance-v1/validation.json",
+      "source_sha256": "30c96fbfdf55dddf2e23698909cb84f0b0a085eafae7527a213442024dc8f0f2",
+      "source_manifest_sha256": "37513224c4d6edb0f02760a012164ced5bc438b8c2764df08c087664d32df7c3",
+      "json_pointer": "/max_source_refinement_g_change",
+      "original": 0.00825486584286101,
+      "value": 0.00825486584286101,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00825487"
+    },
+    "lens_grid_change": {
+      "source": "data/raw/phase08-acceptance-v1/validation.json",
+      "source_sha256": "30c96fbfdf55dddf2e23698909cb84f0b0a085eafae7527a213442024dc8f0f2",
+      "source_manifest_sha256": "37513224c4d6edb0f02760a012164ced5bc438b8c2764df08c087664d32df7c3",
+      "json_pointer": "/max_lens_refinement_integral_change",
+      "original": 3.0202384897641543e-05,
+      "value": 3.0202384897641543e-05,
+      "status": "finite",
+      "format": ".8f",
+      "display": "0.00003020"
+    },
+    "raw_source": {
+      "source": "web/public/research/phase09-v2/survey.json",
+      "source_sha256": "e7504e800f9a1bec44cc486efe05e42922e46eb51dea898d85e3aa873b7a6c79",
+      "json_pointer": "/data/selection/raw_source_rows",
+      "original": 100000,
+      "value": 100000,
+      "status": "finite",
+      "format": ",d",
+      "display": "100,000"
+    },
+    "spatial_candidates": {
+      "source": "web/public/research/phase09-v2/survey.json",
+      "source_sha256": "e7504e800f9a1bec44cc486efe05e42922e46eb51dea898d85e3aa873b7a6c79",
+      "json_pointer": "/data/selection/identity_clean_spatial_candidates",
+      "original": 95959,
+      "value": 95959,
+      "status": "finite",
+      "format": ",d",
+      "display": "95,959"
+    },
+    "eligible_reference": {
+      "source": "web/public/research/phase09-v2/survey.json",
+      "source_sha256": "e7504e800f9a1bec44cc486efe05e42922e46eb51dea898d85e3aa873b7a6c79",
+      "json_pointer": "/data/selection/eligible_reference_rows",
+      "original": 59951,
+      "value": 59951,
+      "status": "finite",
+      "format": ",d",
+      "display": "59,951"
+    },
+    "b1_zero_min": {
+      "source": "web/public/research/phase09-v2/benchmark/F1/all.json",
+      "source_sha256": "80cdc5b4df6502a653297d04b8bf60f1e764c023d27cede688a26f7475c0c885",
+      "json_pointer": "/data/per_seed/16/density_diagnostics/zero_mass_observed_rows",
+      "original": 1115,
+      "value": 1115,
+      "status": "finite",
+      "format": ",d",
+      "display": "1,115"
+    },
+    "b1_zero_max": {
+      "source": "web/public/research/phase09-v2/benchmark/F0/all.json",
+      "source_sha256": "0d1b99716c5fcb0972467cadfa9ceaaf19b051c0fa7f1f4fe55c1370fa60d3d3",
+      "json_pointer": "/data/per_seed/19/density_diagnostics/zero_mass_observed_rows",
+      "original": 1292,
+      "value": 1292,
+      "status": "finite",
+      "format": ",d",
+      "display": "1,292"
+    }
+  },
+  "figures": [
+    {
+      "figure": "selection_and_spatial_context",
+      "source": "artifacts/phase08-final-v1/report/selection_and_spatial_context.png",
+      "bytes": 58547,
+      "sha256": "568bb3b7cb848c36a44561754e23c04ae8c4ceac042e9bec1591876c36c1359c"
+    },
+    {
+      "figure": "frozen_selection_design",
+      "source": "artifacts/phase08-final-v1/report/frozen_selection_design.png",
+      "bytes": 56146,
+      "sha256": "c00af1bdb53181c83298ee5c87ab170325baef72a943fb809496c20cf1e2072b"
+    },
+    {
+      "figure": "redshift_predictions",
+      "source": "artifacts/phase08-final-v1/report/redshift_predictions.png",
+      "bytes": 168448,
+      "sha256": "9e91e5a960c74e72fcb39d2a6edeed3dbc5259c9d5ed7595ca5e184108620d16"
+    },
+    {
+      "figure": "residual_diagnostics",
+      "source": "artifacts/phase08-final-v1/report/residual_diagnostics.png",
+      "bytes": 189656,
+      "sha256": "97953a17a1868cacc61d028c888d0de08fdfa33dba967e9ad4e6d9c2d964a396"
+    },
+    {
+      "figure": "coverage_and_width",
+      "source": "artifacts/phase08-final-v1/report/coverage_and_width.png",
+      "bytes": 81147,
+      "sha256": "f3fd49c756ae9a0f0c7415c5712da7c8c5f91af65e86ca7bb07629c5430f990f"
+    },
+    {
+      "figure": "pit_conventions",
+      "source": "artifacts/phase08-final-v1/report/pit_conventions.png",
+      "bytes": 44175,
+      "sha256": "f2dcb3ad62ca9e59f8c4bed1a998bc0d415da8afe2ed4088b6cc2f75572f4cb0"
+    },
+    {
+      "figure": "population_and_geometry",
+      "source": "artifacts/phase08-final-v1/report/population_and_geometry.png",
+      "bytes": 116009,
+      "sha256": "60dbe4f1094ccea11a64a80c2da903da212164b2c2be2a526d304febd943406f"
+    },
+    {
+      "figure": "individual_population_tradeoffs",
+      "source": "artifacts/phase08-final-v1/report/individual_population_tradeoffs.png",
+      "bytes": 90615,
+      "sha256": "ab8a1ca0ad9d2b07699e27e47f87eb390b6219c96809004f14cca83228ac3efc"
+    },
+    {
+      "figure": "inference_runtime_accuracy",
+      "source": "artifacts/phase08-final-v1/report/inference_runtime_accuracy.png",
+      "bytes": 46757,
+      "sha256": "296b51383476c92a07a80826a5f5d066febf4ef7c956f9626627f13f85b6ece8"
+    },
+    {
+      "figure": "frozen_training_weights",
+      "source": "artifacts/phase08-review-v1/frozen_training_weights.png",
+      "sha256": "f3b4adf93de1f7feae0806a2843499c3aaa59d1d023aff738120e72f17d56a49",
+      "bytes": 55741
+    },
+    {
+      "figure": "conditional_interval_diagnostics",
+      "source": "artifacts/phase08-review-v1/conditional_interval_diagnostics.png",
+      "sha256": "c5ef088ab4cf8eca450d1e083399e06b5df0f3afa350513e65279ce6e6f5d552",
+      "bytes": 236167
+    }
+  ],
+  "aggregate_manifest_sha256": "8b4a8ebeef2195a5a943730f54187cf85ba66a536c5d85fc88544e4499c6855d",
+  "limitations": "Copied/frozen values only; no new scientific comparison or metric."
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Local release candidate; cite the exact source/archive SHA256 in addition to this software record. No archival DOI has been assigned."
+type: software
+title: "RedshiftLab: Selection-aware photometric redshift inference and uncertainty calibration"
+authors:
+  - family-names: Pandya
+    given-names: Mihir
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/Axinion/redshiftLab"
+url: "https://github.com/Axinion/redshiftLab"
+abstract: "A reproducible tabular photometric-redshift benchmark comparing individual uncertainty, population reconstruction and a fixed-cosmology geometric sensitivity proxy within a restricted DESI DR1 / Legacy Surveys DR9 labeled population. Severe/support-gap and natural-transfer fitted comparisons remain deferred."
+keywords:
+  - photometric redshifts
+  - selection shift
+  - uncertainty calibration
+  - reproducibility

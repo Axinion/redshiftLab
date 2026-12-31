@@ -202,3 +202,24 @@ Phase08 packaging-only tooling note: the initial python -m hatchling build invoc
 ## GitHub checkpoint authorization after Phase08
 
 The researcher explicitly requested committing and pushing the accumulated work to the existing GitHub repository. Codex is checking the source-only staged snapshot and its offline tests before publication. Scientific acceptance manifests, frozen comparisons, source hashes and failure history are preserved; no new experiment, final-test access or Phase09 work is part of this checkpoint. A restricted-network fetch failed DNS resolution; the network-enabled native Git fetch succeeded using the existing authentication configuration, with no credential changes. Checkpoint verification is recorded separately in research/evidence/github_phase08/preflight.json.
+
+
+## Phase09 authorized research explorer
+
+Codex implemented a static aggregate-only projection and seven-view React/TypeScript/Vite explorer, synthetic engineering tests, real browser checks, source agreement verification, local source/build archives and a Phase09 handoff. It reviewed official attribution/build sources and resolved exact frontend npm metadata; only frontend-local dependencies were installed, with scripts disabled. Python dependencies, scientific algorithms and frozen results remain unchanged. No catalog values, model/ratio/calibrator fits, new scientific comparisons, data downloads, deployment, commit/push or Phase10 work occurred.
+
+Evidence:148 offline Python tests (21 existing deprecation warnings), four frontend domain tests,28 viewport/theme/page accessibility audits, eight browser interaction checks, byte-identical aggregate replay and73,506 historical-file checks. Retain both conservative export guard stops, v1/v2 export lineage, initial a11y/heading/mobile clipping fixes, label/focus issues, native Mac headless selector-key behavior, missing Downloads master and sandbox/tooling failures. The final browser run uses isolated installed Chrome and tested native typeahead. Human scientific validation and independent reproduction were not performed or fabricated.
+
+
+## Phase10 authorized manuscript and release preparation
+
+Codex prepared the technical manuscript, bibliography, exact aggregate/claim/figure supplements, rendered/reviewed PDF, author-approved MIT/CFF metadata, source/wheel candidates, rights/reproduction/API docs, archival plan/metadata and unsent outreach draft. User supplied Mihir Pandya and MIT only; no affiliation, ORCID, DOI, recipient or human validation was invented.
+
+Automated evidence includes167 clean source-only tests, four clean frontend tests/build, official CFF schema validation,55 scalar/31,077 CSV source-agreement checks, deterministic manuscript/PDF/static builds and exact original-source cached replay of57/72/93 model/output/population records. Independent human scientific review and full mandatory survey acknowledgment insertion remain open. No new science fits, original catalog-value reads, changed results, public publication, Git mutation, DOI reservation, submission, deployment or message sending occurred. All original/failing generations and new packaging/rendering/export failures are retained.
+
+
+## Authorized source checkpoint after Phase10
+
+The researcher explicitly requested committing and pushing Phase09 and Phase10 work to the existing GitHub repository, keeping local data/model artifacts excluded and preserving all frozen results and failure history. This supersedes historical Git stops for this source checkpoint only; it authorizes no new science, dataset/model release, DOI, journal/preprint submission, deployment or outreach sending.
+
+The checkpoint retains the Phase10 author-review status, all frozen comparisons/source identities and local failure generations. Publication preflight is separate from the scientific gates. It verifies staged bytes, synthetic/frontend tests and exclusions without refitting, new catalog access or modifying sealed results. Generated output/ is now ignored alongside data/artifacts/caches; original manuscript source and bounded aggregate figures remain review documentation.

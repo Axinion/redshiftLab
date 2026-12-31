@@ -1,0 +1,23 @@
+{
+  "author": "Mihir Pandya",
+  "code_license": "MIT",
+  "config": "configs/phase10.json",
+  "deferred_comparisons_preserved": true,
+  "doi_reserved": false,
+  "failure_history_preserved": true,
+  "frozen_results_preserved": true,
+  "full_official_acknowledgments_inserted": false,
+  "gate_evidence": "research/evidence/phase10/final_validation.json",
+  "git_mutations": false,
+  "handoff": "docs/phase10.md",
+  "independent_human_validation": false,
+  "original_catalog_value_reads": 0,
+  "outreach_sent": false,
+  "phase": "10",
+  "protocol": "research/phase10_protocol.md",
+  "public_publication_performed": false,
+  "public_release_ready": false,
+  "scientific_fits": 0,
+  "source_only_tests_passed": 167,
+  "status": "local_candidate_prepared_author_review_required"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "RedshiftLab: Selection-aware photometric redshift inference and uncertainty calibration",
+  "resource_type": "software",
+  "version": "0.1.0",
+  "creators": [{"name": "Pandya, Mihir"}],
+  "code_license": "MIT",
+  "repository": "https://github.com/Axinion/redshiftLab",
+  "description": "Local release candidate for a restricted DESI DR1 / Legacy Surveys DR9 labeled-population benchmark. Includes source, tests, documentation and frozen aggregate reporting. Severe/support-gap and natural-transfer fits remain deferred; no cosmological measurement or universal debiasing claim. Survey/model/row-level archives are not distributed. See the author-review conditions and AI-use disclosure before publication.",
+  "keywords": ["photometric redshifts", "selection shift", "uncertainty calibration", "reproducibility"],
+  "local_preparation": {
+    "candidate_id": "redshiftlab-0.1.0-rc1",
+    "remote_record_created": false,
+    "doi_reserved": false,
+    "published": false,
+    "publication_date_assigned": false,
+    "author_affiliation_or_orcid_supplied": false,
+    "scope": "descriptive deposit draft; not an executed or API-validated deposit"
+  }
+}

@@ -1,6 +1,6 @@
 # RedshiftLab research protocol
 
-Latest status: Phase07 acceptance checks pass; see [handoff](../docs/phase07.md) and [prospective protocol](phase07_protocol.md). Frozen comparisons, splits and final-test closure remain binding. Stop for review; Phase08 needs separate explicit authorization.
+Latest status: Phase10 manuscript/release preparation is at author review; see [handoff](../docs/phase10.md) and [gate record](evidence/phase10/final_validation.json). Frozen results/comparisons and the exposed-holdout status remain binding. Automated clean reproduction does not imply independent human scientific validation or public release. Full official acknowledgments and human/publication conditions remain open. Stop at this gate; historical prospective closure statements below describe the original design.
 
 **Version 0.1 — 2026-12-25 — approved by the researcher at Phase 01 authorization.** This remains a prospective protocol, not an external preregistration or a report of results. Pilot-dependent defaults still require their specified verification/freeze gates. Phase03 has now frozen a final-test identity manifest with labels closed; current evidence and the secondary-direction limitation are recorded in the phase tracker. See the [phase tracker](phase_tracker.md) for actual acquisition/implementation status. The [unaltered master](../RedshiftLab_Master_Project_Plan.md) is authoritative. See [decisions](decisions.md), [literature](literature_matrix.md), and [sources](source_register.md) for evidence and open checks.
 

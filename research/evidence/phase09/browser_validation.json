@@ -1,0 +1,212 @@
+{
+  "axe": "4.14.1",
+  "browser": "159.0.8154.59",
+  "consoleErrors": [],
+  "externalRequests": [],
+  "initialJsonBytes": 178477,
+  "pages": [
+    {
+      "mode": "desktop-light",
+      "overflow": false,
+      "route": "overview",
+      "violations": []
+    },
+    {
+      "mode": "desktop-light",
+      "overflow": false,
+      "route": "survey",
+      "violations": []
+    },
+    {
+      "mode": "desktop-light",
+      "overflow": false,
+      "route": "benchmark",
+      "violations": []
+    },
+    {
+      "mode": "desktop-light",
+      "overflow": false,
+      "route": "calibration",
+      "violations": []
+    },
+    {
+      "mode": "desktop-light",
+      "overflow": false,
+      "route": "shift",
+      "violations": []
+    },
+    {
+      "mode": "desktop-light",
+      "overflow": false,
+      "route": "population",
+      "violations": []
+    },
+    {
+      "mode": "desktop-light",
+      "overflow": false,
+      "route": "reproducibility",
+      "violations": []
+    },
+    {
+      "mode": "desktop-dark",
+      "overflow": false,
+      "route": "overview",
+      "violations": []
+    },
+    {
+      "mode": "desktop-dark",
+      "overflow": false,
+      "route": "survey",
+      "violations": []
+    },
+    {
+      "mode": "desktop-dark",
+      "overflow": false,
+      "route": "benchmark",
+      "violations": []
+    },
+    {
+      "mode": "desktop-dark",
+      "overflow": false,
+      "route": "calibration",
+      "violations": []
+    },
+    {
+      "mode": "desktop-dark",
+      "overflow": false,
+      "route": "shift",
+      "violations": []
+    },
+    {
+      "mode": "desktop-dark",
+      "overflow": false,
+      "route": "population",
+      "violations": []
+    },
+    {
+      "mode": "desktop-dark",
+      "overflow": false,
+      "route": "reproducibility",
+      "violations": []
+    },
+    {
+      "mode": "mobile-light",
+      "overflow": false,
+      "route": "overview",
+      "violations": []
+    },
+    {
+      "mode": "mobile-light",
+      "overflow": false,
+      "route": "survey",
+      "violations": []
+    },
+    {
+      "mode": "mobile-light",
+      "overflow": false,
+      "route": "benchmark",
+      "violations": []
+    },
+    {
+      "mode": "mobile-light",
+      "overflow": false,
+      "route": "calibration",
+      "violations": []
+    },
+    {
+      "mode": "mobile-light",
+      "overflow": false,
+      "route": "shift",
+      "violations": []
+    },
+    {
+      "mode": "mobile-light",
+      "overflow": false,
+      "route": "population",
+      "violations": []
+    },
+    {
+      "mode": "mobile-light",
+      "overflow": false,
+      "route": "reproducibility",
+      "violations": []
+    },
+    {
+      "mode": "mobile-dark",
+      "overflow": false,
+      "route": "overview",
+      "violations": []
+    },
+    {
+      "mode": "mobile-dark",
+      "overflow": false,
+      "route": "survey",
+      "violations": []
+    },
+    {
+      "mode": "mobile-dark",
+      "overflow": false,
+      "route": "benchmark",
+      "violations": []
+    },
+    {
+      "mode": "mobile-dark",
+      "overflow": false,
+      "route": "calibration",
+      "violations": []
+    },
+    {
+      "mode": "mobile-dark",
+      "overflow": false,
+      "route": "shift",
+      "violations": []
+    },
+    {
+      "mode": "mobile-dark",
+      "overflow": false,
+      "route": "population",
+      "violations": []
+    },
+    {
+      "mode": "mobile-dark",
+      "overflow": false,
+      "route": "reproducibility",
+      "violations": []
+    }
+  ],
+  "status": "passed",
+  "steps": [
+    {
+      "name": "exact metric values across features, cohorts and fit realizations",
+      "status": "passed"
+    },
+    {
+      "name": "infinite NLL and point-only score applicability",
+      "status": "passed"
+    },
+    {
+      "name": "empty predeclared cohorts never display fabricated metrics",
+      "status": "passed"
+    },
+    {
+      "name": "exact saved population masses and geometric curves",
+      "status": "passed"
+    },
+    {
+      "name": "keyboard navigation, skip link, theme persistence and mobile widths",
+      "status": "passed"
+    },
+    {
+      "name": "initial JSON payload is bounded and only overview files are fetched",
+      "status": "passed"
+    },
+    {
+      "name": "loading, missing-export recovery and checksum failure states",
+      "status": "passed"
+    },
+    {
+      "name": "mixed evidence is withheld; synthetic mode is labeled on every page",
+      "status": "passed"
+    }
+  ]
+}

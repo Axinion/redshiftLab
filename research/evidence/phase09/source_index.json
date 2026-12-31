@@ -1,0 +1,493 @@
+{
+  "files": {
+    ".gitignore": {
+      "bytes": 400,
+      "sha256": "32f4de92f5422e7179776679d3fad81b99a484b3de92af811d4d4d085e325b6e"
+    },
+    "AGENTS.md": {
+      "bytes": 23207,
+      "sha256": "17ef54c099c50ac34ad7787839632a513b7628847c713679802a94ca86391d86"
+    },
+    "README.md": {
+      "bytes": 10237,
+      "sha256": "540a56f0322084f309e75052b51765138c89a340d4d2767ee4476f534078bf90"
+    },
+    "RedshiftLab_Master_Project_Plan.md": {
+      "bytes": 38062,
+      "sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88"
+    },
+    "configs/phase09.json": {
+      "bytes": 1783,
+      "sha256": "b0ce3d03f8e38573d94a32816398039a0a65723606e9bb3b180a6e8db617a40a"
+    },
+    "docs/architecture.md": {
+      "bytes": 23233,
+      "sha256": "ff404f6b814f82cefabee3a8aa0cba05511d4aa5cfcc8bd89cb85768d5bce664"
+    },
+    "docs/phase09.md": {
+      "bytes": 10249,
+      "sha256": "89e53b4b25b51db8207ecb832413ee9a2326d1e902715d92777ab279f95b3006"
+    },
+    "experiments/phase09_explorer.json": {
+      "bytes": 1131,
+      "sha256": "8594028916d38a08d7836f11d373a6e697ae27a9869e607ba06a6e0307e8a658"
+    },
+    "pyproject.toml": {
+      "bytes": 741,
+      "sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe"
+    },
+    "research/ai_log.md": {
+      "bytes": 38288,
+      "sha256": "349429037a641b6c0901fccae3c500a4e67a79b517d70e95115ef2a127e7d7d0"
+    },
+    "research/decisions.md": {
+      "bytes": 66107,
+      "sha256": "22cbd282cc48d23f73b6bd9594f0d0b67073b7d1133fd3af34142ff0e26bcd8d"
+    },
+    "research/evidence/phase09/seal.py": {
+      "bytes": 11521,
+      "sha256": "b1daa68a80be66aaa90c2233043fa46325a19ce69293ae2e34c20c957edcd001"
+    },
+    "research/evidence/phase09/validate.py": {
+      "bytes": 15496,
+      "sha256": "9d906da71921ec371c68e1a59c17add16923c3d9f777ad90b86d62b6e6831e2e"
+    },
+    "research/limitations.md": {
+      "bytes": 25708,
+      "sha256": "fa64111d84485ff8070b889b70430e9f31641c3fcbc3207725e8c599c718a6db"
+    },
+    "research/phase09_protocol.md": {
+      "bytes": 7806,
+      "sha256": "651717cd8f555960ca8c3a121e2bd89691dc429683dc5afa3e1d480f1a00bfd2"
+    },
+    "research/phase_tracker.md": {
+      "bytes": 37395,
+      "sha256": "cdee5da350ccd649fc1565ae1b4001d1d92d1734210d88b904c449df982d0348"
+    },
+    "research/protocol.md": {
+      "bytes": 33088,
+      "sha256": "d339430fd74e6ba990252be3f625f9ee1a160264308d5db7e5c372da438c60b1"
+    },
+    "src/redshiftlab/__init__.py": {
+      "bytes": 102,
+      "sha256": "6cc4bd731bb6c4b19e588a0aeb90ffa829dcc5e905d42b784332b34a9ef60f2e"
+    },
+    "src/redshiftlab/__main__.py": {
+      "bytes": 59,
+      "sha256": "6cb1df452f92f7b7ef39b5440639213eafd0049ec43385781f3094786e7e92c6"
+    },
+    "src/redshiftlab/calibration/__init__.py": {
+      "bytes": 81,
+      "sha256": "d9400f80b59926a608ace2e016ade781afa41cd9dffa86eea5848edefa8436b2"
+    },
+    "src/redshiftlab/calibration/access.py": {
+      "bytes": 5022,
+      "sha256": "31d3497a2da7f5afdf54f5a6da4f36ce0db279921132c522f1fe61f9eb92fa28"
+    },
+    "src/redshiftlab/calibration/fit.py": {
+      "bytes": 18077,
+      "sha256": "7378295b03b8311ab36ba7847edb2190fcd8993a903def717a0aa3f7b8e52d98"
+    },
+    "src/redshiftlab/calibration/intervals.py": {
+      "bytes": 8513,
+      "sha256": "ec8102c5d0fade25bf4a514eacc30d3fe554ff55ace1212c93c1ff5c5f355f60"
+    },
+    "src/redshiftlab/calibration/mitigation.py": {
+      "bytes": 17630,
+      "sha256": "e17dfe28288b00e5c05ba5ff8228de40dc235032ccc584d890c01e0d6d4e061b"
+    },
+    "src/redshiftlab/calibration/ratios.py": {
+      "bytes": 12735,
+      "sha256": "1e8bee04da668f3085ee2e518f32a8a50a5e9925545d1e8ad3c132ae5aefc2ad"
+    },
+    "src/redshiftlab/calibration/reproduce.py": {
+      "bytes": 17112,
+      "sha256": "3d4ab3f988fee085e0eceff5a1ec65eaa861713543d721f5d1eeb129dc112132"
+    },
+    "src/redshiftlab/calibration/workflow.py": {
+      "bytes": 8433,
+      "sha256": "7981d26ffbe732ee03a8db0d5fe179c0a95846ce0b51d5b4aac2af512870e90b"
+    },
+    "src/redshiftlab/cli.py": {
+      "bytes": 26139,
+      "sha256": "a3316d78250075c7ef46feb81709a73df012c69fe69b6e55d6e9e40a02eb0ba3"
+    },
+    "src/redshiftlab/config.py": {
+      "bytes": 4441,
+      "sha256": "16078353d8f3a70290389c75de048c2074c186929db3ee5e154dd652c940fa03"
+    },
+    "src/redshiftlab/cosmology/__init__.py": {
+      "bytes": 86,
+      "sha256": "e2dff358a37addebf7ab893e443fae4093cac8e5c04469a6f6d63b06e899e220"
+    },
+    "src/redshiftlab/cosmology/access.py": {
+      "bytes": 1443,
+      "sha256": "a9c9723c61cf07803977289172d6c7507c810d0f142d62e4dd25a521fe9d7809"
+    },
+    "src/redshiftlab/cosmology/diagnostics.py": {
+      "bytes": 1760,
+      "sha256": "c433efe75583dad8ff0dc54ac09985242fc0937933c027527a8591a8ca5c9cd1"
+    },
+    "src/redshiftlab/cosmology/geometry.py": {
+      "bytes": 4288,
+      "sha256": "f398d45e105975eedc9e93fdb293f56692645fcd1d3c6faed736960ff5864bb5"
+    },
+    "src/redshiftlab/cosmology/inputs.py": {
+      "bytes": 12605,
+      "sha256": "22351082947cb2ff94317f2e618e6df499649453a3f8a4467949e4c1049aafb6"
+    },
+    "src/redshiftlab/cosmology/population.py": {
+      "bytes": 6735,
+      "sha256": "8f58824a56032d0a8fb54937278005a8f1cb3fd8b7a92ea522cdb0f918db1244"
+    },
+    "src/redshiftlab/cosmology/workflow.py": {
+      "bytes": 26935,
+      "sha256": "c1e4eb02c5697b6252ea4a7b51604c163946cd5604f9fa3b7841f8fc63ae787f"
+    },
+    "src/redshiftlab/data/__init__.py": {
+      "bytes": 79,
+      "sha256": "3842163d77c66c4f432dfe91a70a0ea76dee2077c5a4b4a8d0b290fc1b481a1e"
+    },
+    "src/redshiftlab/data/campaign.py": {
+      "bytes": 7973,
+      "sha256": "1809d778784e66d40fe5c4ea114d5ea7a63de0dcf9ec6251f8e7c043cabc956f"
+    },
+    "src/redshiftlab/data/fits_frame.py": {
+      "bytes": 29090,
+      "sha256": "382f104c22ef1c762ae9d493ec1881ea7a52e6934078a60826c702db219a3c2b"
+    },
+    "src/redshiftlab/data/fits_io.py": {
+      "bytes": 18742,
+      "sha256": "d70199dc83c2ae604a623443d0dc7996552d982ff5aefa1f02fb2709aae01189"
+    },
+    "src/redshiftlab/data/frame.py": {
+      "bytes": 17982,
+      "sha256": "c356d5f63da00e00e47d43407f6244461cdf8a568c541556c8773d4bf4674345"
+    },
+    "src/redshiftlab/data/manual.py": {
+      "bytes": 2624,
+      "sha256": "7174f71f1288035a973a8382ab069b8d72c132ebbac0acda8708f07c5580d569"
+    },
+    "src/redshiftlab/data/pilot.py": {
+      "bytes": 31836,
+      "sha256": "692adef15a3e3acf708e6914fee8de3766e207cd62358ced99c7cf948d56e206"
+    },
+    "src/redshiftlab/data/probe.py": {
+      "bytes": 16477,
+      "sha256": "f324ca40b42d4e2296f8e02b53c6ccb01649f2498b6def2b3c030ed6e5f73496"
+    },
+    "src/redshiftlab/data/quality.py": {
+      "bytes": 6966,
+      "sha256": "95c34304567ff53f5cae24bd28ae8675b05e3b0b377fc1bd07f1d7e4d5ea0427"
+    },
+    "src/redshiftlab/data/schema.py": {
+      "bytes": 8127,
+      "sha256": "8244e842148a5199e26977e2ec7d13ad584da8dd8d3e590c0e734b730965273a"
+    },
+    "src/redshiftlab/errors.py": {
+      "bytes": 578,
+      "sha256": "2b7ef3321574b745e4d449824b1e3dd052d5e1f4a7cf680119e95538b7db04bf"
+    },
+    "src/redshiftlab/evaluation/__init__.py": {
+      "bytes": 65,
+      "sha256": "c1a841bc350a998f5174b2dea34bcdd1c53dd41f2636fc42c4826dce9382789d"
+    },
+    "src/redshiftlab/evaluation/baselines.py": {
+      "bytes": 5039,
+      "sha256": "de49dce9c68fe82e99dc7c3d7c3da3c51156ee3e268282ff80364ab55ba57610"
+    },
+    "src/redshiftlab/evaluation/density.py": {
+      "bytes": 6943,
+      "sha256": "43ae904edcbde478c702dca22496de586f6a1c46650524e1c20e957083cdc4bb"
+    },
+    "src/redshiftlab/evaluation/final_access.py": {
+      "bytes": 6252,
+      "sha256": "6bcb2755af2c2919fa2fc1268ddf1fb085c0d25d3edcabf2cff0b6495b7f4e43"
+    },
+    "src/redshiftlab/evaluation/final_inputs.py": {
+      "bytes": 8508,
+      "sha256": "08df5cbf73365bf526613d6cf190aa155e159878e000ae094d7f3ba925684d09"
+    },
+    "src/redshiftlab/evaluation/final_metrics.py": {
+      "bytes": 8142,
+      "sha256": "5ade36c1e2bfa98ea7902448dfb23542104607ee3b4db5623e4502b168d56675"
+    },
+    "src/redshiftlab/evaluation/final_report.py": {
+      "bytes": 15240,
+      "sha256": "37a2ee5e11470eaf6f254a336e6a27eeafc44c11e4c420fa97898de09be23f6c"
+    },
+    "src/redshiftlab/evaluation/final_summary.py": {
+      "bytes": 5549,
+      "sha256": "d5385cdc5a44f9acd49c91f74c396ec8cf449169043a6cf73175b397af1f33e0"
+    },
+    "src/redshiftlab/evaluation/final_workflow.py": {
+      "bytes": 26836,
+      "sha256": "43e3f77f73160493c151259fba0b6b1131d22169459145ca81628d605f0a32a5"
+    },
+    "src/redshiftlab/features/__init__.py": {
+      "bytes": 74,
+      "sha256": "dad9d9ad7777e2831a5698daba819c921fd22a1ca5c46c0292e94eeccaf8ac8b"
+    },
+    "src/redshiftlab/features/physics.py": {
+      "bytes": 2835,
+      "sha256": "11ed41ae78f40edb6061a584450db80aa49732f806ce59714124772d510295a5"
+    },
+    "src/redshiftlab/features/preprocess.py": {
+      "bytes": 7706,
+      "sha256": "534675d0bf739495b2bcb97adddd1bddcfbcf9afafd40856276877b6c501801e"
+    },
+    "src/redshiftlab/models/__init__.py": {
+      "bytes": 78,
+      "sha256": "7ef1eb1dd803d37c31b24b06f6b87397290d093428fe30aeb2ff4bf5a9b1277b"
+    },
+    "src/redshiftlab/models/baselines.py": {
+      "bytes": 10735,
+      "sha256": "30f30aae440617d369759522f58cf17a9d2d035ac4afc2b970ffaacc5eeba458"
+    },
+    "src/redshiftlab/models/density.py": {
+      "bytes": 17615,
+      "sha256": "95e6794642a4e90281ff55e14cc7ac29cfdb0ef76d1e52007d52ef7e4e34522d"
+    },
+    "src/redshiftlab/models/experiment.py": {
+      "bytes": 23902,
+      "sha256": "8334ed8dc2dbdcf8f74a9a3e89280082638c6d8733b2c7331b345bea0050241a"
+    },
+    "src/redshiftlab/models/probabilistic.py": {
+      "bytes": 37386,
+      "sha256": "fef1925c2f8e319585046ba4161cc5b849e6bee121c692106b1cd9c9add83e29"
+    },
+    "src/redshiftlab/pipeline.py": {
+      "bytes": 18702,
+      "sha256": "f57aca8789899e461796fd1e28276bc1e861e1d49fcde89c041d288b4962ac48"
+    },
+    "src/redshiftlab/probability.py": {
+      "bytes": 567,
+      "sha256": "d96fac850b31a7006b078733494cbdcefef5c7e32378918529403225d8fb645d"
+    },
+    "src/redshiftlab/provenance.py": {
+      "bytes": 5095,
+      "sha256": "a7da8affb79fe2e0fab40c90fb0ced7d4b45f45045107cfeb6c7d15eda57c363"
+    },
+    "src/redshiftlab/reporting/__init__.py": {
+      "bytes": 70,
+      "sha256": "2b2f0c3b0e33cd8491386bdef99b2b8c1948038614fbe82595d211db5bc95008"
+    },
+    "src/redshiftlab/reporting/export.py": {
+      "bytes": 42240,
+      "sha256": "c8f5269d1488cf97c1ac9a5b8811bf00f3dfbd9512f3782c0ce0e348603b6a3f"
+    },
+    "src/redshiftlab/splits/__init__.py": {
+      "bytes": 71,
+      "sha256": "0ccad9c272c011f423e02d2dbc2983049ed4aea90e6f79774dadb7f576ff77a0"
+    },
+    "src/redshiftlab/splits/bundle.py": {
+      "bytes": 27144,
+      "sha256": "ea9f00d593d51e0cae0d4d62e57779eccfd9bbcd6892349d5219b3cca58fab3a"
+    },
+    "src/redshiftlab/splits/design.py": {
+      "bytes": 8014,
+      "sha256": "43f1a031d43427c6d56757db2aef50f89254f8d03198cdcbb4c130403659c339"
+    },
+    "tests/conftest.py": {
+      "bytes": 468,
+      "sha256": "a72d1e348d1c3ab350199afe1f6a27d8e31e4a601814210aa1389e648992587e"
+    },
+    "tests/integration/test_baseline_workflow.py": {
+      "bytes": 23635,
+      "sha256": "91e42421d9b95b098151c3b022a3f6ccf5f6b410573d10ed62f527d975b14843"
+    },
+    "tests/integration/test_cli.py": {
+      "bytes": 3701,
+      "sha256": "d3b101a719613b6eabf57e6d2da10f393f7ccca38564467e9c2a9d61285a73ba"
+    },
+    "tests/integration/test_dependencies.py": {
+      "bytes": 1088,
+      "sha256": "8b2bae1fc26e1ffec17e3941475dfa20ddba7a75e445131d3d162e905c95b7ed"
+    },
+    "tests/integration/test_official_fits.py": {
+      "bytes": 15443,
+      "sha256": "23e2bece5f00715b9c853db493ffa84812ca7cb3e3c6aa02d009484ebed7b9dc"
+    },
+    "tests/integration/test_physics_pipeline.py": {
+      "bytes": 8713,
+      "sha256": "4e2465b61cfdb0297a8e8c7b85ead8b5e2509aee0006f25bd570f8c9b2ffbe99"
+    },
+    "tests/integration/test_spatial_benchmark.py": {
+      "bytes": 8998,
+      "sha256": "4c747126f766ba81192361ba5fbb610fc1578f400c7a5dd1301373dfeb2cfbea"
+    },
+    "tests/integration/test_web_export.py": {
+      "bytes": 6781,
+      "sha256": "efd173a9c8ff46c66e4f44b5ec0e779993d63146b3374810926fd9679e214377"
+    },
+    "tests/science/test_baselines.py": {
+      "bytes": 5117,
+      "sha256": "517c9785e79523816ab237c2888c075d1d5101b9853dbfc2ba7d77d86e39d328"
+    },
+    "tests/science/test_calibration.py": {
+      "bytes": 8277,
+      "sha256": "fccdffcfeccca6a7bdef682c1cd8dba9576abfa173b05cd5a4fc05d8858b6841"
+    },
+    "tests/science/test_density.py": {
+      "bytes": 7168,
+      "sha256": "a182ef61df25d96ee62ffc5bcf8410ab3aea59d932fd8b22509c68e67e81bb3d"
+    },
+    "tests/science/test_final.py": {
+      "bytes": 1928,
+      "sha256": "f919d4dd934c6b38f400d3d96c456acc25704b988d86f51f7636613ab6489151"
+    },
+    "tests/science/test_photometry.py": {
+      "bytes": 4691,
+      "sha256": "20d48c4c6fe39e6147e3f27e23513975713cb698825563336eb30a045aeab106"
+    },
+    "tests/science/test_population.py": {
+      "bytes": 8002,
+      "sha256": "4b048918cdfc2a3d8a48798d982646151c386621d90305ad9d057be6adfb2486"
+    },
+    "tests/science/test_selection.py": {
+      "bytes": 3706,
+      "sha256": "fc34cafb2eecb59f515bdcf838da1b52e67e86cdd1bf39ddfd061d8392f552e5"
+    },
+    "tests/unit/test_campaign.py": {
+      "bytes": 2718,
+      "sha256": "a8a71b2fca270be05630c25edb5f8aaaad2cafdadc4703308d3108c904205350"
+    },
+    "tests/unit/test_config_schema.py": {
+      "bytes": 3430,
+      "sha256": "b2c04d50e04abdf91ca3fa588744e411256ce191b4b80499bcc4bc94a8b68eee"
+    },
+    "tests/unit/test_frame.py": {
+      "bytes": 5662,
+      "sha256": "f3e5b1982fee8f87a7213e799405ca0cdd270d2f1f6af35236a78f4a65a01222"
+    },
+    "tests/unit/test_pilot.py": {
+      "bytes": 2872,
+      "sha256": "905066ec0bf2d1e14bfce7531af4578a12d78ef7fd5148327a4ff4967a89653a"
+    },
+    "tests/unit/test_probe_provenance.py": {
+      "bytes": 9332,
+      "sha256": "1179c3c2da6076165d62283d264f6d94164c02f4c89a559afec7fc2b1691048b"
+    },
+    "tests/unit/test_quality.py": {
+      "bytes": 3761,
+      "sha256": "4d3670e9e018a1b230efb1f3eb656038b7a6dc22b28af80d09a447ad4809e62e"
+    },
+    "uv.lock": {
+      "bytes": 69769,
+      "sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee"
+    },
+    "web/README.md": {
+      "bytes": 3628,
+      "sha256": "cb11a993d6440780c199c8e84b8601c9bffe391f112ddb7bdf2b60ef6b3b6e3f"
+    },
+    "web/index.html": {
+      "bytes": 673,
+      "sha256": "c3691354692d3b265fd60d7cb378bb195f49fbb7c32760643aaec9384c56627e"
+    },
+    "web/package-lock.json": {
+      "bytes": 33566,
+      "sha256": "9f5feaaae13ad60dbc726c9eb86f5dca79a6aa6de82725793e4c0a503d90a9fd"
+    },
+    "web/package.json": {
+      "bytes": 634,
+      "sha256": "70d1fb1afb7bfda0b78991db66138cb3d3a9236d78dae035ed2eacca5099cbfa"
+    },
+    "web/public/mark.svg": {
+      "bytes": 275,
+      "sha256": "69846b835dceed5a2ff17dae387564bffc9e4525d69daeeb099c3e45dbbfda25"
+    },
+    "web/src/charts.tsx": {
+      "bytes": 6296,
+      "sha256": "3311355ffa7859831216ec104645da3b3873588b286d1d7e00c4ed82c4d008e5"
+    },
+    "web/src/components.tsx": {
+      "bytes": 8707,
+      "sha256": "e86f0e565e0c52e767c30f3d70970c2ac43a9f1343930a4e0ea7738b6e06c5ee"
+    },
+    "web/src/context.tsx": {
+      "bytes": 1290,
+      "sha256": "94a37abc42fcb49136faa90bdc15eaa2d453f078d351a4eac2280876d8c33cab"
+    },
+    "web/src/data.ts": {
+      "bytes": 1956,
+      "sha256": "fb1a26b4399987cdb7ce12a3cfd9e6d19c6f1c2184505fcadfdb7af38b807498"
+    },
+    "web/src/domain.ts": {
+      "bytes": 6389,
+      "sha256": "afd770d36efa88533b2d3d7ceb4b8e8c4ca24a93ab7b21c78a59cc6784f69ef3"
+    },
+    "web/src/main.tsx": {
+      "bytes": 9265,
+      "sha256": "17baae4901dff7751998badd97612ada98e01dfbc8e8b5187457ae5e4b5619b6"
+    },
+    "web/src/pages/Benchmark.tsx": {
+      "bytes": 5934,
+      "sha256": "c446e33edc2e0967311fd150a0669f8d05766cbec8d79f3f35640db8faa241be"
+    },
+    "web/src/pages/Calibration.tsx": {
+      "bytes": 7378,
+      "sha256": "873d4dde663f96470a7a21d20367e3e7f2865fd9c003a9de5b676bf6176810a4"
+    },
+    "web/src/pages/Overview.tsx": {
+      "bytes": 5223,
+      "sha256": "3e9e995433ff96226196546b90cdc8227dbcc493701754eea83c5879a67bea13"
+    },
+    "web/src/pages/Population.tsx": {
+      "bytes": 9565,
+      "sha256": "073da54dc6e14c4b34fae81e319547551dddee18c15c4bd95dc99976ecd3d8c4"
+    },
+    "web/src/pages/Reproducibility.tsx": {
+      "bytes": 6908,
+      "sha256": "a499c8f3ece927942ca01e15fe7780ee7039be9bc11fc51fc18e4a418229f7fe"
+    },
+    "web/src/pages/Shift.tsx": {
+      "bytes": 8114,
+      "sha256": "17f4fd7e3709ec2494e0a991badf63a0a6b85cb6b8e8a1210d9009ca20696355"
+    },
+    "web/src/pages/Survey.tsx": {
+      "bytes": 6627,
+      "sha256": "bc1fd5997a2ce4bdec5951701a133162ee95a2d0285c7eca5112b97fadd02647"
+    },
+    "web/src/style.css": {
+      "bytes": 27360,
+      "sha256": "2c0538d4dfbdeb90972fdc0710d298a2c043e77b13f1ba26b48e95cf77d3942b"
+    },
+    "web/tests/browser.mjs": {
+      "bytes": 14871,
+      "sha256": "fdd6ff43c188df96506de48d619b3ea3330ef3e72e947fe845997b3c9f935fe6"
+    },
+    "web/tests/domain.test.ts": {
+      "bytes": 2845,
+      "sha256": "269465af03f205f3d1b30d7c3547b7f9e6806e0e98202fc0be3a6ad0c0c08fc5"
+    },
+    "web/tests/inspect.mjs": {
+      "bytes": 2712,
+      "sha256": "3a16645b144bf5f59f3984d23c2de68992e037e65bfc4a6c2d37a905cadd1dbb"
+    },
+    "web/tsconfig.json": {
+      "bytes": 346,
+      "sha256": "399ca4ff8d928991bd68d94c9aeef2bc9bbd4803531d953a74225be1c0ea45f8"
+    },
+    "web/vite.config.ts": {
+      "bytes": 873,
+      "sha256": "30ed9516eee4fc4396fdd7b84d8e4103149c227b4067f5d8888564db933f384c"
+    }
+  },
+  "kind": "phase09_source_snapshot",
+  "not_a_git_commit_or_independent_reproduction": true,
+  "original_science_source_sha256": "5e5c28ae4fba13b1c6cf92c1b48474b96ba4aed2650f60a000178c2870cfed1f",
+  "phase": "09",
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": "e818d620b9983f7fd976c3710df1f7abfc7b44bd",
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 225460224,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "bce7715cdf266c46a079c1d60571ee4a3b62a2ebe710ff440bf628f5dcf9c65a"
+  }
+}

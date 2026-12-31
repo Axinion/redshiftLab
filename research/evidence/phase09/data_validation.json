@@ -1,0 +1,86 @@
+{
+  "aggregate_verification": {
+    "evidence_kind": "measured_locked",
+    "files": 52,
+    "object_examples_exported": 0,
+    "status": "verified"
+  },
+  "build_bytes": 17808866,
+  "catalog_value_reads": 0,
+  "commit_or_push_performed": false,
+  "copied_values_exact": true,
+  "deployment_performed": false,
+  "deterministic_replay": {
+    "byte_identical": true,
+    "catalog_value_reads": 0,
+    "elapsed_seconds": 1.0827189580304548,
+    "files": 52,
+    "replay_directory": "artifacts/phase09/staging-1798690404714351000",
+    "runtime": {
+      "backend": "cpu",
+      "code_commit": "e818d620b9983f7fd976c3710df1f7abfc7b44bd",
+      "code_dirty": true,
+      "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+      "machine": "arm64",
+      "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "process_peak_rss_bytes": 329678848,
+      "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+      "python": "3.12.9",
+      "source_tree_sha256": "bce7715cdf266c46a079c1d60571ee4a3b62a2ebe710ff440bf628f5dcf9c65a"
+    },
+    "scientific_fits": 0,
+    "status": "verified"
+  },
+  "export_bytes": 17483464,
+  "export_id": "phase09-explorer-v2",
+  "historical_data_artifact_mismatches": [],
+  "historical_files_checked": 73506,
+  "historical_source_changes": [
+    "src/redshiftlab/cli.py"
+  ],
+  "initial_data_bytes": 178477,
+  "initial_javascript_gzip_equivalent_bytes": 79034,
+  "initial_javascript_raw_bytes": 252776,
+  "master_identity_basis": "pre-Phase09 SHA256 inventory and unchanged tracked master",
+  "master_unchanged": true,
+  "max_display_seed_mean_roundoff": 2.220446049250313e-16,
+  "original_download_master_available": false,
+  "phase": "09",
+  "phase10_started": false,
+  "phase_artifact_bytes": 43492857,
+  "public_manifest_sha256": "8b4a8ebeef2195a5a943730f54187cf85ba66a536c5d85fc88544e4499c6855d",
+  "python_lock_unchanged": true,
+  "runtime": {
+    "backend": "cpu",
+    "code_commit": "e818d620b9983f7fd976c3710df1f7abfc7b44bd",
+    "code_dirty": true,
+    "dependency_lock_sha256": "faebec0798b305eb2285269b0def51cf5263382221a57c4e963dfef8a52f69ee",
+    "machine": "arm64",
+    "master_sha256": "e210ebc023637359504fa2de8342072ea3583e9867154350319799d89ac8ef88",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "process_peak_rss_bytes": 343343104,
+    "pyproject_sha256": "f2a84247d63303f2e1e3db554088b01ee6c856d41fc8c2314df39036b6239dbe",
+    "python": "3.12.9",
+    "source_tree_sha256": "bce7715cdf266c46a079c1d60571ee4a3b62a2ebe710ff440bf628f5dcf9c65a"
+  },
+  "scientific_fits": 0,
+  "scientific_modules_unchanged": true,
+  "source_agreement": {
+    "copied_curve_values": 166600,
+    "individual_pairs": 4795,
+    "individual_per_seed_records": 648,
+    "individual_seed_mean_records": 234,
+    "metric_value_status_objects": 9765,
+    "population_curves": 245,
+    "population_pairs": 560,
+    "population_per_seed_records": 837,
+    "population_seed_mean_records": 315
+  },
+  "status": "passed",
+  "storage": {
+    "allocated_file_bytes": 4221779968,
+    "logical_bytes": 3974813610
+  },
+  "utc": "2026-12-31T04:13:41.102701+00:00"
+}

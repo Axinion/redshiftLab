@@ -131,3 +131,17 @@ Primary results are piecewise-uniform150-bin distributions, even for point histo
 Phase08 locked evaluation checks pass for the frozen completed comparisons: 9,374 test objects / eight sky blocks, 57 models + 15 calibrated intervals, 93 population estimators, 138 offline tests and exact numerical replay. All 72,470 historical files/master/lock and the frozen comparisons are preserved. The final holdout was opened once after prediction freeze and is now exposed; no test-driven changes or new fits occurred. Weighting shows calibration/CRPS trade-offs; severe/gap/natural-transfer fits remain deferred. Stop at Phase08 review; no Phase09, commit, push or publication. See docs/phase08.md and research/evidence/phase08.
 
 The Phase08 pre-opening access and resource/plot failures are preserved. Scientific production source remained unchanged after test exposure; exact replay used cached outcomes only. Paired uncertainty is conditional on eight skies (North: two); seeds are not independent skies. B1 zero observed-bin mass remains infinite NLL. CQR coverage/width and selected-weighting CRPS/population trade-offs do not establish universal debiasing or coverage. No independent human validation, novelty, survey representativeness or cosmological measurement is claimed.
+
+
+## Phase09 presentation limits
+
+The explorer is a local view of accepted frozen aggregates, not a new evaluation, external validation or complete aspirational experiment matrix. Eight test blocks (North: two), conditional fixed-fit intervals, sampled labeled BGS/LRG selection, unknown selection/conditional shift, nonnested calibrated levels and visible point-histogram discretization limits remain. No support-gap/severe/natural-transfer fits, new catalogs, object examples or repaired findings were added. SNR/color distributions missing from the frozen aggregate products are explicitly unavailable.
+
+Exact aggregate/source equality and packet hashes establish presentation integrity, not independent scientific reproduction or authenticated publisher identity. Initial loading withholds evidence claims until provenance resolves. Browser coverage is local Chromium at desktop/mobile widths in light/dark mode, with axe/keyboard/visual review; no Safari/Firefox/assistive-technology certification is claimed. Public deployment/redistribution, full publication acknowledgments and root project license/CITATION/DOI remain unresolved release work requiring Phase10 authorization. No new manuscript or release was created.
+
+
+## Phase10 review and publication limits
+
+The manuscript/release candidate does not complete deferred severe/support-gap/natural-transfer fitted comparisons or provide external-survey/lensing-source validation. Its clean tests and exact cached replay are automated checks by the same assistant, not an independent person, fresh data acquisition or full model-retraining replication. The final holdout stays exposed and must not guide tuning.
+
+Mandatory full survey acknowledgment insertion/review and human scientific verification are unrecorded; manuscript distribution/submission rights and actual service identifiers/dates remain undecided/unassigned. The MIT code license does not relicense data or third parties. No public-ready clearance, tagged-PDF accessibility certification, journal acceptance or archival DOI is claimed. Null/infinite/cohort/failure statuses and the original source hashes remain explicit.
